@@ -1,0 +1,127 @@
+{
+  "schema_version": 3,
+  "verified_at": "2026-12-05",
+  "checks": [
+    {
+      "command": "python3 -B tools/verify_release.py",
+      "status": "pass",
+      "exact_rational_endpoints": [
+        "33/100",
+        "33/50",
+        "8/25",
+        "1323/2000"
+      ],
+      "note": "All four exact rational endpoint checks passed; generated Lean source matched byte for byte without writes."
+    },
+    {
+      "command": "lake build",
+      "working_directory": "lean",
+      "toolchain": "leanprover/lean4:v4.19.0",
+      "status": "pass",
+      "scope": "Complete public library, including all four endpoints, 13 interval certificates, chain-link theorem and final interval theorem",
+      "build_completed_successfully": true
+    },
+    {
+      "command": "python3 -B tools/verify_finite.py",
+      "status": "pass",
+      "vertices": 1614,
+      "edges": 9953,
+      "exact_unit_edges": "pass",
+      "five_color_witness": "pass",
+      "four_color_unsat": "pass",
+      "proof_records": 62565,
+      "rup_additions": 36573
+    },
+    {
+      "command": "python3 -B -m unittest discover -s tests -v",
+      "status": "pass",
+      "tests": 4
+    },
+    {
+      "command": "python3 -B tools/check_public_files.py",
+      "status": "pass",
+      "scope": "Public files, including decompressed proof text"
+    },
+    {
+      "command": "python3 -B tools/export_lean_continuum_chain.py --check",
+      "status": "pass",
+      "certificates": 13,
+      "interval": "319/1000 < d < 1323/2000",
+      "scope": "Public JSON inputs regenerate both checked-in Lean chain modules byte for byte"
+    }
+  ],
+  "formalization_scope": {
+    "domain": "custom ArchOrderedField",
+    "standard_real_instance_included": false,
+    "standard_euclidean_distance_bridge_included": false,
+    "ordinary_hadwiger_nelson_problem_solved": false,
+    "custom_arch_ordered_field_interval_formalized": true,
+    "custom_arch_ordered_field_interval": {
+      "lower": "319/1000",
+      "upper": "1323/2000",
+      "open_interval": true
+    },
+    "standard_real_interval_formalized": false,
+    "interval_certificate_axioms": [
+      "propext"
+    ],
+    "interval_theorem_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "artifact_sha256": {
+    ".github/workflows/verify.yml": "c41378dc0597165b250e55e0f6bc220262d0c0ed58849e47f5ce9d6671cc34ef",
+    "data/finite/graph_1614.json": "4c1deb323c8f0320cb0ed39c3ee9617a4c525f505026d8e76aa50d82b303eeba",
+    "data/finite/graph_1614_k4.cnf.gz": "0c0b25fb6ee019b31f64abdfa64d29dff9da7c8b2d146df1b3915bfb5212e609",
+    "data/finite/graph_1614_k4.lrat.gz": "1e1635eef933f4d749177ea6d1cd2923213750354ac8dca56b10adb1d4e98c56",
+    "data/finite/graph_1614_k5_witness.json": "fef998bbb69ec4da8859185b429539991530ecf07181b90305c684cdb91a5630",
+    "data/track_b/checkpoints_v2/cal_pd_M12c5_d0.45_polygons.json": "f282f4356c900d294540db970be7d32ca94900dfe7890fbe930f1e3f4df81303",
+    "data/track_b/checkpoints_v2/cal_pd_M12c5_d0.60_polygons.json": "75cf23a3991f01d68772ab911fe993970d198165499de9bba5ffd814e527c44d",
+    "data/track_b/checkpoints_v4/p1_expB_d0.66_polygons.json": "b7a183fef9b332b4021a914084773dfb7d121066ead15d76f7ab37277cd42768",
+    "data/track_b/checkpoints_v4/p2_expC_d0.330_polygons.json": "4078975a20b2073d6e3cd4e9806512bf1bb14427f581f124571903fead0cd2b6",
+    "data/track_b/checkpoints_v4/p2_expC_d0.335_polygons.json": "531db1b97ede2a64c0719b85bb07c0670635304807ed2b9223c63d3251a011ae",
+    "data/track_b/checkpoints_v4/p2_expC_d0.340_polygons.json": "8526a0ae2d9ac0f2ff44011c3502d0d1b1a9070432a8e31108f10460c8682ae6",
+    "data/track_b/checkpoints_v4/p2_expC_d0.345_polygons.json": "521449cddda2dd78f35561259eb06104b73d0e0780e7592cd53e06dba6893c8f",
+    "data/track_b/checkpoints_v4/p2_expC_junc16_d0.352_polygons.json": "dbd985be0067f49b77e31710d3d0a7280d9cb3be9d2ea249e1545e230d05ee7d",
+    "data/track_b/checkpoints_v5/t1_bridge_d0.362_polygons.json": "2100af88645048d4524af018b9cf921972fcab05380d0dc2aae3978c97b7c3b6",
+    "data/track_b/checkpoints_v5/t1_bridge_d0.375_polygons.json": "38014545db9c429c4bd01ad90188c8eba6c441e1b4b95e700ddba0164c94c96b",
+    "data/track_b/checkpoints_v5/t1_bridge_d0.400_polygons.json": "78d643eddb790ac74b9e2ec25f38ded1dfa4f46c04c25abb61ac478bf44f0259",
+    "data/track_b/checkpoints_v5/t1_bridge_d0.425_polygons.json": "457d6752fda4a3435796cb76ad81bbeeaef3bed9e5a02fb52abc736bebaac789",
+    "data/track_b/checkpoints_v5/t1_bridge_d0.440_polygons.json": "532b058634cee0a45369982cd08d31ab82cae77498cfd60e9e275f53fff43478",
+    "data/track_b/checkpoints_v5/t2l_4p_d0.320_polygons.json": "8124e328c06601e0a233f9fbe07aaebf0ffd71a12fa0903f968005921c1c97bd",
+    "data/track_b/checkpoints_v5/t2l_4p_d0.322_polygons.json": "ad8d91f5083694daa4e2a361ddafce59b89cbcc911809a9a038830786d782878",
+    "data/track_b/checkpoints_v5/t2l_4p_d0.325_polygons.json": "db62eb28f090334db6decf8ea682affd161f5f7acc305baac469077ca20b8ccc",
+    "data/track_b/checkpoints_v5/t2u_splitM22_d0.6615_polygons.json": "58427d3c6c26e1afc5e76c6dbd9c02df6c85c3ca988c99e22b0431eb210e9b40",
+    "data/track_b/checkpoints_v5/target2_lower_best_t2l_4p_d0.320_polygons.json": "ab6cac47352258074025f2b593b7a0bce253362fbbdd15d6aff0951c5f9a4b70",
+    "data/track_b/checkpoints_v5/target2_upper_best_t2u_splitM22_d0.6615_polygons.json": "2fddf99dbfa2cca65543368d11abc374448ed2e3155e7088dae83887af32195b",
+    "lean/HadwigerNelson.lean": "ad580ac986d3f095c5216019530be02ca886f91110e2e1fc2228a01991544171",
+    "lean/HadwigerNelson/Algebra.lean": "ed4f872fe2af881fabdd28e7d8178505d122218e21517026bcf87ef663444eda",
+    "lean/HadwigerNelson/ColoringLRAT.lean": "c294133538e8da0781d675c8aec959cdc70fb7b0353a99799a1d7382210c0fbc",
+    "lean/HadwigerNelson/ContinuumChainA.lean": "7e067968036ae0ae6ba0b4afb4949e8e4a9fa13b08ee451f1dea84385d0d8535",
+    "lean/HadwigerNelson/ContinuumChainB.lean": "313c930ae1bbb73fc52b327cf9aae882ffa0e2fa8aebbeac0b23766ce2d44c82",
+    "lean/HadwigerNelson/ContinuumInterval.lean": "908d9a1931d3651d7d959a4b96ea0fd26ce430690e6f764ebc57c893473f69af",
+    "lean/HadwigerNelson/ContinuumWorldRecord.lean": "e76551183241a89ade60e8b8dbb5562662444e4e2bc1deacb59d3b61ccc34ee6",
+    "lean/HadwigerNelson/IsbellVerified.lean": "95b109ecbae0529830682c4f9238a64d1344950ceb40764ddbe6a9f4f1051af2",
+    "lean/HadwigerNelson/MoserVerified.lean": "8ced4f58c9e8b6be9a71f584f709ffb3e8ca1965abe634cd2802e138f90777c2",
+    "lean/HadwigerNelson/OffDiagSixLower0320.lean": "0afffcb3f86bed4ca5a017dcb7a996d38a79e0b84c655d99578c7c9eb9df6559",
+    "lean/HadwigerNelson/OffDiagSixLower0330.lean": "9d504e75e8fb7d3fbc41a44adf882f82208cf9f087c7e5da3c6ba6007a2c533e",
+    "lean/HadwigerNelson/OffDiagSixRecord.lean": "2eafdf1c20ecf9ea84e23bff04799c93a15c04697afc61ecdbb71ec672bebcdb",
+    "lean/HadwigerNelson/OffDiagSixUpper0660.lean": "761d3e7d29ace466c709ace729e2f0c8b81c5e738a6159aa86cd19fc06758ba7",
+    "lean/HadwigerNelson/OffDiagSixUpper06615.lean": "ea73f60c8844f56f35aec030d8647e20c19001f8f6ca0f821e9e8687b7182c87",
+    "lean/HadwigerNelson/OffDiagSixVerified.lean": "eae0d0c08f0832aa6a6991d9a9c57c5a9f468768ff9042469367627a00bd9720",
+    "lean/HadwigerNelson/PeriodicClusterColoring.lean": "a260c702498a18c51854dbf302dcd2397158ed7c2384fa1f7def971da27d74c9",
+    "lean/HadwigerNelson/PeriodicColoring.lean": "da052a28ee9229e96eab608787dd4c577857eaa69c61ffa35aca1f0a5dbd80c3",
+    "lean/HadwigerNelson/SaGeomVerified.lean": "eda8e04ea3b74cdb0391e7b14ff219ad39b30e8b0c8b035277039a34d0c7c765",
+    "lean/lake-manifest.json": "2a80b02385ae3e0b57429be7f3e02fc2f59672d60098278a3e242b2f64adedb7",
+    "lean/lakefile.toml": "33b7ebc62ad4e3635b97dcfdfb2fad0054c67bfbc7e0553b88f00e6f2f022fa2",
+    "lean/lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+    "tests/test_verifier.py": "f101158450a5c385946a7f8e8a892e00168fcd702693c1d022a312db4ece7131",
+    "tools/cluster_certificate.py": "396ab1162c87f8ef4c5899b47f28afee2e41c7d422a76ef82127a1b6365b8272",
+    "tools/export_lean_continuum_chain.py": "dacb6d6ab46f39fb22a801e94eb33ba5aec3597ce258c01dd523a9c70d8ba5fe",
+    "tools/verify_finite.py": "ca8773cb9ce0d281a2d08143f39ea4e2b7d8a96e1d31e1ddd7304dbb2c0dcc03",
+    "tools/verify_release.py": "feb04bacf88c8340111d44c92c3ac05d541c4c1bbcd70d41718e2f49d49e1b24",
+    "tools/check_public_files.py": "1f01af57b7115244aca43904c55701bc883215527b6773dee761c0f4257f4046"
+  }
+}

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the specific repository commit used in your verification."
+title: "Hadwiger–Nelson: Reproducible Coloring Certificates"
+type: software
+version: 0.1.0
+date-released: 2026-12-03
+authors:
+  - family-names: liutingqiu
+repository-code: "https://github.com/liutingqiu/Hadwiger-Nelson-Public"
+abstract: "Explicit off-diagonal six-coloring constructions, exact rational certificates, Lean proof sources, and an independently checkable finite unit-distance graph."

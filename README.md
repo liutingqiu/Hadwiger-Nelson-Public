@@ -1,0 +1,90 @@
+# Hadwiger–Nelson: Reproducible Coloring Certificates
+
+[中文说明](README.zh-CN.md)
+
+A curated research snapshot containing explicit off-diagonal six-coloring
+constructions, an exact rational certificate chain for a continuous interval,
+Lean 4 proofs, and a separately checkable finite unit-distance graph.
+
+For an **off-diagonal `(1,1,1,1,1,d)` coloring**, the first five colors avoid
+distance `1` and the sixth avoids distance `d`. The ordinary six-coloring
+problem requires `d = 1`.
+
+**This repository does not solve the ordinary Hadwiger–Nelson problem.** Its
+contribution is a collection of explicit constructions and reproducible
+verification material for a related problem. We do not claim an independently
+established global record, and the interval theorem is not yet instantiated
+over the standard real plane.
+
+## Included results
+
+| Artifact | Parameter / size | Verification |
+|---|---|---|
+| Lower endpoint construction | `d = 33/100 = 0.330` | Rational certificate and Lean module |
+| Upper endpoint construction | `d = 33/50 = 0.660` | Rational certificate and Lean module |
+| Newer lower endpoint construction | `d = 8/25 = 0.320` | Rational certificate and Lean module |
+| Newer upper endpoint construction | `d = 1323/2000 = 0.6615` | Rational certificate and Lean module |
+| Continuum interval theorem | `319/1000 < d < 1323/2000` | 13 overlapping certificates and Lean theorem over `ArchOrderedField` |
+| Finite five-chromatic unit-distance graph | 1,614 vertices, 9,953 edges | Exact edge checks, five-color witness, four-color CNF and RUP proof |
+| Classical examples | Moser spindle and Isbell coloring | Included Lean modules |
+
+The finite graph is a verification example; we do not claim it is the smallest
+known five-chromatic graph. The interval theorem is an abstract Lean theorem
+over the repository's custom `ArchOrderedField` interface. It does not include
+an instance for the standard real numbers or a bridge to the usual Euclidean
+plane.
+
+**Formalization scope:** the periodic-coloring and interval theorems quantify
+over the custom `ArchOrderedField` class. A Lean instance for the standard real
+numbers and a bridge to standard Euclidean distance are not included. These are
+remaining formalization tasks. The proofs use Lean's standard logical axioms,
+with no custom axioms, `sorry`, or `native_decide`. See [status and limitations](docs/STATUS.md).
+
+## Reproduce
+
+Python verification uses only the standard library; Python 3.11 or newer is
+recommended. No GPU, SAT solver, NumPy or PyTorch is required.
+
+```bash
+python3 -B tools/verify_release.py
+python3 -B tools/export_lean_continuum_chain.py --check
+python3 -B tools/verify_finite.py
+python3 -B -m unittest discover -s tests -v
+python3 -B tools/check_public_files.py
+```
+
+The first two commands reconstruct the endpoint certificates and the 13-link
+continuum chain with exact rational checks, then compare the generated Lean
+source byte for byte. They can take several minutes.
+Rounded margin values printed by that command are diagnostics; the checks
+themselves use exact fractions. To deliberately regenerate the four derived
+Lean files, run `python3 -B tools/verify_release.py --write`.
+
+Install [Lean via elan](https://github.com/leanprover/elan), then run:
+
+```bash
+cd lean
+lake build
+```
+
+The toolchain is pinned to **Lean 4.19.0**. No Mathlib dependency is required.
+CI runs the Python checks and the Lean build independently.
+
+## Research context and provenance
+
+Mundinger, Pokutta, Spiegel and Zimmer's *A Continuum of Six-Colorings of the
+Plane* reports a range `0.354 ≤ d ≤ 0.657`. The four endpoint constructions here
+lie beyond one or the other end of that reported range. This numerical
+comparison does not establish exhaustive priority over all subsequent work.
+See [references](docs/REFERENCES.md).
+
+The repository contains selected material from research snapshots dated
+**2026-12-03** and **2026-12-04**. Source hashes and transformations are
+recorded in [the source manifest](provenance/source-manifest.json), and the
+machine-readable verification summary is in
+[provenance/verification.json](provenance/verification.json).
+
+Research exploration and implementation were assisted by Gemini. Independent
+checks, release tooling and packaging were assisted by Codex. The repository
+owner is responsible for the published claims. No reuse license has yet been
+selected for this initial snapshot.

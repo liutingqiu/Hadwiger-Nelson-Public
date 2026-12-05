@@ -1,0 +1,65 @@
+# Verification status and limitations
+
+Initial snapshot date: 2026-12-03 (Asia/Shanghai). Continuum-chain update
+prepared on 2026-12-05 from the source snapshot committed on 2026-12-04.
+
+## Evidence levels
+
+1. Candidate search parameters are the JSON files under `data/track_b/`.
+   Their inherited `exact_verification` fields come from a floating-point
+   geometry routine. That field name alone is not an exact proof.
+2. `tools/verify_release.py` rationalizes those parameters and runs exact
+   `fractions.Fraction` certificate checks. Rounding proposes a certificate;
+   successful exact checks validate the resulting rational construction.
+3. The four `OffDiagSixLower*` / `OffDiagSixUpper*` Lean modules contain the
+   endpoint rational certificates and use kernel `decide` to check them.
+4. `tools/export_lean_continuum_chain.py --check` reconstructs the 13 selected
+   overlapping interval certificates from the published JSON inputs and checks
+   the generated Lean sources byte for byte. `ContinuumWorldRecord.lean` proves
+   the open interval `319/1000 < d < 1323/2000` by chaining those certificates.
+5. The endpoint and interval coloring theorems invoke the general
+   periodic-cluster soundness theorem over a custom `ArchOrderedField`. A
+   standard `Real` instance and a bridge to standard Euclidean distance remain
+   to be supplied.
+
+The original snapshot contained Lean endpoint certificates for `0.330` and
+`0.660`. The public generator also exports the checked `0.320` and `0.6615`
+constructions into their own Lean modules. The complete library is built by the
+repository's verification workflow.
+
+## Logical assumptions
+
+No custom axioms or proof placeholders are intended. Standard Lean logical
+axioms such as `propext`, `Classical.choice` and `Quot.sound` are permitted;
+“no custom axioms” does not mean “axiom-free”. The endpoint modules print their
+axiom dependencies when checked.
+
+The 13 interval certificate checks and the chain-link theorem depend on
+`propext`; the final interval coloring theorem depends on `propext`,
+`Classical.choice` and `Quot.sound`. The inherited module name
+`ContinuumWorldRecord` is an identifier, not evidence of global priority.
+
+## Finite graph
+
+The 1,614-vertex example includes exact coordinates in
+`Q(sqrt(3),sqrt(5),sqrt(7),sqrt(11))`, 9,953 unit-distance edges, a five-color
+witness, and a four-color CNF with a text LRAT certificate compressed using
+gzip. The independent Python verifier checks the positive-hint RUP subset of
+LRAT used by this certificate. It rejects unsupported RAT steps.
+
+The CNF includes valid symmetry breaking that pins distinct colors to vertices
+of a clique. The verifier checks the graph encoding and this condition before
+checking the proof. The finite-graph certificate is not claimed to have been
+embedded in a complete Lean proof.
+
+## Claims outside this release
+
+- No valid ordinary six-coloring (`d = 1`).
+- No new lower or upper bound on the ordinary plane chromatic number.
+- No smallest-five-chromatic-graph claim.
+- No exhaustive world-record or priority claim.
+- The Lean interval theorem is over the custom `ArchOrderedField` interface;
+  it is not yet a standard-real formalization.
+- No audit or endorsement of unrelated recent preprint claims.
+- No claim that stochastic search can reproduce an identical discovery run;
+  verification starts from the supplied fixed constructions.

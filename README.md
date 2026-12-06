@@ -78,6 +78,11 @@ lie beyond one or the other end of that reported range. This numerical
 comparison does not establish exhaustive priority over all subsequent work.
 See [references](docs/REFERENCES.md).
 
+A reader-facing summary of the latest research-stage progress is in the
+[2026-12-06 research note](docs/RESEARCH_UPDATE_2026-12-06.md). It is clearly
+separated from the verified release and does not claim a completed ordinary
+Hadwiger–Nelson result.
+
 The repository contains selected material from research snapshots dated
 **2026-12-03** and **2026-12-04**. Source hashes and transformations are
 recorded in [the source manifest](provenance/source-manifest.json), and the

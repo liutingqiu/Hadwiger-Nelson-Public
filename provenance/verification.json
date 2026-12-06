@@ -71,6 +71,12 @@
       "Quot.sound"
     ]
   },
+  "informational_files": {
+    "docs/RESEARCH_UPDATE_2026-12-06.md": {
+      "sha256": "aaab829ab397c5f47df734cb4a747edcae2caf0958b85ba1a9a557962da2b16d",
+      "status": "research_stage_note_only; not part of the verified certificate core"
+    }
+  },
   "artifact_sha256": {
     ".github/workflows/verify.yml": "c41378dc0597165b250e55e0f6bc220262d0c0ed58849e47f5ce9d6671cc34ef",
     "data/finite/graph_1614.json": "4c1deb323c8f0320cb0ed39c3ee9617a4c525f505026d8e76aa50d82b303eeba",

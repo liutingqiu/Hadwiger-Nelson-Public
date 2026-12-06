@@ -8,6 +8,11 @@
   "description": "File-level hashes for the research artifacts in this repository.",
   "files": [
     {
+      "path": "docs/RESEARCH_UPDATE_2026-12-06.md",
+      "sha256": "aaab829ab397c5f47df734cb4a747edcae2caf0958b85ba1a9a557962da2b16d",
+      "note": "Reader-facing research-stage status note; not part of the verified certificate core."
+    },
+    {
       "path": ".github/workflows/verify.yml",
       "sha256": "c41378dc0597165b250e55e0f6bc220262d0c0ed58849e47f5ce9d6671cc34ef",
       "note": "Public input or verification artifact."

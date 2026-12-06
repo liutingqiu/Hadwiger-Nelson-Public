@@ -52,6 +52,8 @@ Lean 版本固定为 4.19.0。形式化定理目前使用自定义的有序域�
 类型和标准欧氏距离的接口尚待补齐。请结合[状态说明](docs/STATUS.md)理解证明范围。
 
 研究探索和实现由 Gemini 辅助完成，独立复核及公开版整理由 Codex 辅助完成。
+最新一轮研究阶段进展见[2026-12-06 研究说明](docs/RESEARCH_UPDATE_2026-12-06.md)。
+这份说明与已经通过复现检查的公开证书分开，不宣称原始问题已经解决。
 公开版本的来源哈希和文件变换记录见
 [provenance/source-manifest.json](provenance/source-manifest.json)，验证摘要见
 [provenance/verification.json](provenance/verification.json)。

@@ -3,6 +3,11 @@
 Initial snapshot date: 2026-12-03 (Asia/Shanghai). Continuum-chain update
 prepared on 2026-12-05 from the source snapshot committed on 2026-12-04.
 
+The [2026-12-06 research note](RESEARCH_UPDATE_2026-12-06.md) records a
+research-stage ordinary-mathematics advance in a separate analytic route. It
+does not change the verified claims below: the downstream contradiction,
+standard-real Lean bridge and ordinary `d = 1` result remain open.
+
 ## Evidence levels
 
 1. Candidate search parameters are the JSON files under `data/track_b/`.

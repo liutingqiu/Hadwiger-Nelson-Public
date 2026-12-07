@@ -126,7 +126,7 @@
     "data/track_b/checkpoints_v5/t2u_splitM22_d0.6615_polygons.json": "58427d3c6c26e1afc5e76c6dbd9c02df6c85c3ca988c99e22b0431eb210e9b40",
     "data/track_b/checkpoints_v5/target2_lower_best_t2l_4p_d0.320_polygons.json": "ab6cac47352258074025f2b593b7a0bce253362fbbdd15d6aff0951c5f9a4b70",
     "data/track_b/checkpoints_v5/target2_upper_best_t2u_splitM22_d0.6615_polygons.json": "2fddf99dbfa2cca65543368d11abc374448ed2e3155e7088dae83887af32195b",
-    "docs/ANNULUS_714.md": "8cbe09b6ac598dd0052d2d46caba4841fb5657031700e6476bd323b67e8f73f9",
+    "docs/ANNULUS_714.md": "6deaa0cb184d80e7d028ad515f66110da8a5efa31204f0478f6349130235437f",
     "docs/RESEARCH_UPDATE_2026-12-06.md": "aaab829ab397c5f47df734cb4a747edcae2caf0958b85ba1a9a557962da2b16d",
     "lean/HadwigerNelson.lean": "ad580ac986d3f095c5216019530be02ca886f91110e2e1fc2228a01991544171",
     "lean/HadwigerNelson/Algebra.lean": "ed4f872fe2af881fabdd28e7d8178505d122218e21517026bcf87ef663444eda",

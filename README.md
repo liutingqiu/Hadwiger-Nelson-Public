@@ -26,6 +26,7 @@ over the standard real plane.
 | Newer upper endpoint construction | `d = 1323/2000 = 0.6615` | Rational certificate and Lean module |
 | Continuum interval theorem | `319/1000 < d < 1323/2000` | 13 overlapping certificates and Lean theorem over `ArchOrderedField` |
 | Finite five-chromatic unit-distance graph | 1,614 vertices, 9,953 edges | Exact edge checks, five-color witness, four-color CNF and RUP proof |
+| Four-chromatic graph in an open annulus | 714 vertices, 1,779 edges; half-width `403/1000` | All-pairs exact geometry, four-color witness, three-color CNF and RUP proof |
 | Classical examples | Moser spindle and Isbell coloring | Included Lean modules |
 
 The finite graph is a verification example; we do not claim it is the smallest
@@ -49,6 +50,7 @@ recommended. No GPU, SAT solver, NumPy or PyTorch is required.
 python3 -B tools/verify_release.py
 python3 -B tools/export_lean_continuum_chain.py --check
 python3 -B tools/verify_finite.py
+python3 -B tools/verify_annulus.py
 python3 -B -m unittest discover -s tests -v
 python3 -B tools/check_public_files.py
 ```
@@ -78,13 +80,15 @@ lie beyond one or the other end of that reported range. This numerical
 comparison does not establish exhaustive priority over all subsequent work.
 See [references](docs/REFERENCES.md).
 
-A reader-facing summary of the latest research-stage progress is in the
-[2026-12-06 research note](docs/RESEARCH_UPDATE_2026-12-06.md). It is clearly
-separated from the verified release and does not claim a completed ordinary
-Hadwiger–Nelson result.
+The [2026-12-07 annulus result](docs/ANNULUS_714.md) adds a separately checked
+finite four-chromatic graph inside a specified annulus, with a quantitative
+area consequence for Borel proper colorings. It gives no new chromatic bound
+for the whole plane. The earlier
+[2026-12-06 research note](docs/RESEARCH_UPDATE_2026-12-06.md) records a
+separate analytic route at the ordinary-mathematics stage.
 
 The repository contains selected material from research snapshots dated
-**2026-12-03** and **2026-12-04**. Source hashes and transformations are
+**2026-12-03**, **2026-12-04** and **2026-12-07**. Public file hashes are
 recorded in [the source manifest](provenance/source-manifest.json), and the
 machine-readable verification summary is in
 [provenance/verification.json](provenance/verification.json).

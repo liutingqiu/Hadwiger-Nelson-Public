@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "verified_at": "2026-12-05",
+  "verified_at": "2026-12-07",
   "checks": [
     {
       "command": "python3 -B tools/verify_release.py",
@@ -35,7 +35,8 @@
     {
       "command": "python3 -B -m unittest discover -s tests -v",
       "status": "pass",
-      "tests": 4
+      "tests": 8,
+      "verified_at": "2026-12-07"
     },
     {
       "command": "python3 -B tools/check_public_files.py",
@@ -48,6 +49,25 @@
       "certificates": 13,
       "interval": "319/1000 < d < 1323/2000",
       "scope": "Public JSON inputs regenerate both checked-in Lean chain modules byte for byte"
+    },
+    {
+      "command": "python3 -B tools/verify_annulus.py",
+      "status": "pass",
+      "verified_at": "2026-12-07",
+      "vertices": 714,
+      "pairs_checked": 254541,
+      "edges": 1779,
+      "exact_unit_pairs": "pass",
+      "four_color_witness": "pass",
+      "three_color_unsat": "pass",
+      "annulus_open_half_width": "403/1000",
+      "disjoint_sampling_disks": 714,
+      "sampling_disk_radius": "1/2500",
+      "cnf_variables": 2142,
+      "cnf_clauses": 6051,
+      "proof_records": 2712,
+      "rup_additions": 2395,
+      "scope": "Exact finite graph, strict annulus bounds, disjoint vertex disks, four-color witness, unpinned three-color CNF and positive-hint RUP proof; no new Lean theorem."
     }
   ],
   "formalization_scope": {
@@ -78,7 +98,11 @@
     }
   },
   "artifact_sha256": {
-    ".github/workflows/verify.yml": "c41378dc0597165b250e55e0f6bc220262d0c0ed58849e47f5ce9d6671cc34ef",
+    ".github/workflows/verify.yml": "dd82eae04306e54d2968aa1ba01e07f44b6a29afbc9dbfbc3c951bed945fefda",
+    "data/finite/annulus_714.json": "2dc70645d5d486e1252b503edd7777ac5a2cca4fb7c34641322aa651fb13cbae",
+    "data/finite/annulus_714_k3.cnf.gz": "517a49b553d0ea6b833f0e151324533aa08a222f21f23be12c6bbd9811d19acf",
+    "data/finite/annulus_714_k3.lrat.gz": "f99598ad12342e1a4ed8d355e02e0d9291b729c937c60ad07e3b7d235e1db935",
+    "data/finite/annulus_714_k4_witness.json": "91692014739808860cc56f3515dfb36e8a6bd33f7471070946cf537d1ebbc753",
     "data/finite/graph_1614.json": "4c1deb323c8f0320cb0ed39c3ee9617a4c525f505026d8e76aa50d82b303eeba",
     "data/finite/graph_1614_k4.cnf.gz": "0c0b25fb6ee019b31f64abdfa64d29dff9da7c8b2d146df1b3915bfb5212e609",
     "data/finite/graph_1614_k4.lrat.gz": "1e1635eef933f4d749177ea6d1cd2923213750354ac8dca56b10adb1d4e98c56",
@@ -102,6 +126,8 @@
     "data/track_b/checkpoints_v5/t2u_splitM22_d0.6615_polygons.json": "58427d3c6c26e1afc5e76c6dbd9c02df6c85c3ca988c99e22b0431eb210e9b40",
     "data/track_b/checkpoints_v5/target2_lower_best_t2l_4p_d0.320_polygons.json": "ab6cac47352258074025f2b593b7a0bce253362fbbdd15d6aff0951c5f9a4b70",
     "data/track_b/checkpoints_v5/target2_upper_best_t2u_splitM22_d0.6615_polygons.json": "2fddf99dbfa2cca65543368d11abc374448ed2e3155e7088dae83887af32195b",
+    "docs/ANNULUS_714.md": "8cbe09b6ac598dd0052d2d46caba4841fb5657031700e6476bd323b67e8f73f9",
+    "docs/RESEARCH_UPDATE_2026-12-06.md": "aaab829ab397c5f47df734cb4a747edcae2caf0958b85ba1a9a557962da2b16d",
     "lean/HadwigerNelson.lean": "ad580ac986d3f095c5216019530be02ca886f91110e2e1fc2228a01991544171",
     "lean/HadwigerNelson/Algebra.lean": "ed4f872fe2af881fabdd28e7d8178505d122218e21517026bcf87ef663444eda",
     "lean/HadwigerNelson/ColoringLRAT.lean": "c294133538e8da0781d675c8aec959cdc70fb7b0353a99799a1d7382210c0fbc",
@@ -123,11 +149,13 @@
     "lean/lake-manifest.json": "2a80b02385ae3e0b57429be7f3e02fc2f59672d60098278a3e242b2f64adedb7",
     "lean/lakefile.toml": "33b7ebc62ad4e3635b97dcfdfb2fad0054c67bfbc7e0553b88f00e6f2f022fa2",
     "lean/lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+    "tests/test_annulus.py": "f1f2a99baff578abfba5f23d5fab6ef4099b93d41bf80bc280cbdc2b855ccac8",
     "tests/test_verifier.py": "f101158450a5c385946a7f8e8a892e00168fcd702693c1d022a312db4ece7131",
+    "tools/check_public_files.py": "1f01af57b7115244aca43904c55701bc883215527b6773dee761c0f4257f4046",
     "tools/cluster_certificate.py": "396ab1162c87f8ef4c5899b47f28afee2e41c7d422a76ef82127a1b6365b8272",
     "tools/export_lean_continuum_chain.py": "dacb6d6ab46f39fb22a801e94eb33ba5aec3597ce258c01dd523a9c70d8ba5fe",
+    "tools/verify_annulus.py": "a4fdbdf021495f0040b24a3aa5b00f4568af016e1d6685bdb6e63094595230f6",
     "tools/verify_finite.py": "ca8773cb9ce0d281a2d08143f39ea4e2b7d8a96e1d31e1ddd7304dbb2c0dcc03",
-    "tools/verify_release.py": "feb04bacf88c8340111d44c92c3ac05d541c4c1bbcd70d41718e2f49d49e1b24",
-    "tools/check_public_files.py": "1f01af57b7115244aca43904c55701bc883215527b6773dee761c0f4257f4046"
+    "tools/verify_release.py": "feb04bacf88c8340111d44c92c3ac05d541c4c1bbcd70d41718e2f49d49e1b24"
   }
 }

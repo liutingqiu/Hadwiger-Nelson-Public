@@ -3,19 +3,35 @@
   "release_version": "0.1.0",
   "snapshot_dates": [
     "2026-12-03",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-07"
   ],
   "description": "File-level hashes for the research artifacts in this repository.",
   "files": [
     {
-      "path": "docs/RESEARCH_UPDATE_2026-12-06.md",
-      "sha256": "aaab829ab397c5f47df734cb4a747edcae2caf0958b85ba1a9a557962da2b16d",
-      "note": "Reader-facing research-stage status note; not part of the verified certificate core."
+      "path": ".github/workflows/verify.yml",
+      "sha256": "dd82eae04306e54d2968aa1ba01e07f44b6a29afbc9dbfbc3c951bed945fefda",
+      "note": "Public input or verification artifact."
     },
     {
-      "path": ".github/workflows/verify.yml",
-      "sha256": "c41378dc0597165b250e55e0f6bc220262d0c0ed58849e47f5ce9d6671cc34ef",
-      "note": "Public input or verification artifact."
+      "path": "data/finite/annulus_714.json",
+      "sha256": "2dc70645d5d486e1252b503edd7777ac5a2cca4fb7c34641322aa651fb13cbae",
+      "note": "Public annulus geometry, coloring, proof or verification artifact."
+    },
+    {
+      "path": "data/finite/annulus_714_k3.cnf.gz",
+      "sha256": "517a49b553d0ea6b833f0e151324533aa08a222f21f23be12c6bbd9811d19acf",
+      "note": "Public annulus geometry, coloring, proof or verification artifact."
+    },
+    {
+      "path": "data/finite/annulus_714_k3.lrat.gz",
+      "sha256": "f99598ad12342e1a4ed8d355e02e0d9291b729c937c60ad07e3b7d235e1db935",
+      "note": "Public annulus geometry, coloring, proof or verification artifact."
+    },
+    {
+      "path": "data/finite/annulus_714_k4_witness.json",
+      "sha256": "91692014739808860cc56f3515dfb36e8a6bd33f7471070946cf537d1ebbc753",
+      "note": "Public annulus geometry, coloring, proof or verification artifact."
     },
     {
       "path": "data/finite/graph_1614.json",
@@ -133,6 +149,16 @@
       "note": "Public input or verification artifact."
     },
     {
+      "path": "docs/ANNULUS_714.md",
+      "sha256": "8cbe09b6ac598dd0052d2d46caba4841fb5657031700e6476bd323b67e8f73f9",
+      "note": "Public annulus geometry, coloring, proof or verification artifact."
+    },
+    {
+      "path": "docs/RESEARCH_UPDATE_2026-12-06.md",
+      "sha256": "aaab829ab397c5f47df734cb4a747edcae2caf0958b85ba1a9a557962da2b16d",
+      "note": "Reader-facing research-stage status note; not part of the verified certificate core."
+    },
+    {
       "path": "lean/HadwigerNelson.lean",
       "sha256": "ad580ac986d3f095c5216019530be02ca886f91110e2e1fc2228a01991544171",
       "note": "Public artifact; generated source is checked by the accompanying verification command."
@@ -238,6 +264,11 @@
       "note": "Public artifact; generated source is checked by the accompanying verification command."
     },
     {
+      "path": "tests/test_annulus.py",
+      "sha256": "f1f2a99baff578abfba5f23d5fab6ef4099b93d41bf80bc280cbdc2b855ccac8",
+      "note": "Public annulus geometry, coloring, proof or verification artifact."
+    },
+    {
       "path": "tests/test_verifier.py",
       "sha256": "f101158450a5c385946a7f8e8a892e00168fcd702693c1d022a312db4ece7131",
       "note": "Public input or verification artifact."
@@ -256,6 +287,11 @@
       "path": "tools/export_lean_continuum_chain.py",
       "sha256": "dacb6d6ab46f39fb22a801e94eb33ba5aec3597ce258c01dd523a9c70d8ba5fe",
       "note": "Public artifact; generated source is checked by the accompanying verification command."
+    },
+    {
+      "path": "tools/verify_annulus.py",
+      "sha256": "a4fdbdf021495f0040b24a3aa5b00f4568af016e1d6685bdb6e63094595230f6",
+      "note": "Public annulus geometry, coloring, proof or verification artifact."
     },
     {
       "path": "tools/verify_finite.py",

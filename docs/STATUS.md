@@ -8,6 +8,10 @@ research-stage ordinary-mathematics advance in a separate analytic route. It
 does not change the verified claims below: the downstream contradiction,
 standard-real Lean bridge and ordinary `d = 1` result remain open.
 
+The [2026-12-07 annulus result](ANNULUS_714.md) adds an independently checked
+finite four-chromatic subgraph inside a specified open annulus. It does not
+change the interval theorem's formalization scope or the whole-plane bounds.
+
 ## Evidence levels
 
 1. Candidate search parameters are the JSON files under `data/track_b/`.
@@ -56,6 +60,22 @@ The CNF includes valid symmetry breaking that pins distinct colors to vertices
 of a clique. The verifier checks the graph encoding and this condition before
 checking the proof. The finite-graph certificate is not claimed to have been
 embedded in a complete Lean proof.
+
+## Finite annulus graph
+
+The 714-point selection from the existing public graph has 1,779 unit edges.
+`python3 -B tools/verify_annulus.py` checks every one of the 254,541 unordered
+pairs, the stored four-coloring, the unrestricted three-color CNF and its
+positive-hint RUP proof. The graph therefore has chromatic number exactly
+four. It lies in the open annulus centered at `(-1/16,-1/8)` with radii
+`597/1000` and `1403/1000`, which consequently cannot be three-colored.
+
+The same checker verifies 714 pairwise disjoint vertex disks of radius
+`1/2500` contained in the annulus, using rational outward bounds. A separate
+ordinary integration argument in [the result note](ANNULUS_714.md) gives the
+stated area bound for Borel proper colorings. Neither that area argument nor
+the finite-graph certificate is claimed as a new Lean theorem. A
+four-coloring of the entire annulus is not supplied.
 
 ## Claims outside this release
 

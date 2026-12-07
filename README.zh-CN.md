@@ -25,6 +25,11 @@
 另外提供一张 1,614 顶点、9,953 条单位边的五色图，并附上五着色方案、四色不可行
 证明和独立检查程序。这是可复核的计算成果，不是最小五色图纪录的声明。
 
+2026-12-07 新增了上述图中的一张 714 点、1,779 条单位边的子图，所有点都在
+内外半径为 `0.597`、`1.403` 的指定开圆环内。它的四色方案和三色不可行证书
+均已独立复核，因此这个圆环不能三着色。详见[圆环四色图说明](docs/ANNULUS_714.md)。
+这项成果是一个局部几何障碍，尚未改变整个平面的色数界限。
+
 ## 如何自己检查
 
 只需 Python 3.11 或以上版本，无需显卡或第三方 Python 库：
@@ -33,6 +38,7 @@
 python3 -B tools/verify_release.py
 python3 -B tools/export_lean_continuum_chain.py --check
 python3 -B tools/verify_finite.py
+python3 -B tools/verify_annulus.py
 python3 -B -m unittest discover -s tests -v
 python3 -B tools/check_public_files.py
 ```
@@ -52,8 +58,9 @@ Lean 版本固定为 4.19.0。形式化定理目前使用自定义的有序域�
 类型和标准欧氏距离的接口尚待补齐。请结合[状态说明](docs/STATUS.md)理解证明范围。
 
 研究探索和实现由 Gemini 辅助完成，独立复核及公开版整理由 Codex 辅助完成。
-最新一轮研究阶段进展见[2026-12-06 研究说明](docs/RESEARCH_UPDATE_2026-12-06.md)。
-这份说明与已经通过复现检查的公开证书分开，不宣称原始问题已经解决。
+最新公开证书见[2026-12-07 圆环四色图说明](docs/ANNULUS_714.md)。
+较早的普通数学路线进展见[2026-12-06 研究说明](docs/RESEARCH_UPDATE_2026-12-06.md)。
+各项成果均保留自己的验证范围，不宣称原始问题已经解决。
 公开版本的来源哈希和文件变换记录见
 [provenance/source-manifest.json](provenance/source-manifest.json)，验证摘要见
 [provenance/verification.json](provenance/verification.json)。

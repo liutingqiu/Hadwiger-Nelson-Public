@@ -1,0 +1,494 @@
+[
+  {
+    "root_id": "r000",
+    "minimal_polynomial_coefficients": [
+      11,
+      0,
+      -26,
+      0,
+      11
+    ],
+    "rational_isolating_interval": [
+      "-17115219523259967/23036696625859451",
+      "-13614508953324415/18324819733778298"
+    ],
+    "t_approx_display_only": -0.7429545911564234,
+    "phi_approx_display_only": -1.277953555066321,
+    "label_edge_count": 222,
+    "additional_label_unit_pairs": 21,
+    "collision_pair_count": 3,
+    "geometric_vertex_count": 67,
+    "geometric_edge_count": 204
+  },
+  {
+    "root_id": "r001",
+    "minimal_polynomial_coefficients": [
+      83,
+      234,
+      559,
+      2312,
+      6254,
+      8764,
+      6254,
+      2312,
+      559,
+      234,
+      83
+    ],
+    "rational_isolating_interval": [
+      "-5641807202707043/8145978075109024",
+      "-34588090664041121/49940350332065835"
+    ],
+    "t_approx_display_only": -0.692588066244155,
+    "phi_approx_display_only": -1.2114683430349376,
+    "label_edge_count": 204,
+    "additional_label_unit_pairs": 3,
+    "collision_pair_count": 0,
+    "geometric_vertex_count": 69,
+    "geometric_edge_count": 204
+  },
+  {
+    "root_id": "r002",
+    "minimal_polynomial_coefficients": [
+      13,
+      28,
+      13
+    ],
+    "rational_isolating_interval": [
+      "-23932096189085169/35338782018504263",
+      "-5703342914709547/8421710762286798"
+    ],
+    "t_approx_display_only": -0.6772190444071822,
+    "phi_approx_display_only": -1.190545120101963,
+    "label_edge_count": 204,
+    "additional_label_unit_pairs": 3,
+    "collision_pair_count": 0,
+    "geometric_vertex_count": 69,
+    "geometric_edge_count": 204
+  },
+  {
+    "root_id": "r003",
+    "minimal_polynomial_coefficients": [
+      1,
+      -30,
+      -70,
+      -30,
+      1
+    ],
+    "rational_isolating_interval": [
+      "-8564606722249034/13824793854136089",
+      "-4913341727130017/7931004740245721"
+    ],
+    "t_approx_display_only": -0.6195106279784912,
+    "phi_approx_display_only": -1.1092843190554498,
+    "label_edge_count": 234,
+    "additional_label_unit_pairs": 33,
+    "collision_pair_count": 6,
+    "geometric_vertex_count": 63,
+    "geometric_edge_count": 195
+  },
+  {
+    "root_id": "r004",
+    "minimal_polynomial_coefficients": [
+      7,
+      16,
+      7
+    ],
+    "rational_isolating_interval": [
+      "-5009166567283159/8496250175961703",
+      "-7195626063091745/12204792630374904"
+    ],
+    "t_approx_display_only": -0.5895738076846547,
+    "phi_approx_display_only": -1.0654358165107394,
+    "label_edge_count": 204,
+    "additional_label_unit_pairs": 3,
+    "collision_pair_count": 0,
+    "geometric_vertex_count": 69,
+    "geometric_edge_count": 204
+  },
+  {
+    "root_id": "r005",
+    "minimal_polynomial_coefficients": [
+      1,
+      112,
+      258,
+      112,
+      1
+    ],
+    "rational_isolating_interval": [
+      "-6985420870427606/12358004234721581",
+      "-8628227461383195/15264315992371616"
+    ],
+    "t_approx_display_only": -0.5652547723524052,
+    "phi_approx_display_only": -1.0289592858824563,
+    "label_edge_count": 204,
+    "additional_label_unit_pairs": 3,
+    "collision_pair_count": 0,
+    "geometric_vertex_count": 69,
+    "geometric_edge_count": 204
+  },
+  {
+    "root_id": "r006",
+    "minimal_polynomial_coefficients": [
+      5,
+      12,
+      5
+    ],
+    "rational_isolating_interval": [
+      "-14539945233207244/27092642842021687",
+      "-4383958437351361/8168739171463082"
+    ],
+    "t_approx_display_only": -0.53667504192892,
+    "phi_approx_display_only": -0.9851107833377456,
+    "label_edge_count": 207,
+    "additional_label_unit_pairs": 6,
+    "collision_pair_count": 0,
+    "geometric_vertex_count": 69,
+    "geometric_edge_count": 207
+  },
+  {
+    "root_id": "r007",
+    "minimal_polynomial_coefficients": [
+      11,
+      28,
+      11
+    ],
+    "rational_isolating_interval": [
+      "-2665046403666242/5490057139065511",
+      "-12419793263728265/25585060950326448"
+    ],
+    "t_approx_display_only": -0.48543145110505576,
+    "phi_approx_display_only": -0.9038499822912324,
+    "label_edge_count": 204,
+    "additional_label_unit_pairs": 3,
+    "collision_pair_count": 0,
+    "geometric_vertex_count": 69,
+    "geometric_edge_count": 204
+  },
+  {
+    "root_id": "r008",
+    "minimal_polynomial_coefficients": [
+      1,
+      4,
+      1
+    ],
+    "rational_isolating_interval": [
+      "-5170128475599457/19295182152595802",
+      "-2984975067132296/11140078609864049"
+    ],
+    "t_approx_display_only": -0.2679491924311227,
+    "phi_approx_display_only": -0.5235987755982988,
+    "label_edge_count": 705,
+    "additional_label_unit_pairs": 504,
+    "collision_pair_count": 114,
+    "geometric_vertex_count": 21,
+    "geometric_edge_count": 45
+  },
+  {
+    "root_id": "r009",
+    "minimal_polynomial_coefficients": [
+      1,
+      14,
+      1
+    ],
+    "rational_isolating_interval": [
+      "-692665874901013/9647591076297901",
+      "-746243766783074/10393834843080975"
+    ],
+    "t_approx_display_only": -0.07179676972449082,
+    "phi_approx_display_only": -0.14334756890536535,
+    "label_edge_count": 204,
+    "additional_label_unit_pairs": 3,
+    "collision_pair_count": 0,
+    "geometric_vertex_count": 69,
+    "geometric_edge_count": 204
+  },
+  {
+    "root_id": "r010",
+    "minimal_polynomial_coefficients": [
+      1,
+      30,
+      -70,
+      30,
+      1
+    ],
+    "rational_isolating_interval": [
+      "-410361010764901/13214705675441216",
+      "-386847207456461/12457499259919277"
+    ],
+    "t_approx_display_only": -0.031053359858595544,
+    "phi_approx_display_only": -0.06208676785885208,
+    "label_edge_count": 234,
+    "additional_label_unit_pairs": 33,
+    "collision_pair_count": 6,
+    "geometric_vertex_count": 63,
+    "geometric_edge_count": 195
+  },
+  {
+    "root_id": "r011",
+    "minimal_polynomial_coefficients": [
+      1,
+      112,
+      258,
+      112,
+      1
+    ],
+    "rational_isolating_interval": [
+      "-59970158164009/6576118372824412",
+      "-237993773461703/26097567093271293"
+    ],
+    "t_approx_display_only": -0.009119385443521465,
+    "phi_approx_display_only": -0.018238265314141567,
+    "label_edge_count": 204,
+    "additional_label_unit_pairs": 3,
+    "collision_pair_count": 0,
+    "geometric_vertex_count": 69,
+    "geometric_edge_count": 204
+  },
+  {
+    "root_id": "r012",
+    "minimal_polynomial_coefficients": [
+      1,
+      -112,
+      258,
+      -112,
+      1
+    ],
+    "rational_isolating_interval": [
+      "237993773461703/26097567093271293",
+      "59970158164009/6576118372824412"
+    ],
+    "t_approx_display_only": 0.009119385443521465,
+    "phi_approx_display_only": 0.018238265314141567,
+    "label_edge_count": 204,
+    "additional_label_unit_pairs": 3,
+    "collision_pair_count": 0,
+    "geometric_vertex_count": 69,
+    "geometric_edge_count": 204
+  },
+  {
+    "root_id": "r013",
+    "minimal_polynomial_coefficients": [
+      1,
+      -30,
+      -70,
+      -30,
+      1
+    ],
+    "rational_isolating_interval": [
+      "386847207456461/12457499259919277",
+      "410361010764901/13214705675441216"
+    ],
+    "t_approx_display_only": 0.031053359858595544,
+    "phi_approx_display_only": 0.06208676785885208,
+    "label_edge_count": 234,
+    "additional_label_unit_pairs": 33,
+    "collision_pair_count": 6,
+    "geometric_vertex_count": 63,
+    "geometric_edge_count": 195
+  },
+  {
+    "root_id": "r014",
+    "minimal_polynomial_coefficients": [
+      1,
+      -14,
+      1
+    ],
+    "rational_isolating_interval": [
+      "746243766783074/10393834843080975",
+      "692665874901013/9647591076297901"
+    ],
+    "t_approx_display_only": 0.07179676972449082,
+    "phi_approx_display_only": 0.14334756890536535,
+    "label_edge_count": 204,
+    "additional_label_unit_pairs": 3,
+    "collision_pair_count": 0,
+    "geometric_vertex_count": 69,
+    "geometric_edge_count": 204
+  },
+  {
+    "root_id": "r015",
+    "minimal_polynomial_coefficients": [
+      1,
+      -4,
+      1
+    ],
+    "rational_isolating_interval": [
+      "2984975067132296/11140078609864049",
+      "5170128475599457/19295182152595802"
+    ],
+    "t_approx_display_only": 0.2679491924311227,
+    "phi_approx_display_only": 0.5235987755982988,
+    "label_edge_count": 705,
+    "additional_label_unit_pairs": 504,
+    "collision_pair_count": 114,
+    "geometric_vertex_count": 21,
+    "geometric_edge_count": 45
+  },
+  {
+    "root_id": "r016",
+    "minimal_polynomial_coefficients": [
+      11,
+      -28,
+      11
+    ],
+    "rational_isolating_interval": [
+      "12419793263728265/25585060950326448",
+      "2665046403666242/5490057139065511"
+    ],
+    "t_approx_display_only": 0.48543145110505576,
+    "phi_approx_display_only": 0.9038499822912324,
+    "label_edge_count": 204,
+    "additional_label_unit_pairs": 3,
+    "collision_pair_count": 0,
+    "geometric_vertex_count": 69,
+    "geometric_edge_count": 204
+  },
+  {
+    "root_id": "r017",
+    "minimal_polynomial_coefficients": [
+      5,
+      -12,
+      5
+    ],
+    "rational_isolating_interval": [
+      "4383958437351361/8168739171463082",
+      "14539945233207244/27092642842021687"
+    ],
+    "t_approx_display_only": 0.53667504192892,
+    "phi_approx_display_only": 0.9851107833377456,
+    "label_edge_count": 207,
+    "additional_label_unit_pairs": 6,
+    "collision_pair_count": 0,
+    "geometric_vertex_count": 69,
+    "geometric_edge_count": 207
+  },
+  {
+    "root_id": "r018",
+    "minimal_polynomial_coefficients": [
+      1,
+      -112,
+      258,
+      -112,
+      1
+    ],
+    "rational_isolating_interval": [
+      "8628227461383195/15264315992371616",
+      "6985420870427606/12358004234721581"
+    ],
+    "t_approx_display_only": 0.5652547723524052,
+    "phi_approx_display_only": 1.0289592858824563,
+    "label_edge_count": 204,
+    "additional_label_unit_pairs": 3,
+    "collision_pair_count": 0,
+    "geometric_vertex_count": 69,
+    "geometric_edge_count": 204
+  },
+  {
+    "root_id": "r019",
+    "minimal_polynomial_coefficients": [
+      7,
+      -16,
+      7
+    ],
+    "rational_isolating_interval": [
+      "7195626063091745/12204792630374904",
+      "5009166567283159/8496250175961703"
+    ],
+    "t_approx_display_only": 0.5895738076846547,
+    "phi_approx_display_only": 1.0654358165107394,
+    "label_edge_count": 204,
+    "additional_label_unit_pairs": 3,
+    "collision_pair_count": 0,
+    "geometric_vertex_count": 69,
+    "geometric_edge_count": 204
+  },
+  {
+    "root_id": "r020",
+    "minimal_polynomial_coefficients": [
+      1,
+      30,
+      -70,
+      30,
+      1
+    ],
+    "rational_isolating_interval": [
+      "4913341727130017/7931004740245721",
+      "8564606722249034/13824793854136089"
+    ],
+    "t_approx_display_only": 0.6195106279784912,
+    "phi_approx_display_only": 1.1092843190554498,
+    "label_edge_count": 234,
+    "additional_label_unit_pairs": 33,
+    "collision_pair_count": 6,
+    "geometric_vertex_count": 63,
+    "geometric_edge_count": 195
+  },
+  {
+    "root_id": "r021",
+    "minimal_polynomial_coefficients": [
+      13,
+      -28,
+      13
+    ],
+    "rational_isolating_interval": [
+      "5703342914709547/8421710762286798",
+      "23932096189085169/35338782018504263"
+    ],
+    "t_approx_display_only": 0.6772190444071822,
+    "phi_approx_display_only": 1.190545120101963,
+    "label_edge_count": 204,
+    "additional_label_unit_pairs": 3,
+    "collision_pair_count": 0,
+    "geometric_vertex_count": 69,
+    "geometric_edge_count": 204
+  },
+  {
+    "root_id": "r022",
+    "minimal_polynomial_coefficients": [
+      83,
+      -234,
+      559,
+      -2312,
+      6254,
+      -8764,
+      6254,
+      -2312,
+      559,
+      -234,
+      83
+    ],
+    "rational_isolating_interval": [
+      "34588090664041121/49940350332065835",
+      "5641807202707043/8145978075109024"
+    ],
+    "t_approx_display_only": 0.692588066244155,
+    "phi_approx_display_only": 1.2114683430349376,
+    "label_edge_count": 204,
+    "additional_label_unit_pairs": 3,
+    "collision_pair_count": 0,
+    "geometric_vertex_count": 69,
+    "geometric_edge_count": 204
+  },
+  {
+    "root_id": "r023",
+    "minimal_polynomial_coefficients": [
+      11,
+      0,
+      -26,
+      0,
+      11
+    ],
+    "rational_isolating_interval": [
+      "13614508953324415/18324819733778298",
+      "17115219523259967/23036696625859451"
+    ],
+    "t_approx_display_only": 0.7429545911564234,
+    "phi_approx_display_only": 1.277953555066321,
+    "label_edge_count": 222,
+    "additional_label_unit_pairs": 21,
+    "collision_pair_count": 3,
+    "geometric_vertex_count": 67,
+    "geometric_edge_count": 204
+  }
+]

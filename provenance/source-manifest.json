@@ -4,14 +4,25 @@
   "snapshot_dates": [
     "2026-12-03",
     "2026-12-04",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08"
   ],
   "description": "File-level hashes for the research artifacts in this repository.",
   "files": [
     {
       "path": ".github/workflows/verify.yml",
-      "sha256": "dd82eae04306e54d2968aa1ba01e07f44b6a29afbc9dbfbc3c951bed945fefda",
+      "sha256": "056387356a2ad6f955d7974eed6ccaeb6b26c69ae8dc5e38c3dee722cd6655a2",
       "note": "Public input or verification artifact."
+    },
+    {
+      "path": "README.md",
+      "note": "Public phase-family coordinate, exact classification, reproduction or verification artifact.",
+      "sha256": "4470d665fb22a0c57586bf89480bca44599b7c5200abf7f2f03c10a231860d35"
+    },
+    {
+      "path": "README.zh-CN.md",
+      "note": "Public phase-family coordinate, exact classification, reproduction or verification artifact.",
+      "sha256": "49ac86d057547187ad7b8828eef2edaba850c96a9b8be8669ad6f5997e990066"
     },
     {
       "path": "data/finite/annulus_714.json",
@@ -52,6 +63,56 @@
       "path": "data/finite/graph_1614_k5_witness.json",
       "sha256": "fef998bbb69ec4da8859185b429539991530ecf07181b90305c684cdb91a5630",
       "note": "Public input or verification artifact."
+    },
+    {
+      "path": "data/phase_family/classification.json",
+      "note": "Public phase-family coordinate, exact classification, reproduction or verification artifact.",
+      "sha256": "64091a0b54d1b23237e7a11333df6aaf82bde10c80c49cce5d1dd18d013538a1"
+    },
+    {
+      "path": "data/phase_family/counterexamples.json",
+      "note": "Public phase-family coordinate, exact classification, reproduction or verification artifact.",
+      "sha256": "e5a03df88c02a2880bac248be3710e7364fd828b45bf6a34ae2480cca9931d80"
+    },
+    {
+      "path": "data/phase_family/equation-classification.json",
+      "note": "Public phase-family coordinate, exact classification, reproduction or verification artifact.",
+      "sha256": "5c8d3665ac3fd021cca287953261fa64ac9763c37432dfc5f238c1c3d56d7d56"
+    },
+    {
+      "path": "data/phase_family/equation-factors.json",
+      "note": "Public phase-family coordinate, exact classification, reproduction or verification artifact.",
+      "sha256": "dccb6984d745ba063878f7aecd23a3c6036a7f7fa8b2dbf93a4825f6e68b4305"
+    },
+    {
+      "path": "data/phase_family/equations.json",
+      "note": "Public phase-family coordinate, exact classification, reproduction or verification artifact.",
+      "sha256": "fb0c4cadb329ee9b0b2fa15721711e702ae6f7ce3d228e0e6ff93da3b61f86d9"
+    },
+    {
+      "path": "data/phase_family/factor-catalog.json",
+      "note": "Public phase-family coordinate, exact classification, reproduction or verification artifact.",
+      "sha256": "a72b9382035d65324ce7a72984e87525d86bc20040f1e33165f4b8a8c610be03"
+    },
+    {
+      "path": "data/phase_family/geometry.json",
+      "note": "Public phase-family coordinate, exact classification, reproduction or verification artifact.",
+      "sha256": "c4863210c967233a441daeba4701ceca11717bbefaef0f0e5616985f17dced9e"
+    },
+    {
+      "path": "data/phase_family/phase-graphs.json",
+      "note": "Public phase-family coordinate, exact classification, reproduction or verification artifact.",
+      "sha256": "8dd3144448c9c47d7683000bc5bcd0e78d22e257ec6d1add92a0b8a9984a6b7f"
+    },
+    {
+      "path": "data/phase_family/phase-table.json",
+      "note": "Public phase-family coordinate, exact classification, reproduction or verification artifact.",
+      "sha256": "1cb3199a0c9f908768153a3a7cfb2f7dfe4f714b0947b2a5e1680cd40c799dc3"
+    },
+    {
+      "path": "data/phase_family/root-catalog.json",
+      "note": "Public phase-family coordinate, exact classification, reproduction or verification artifact.",
+      "sha256": "fac05c73f913d214d582a277ac727b5feb827c61de99e12832ab9eb27d5ee1b6"
     },
     {
       "path": "data/track_b/checkpoints_v2/cal_pd_M12c5_d0.45_polygons.json",
@@ -154,9 +215,19 @@
       "note": "Public annulus geometry, coloring, proof or verification artifact."
     },
     {
+      "path": "docs/PHASE_FAMILY_69.md",
+      "note": "Public phase-family coordinate, exact classification, reproduction or verification artifact.",
+      "sha256": "b09fb0c1e02f4a32ea327d6d9fdf653f130f1827cdc278b08a971bfbb92b3739"
+    },
+    {
       "path": "docs/RESEARCH_UPDATE_2026-12-06.md",
       "sha256": "aaab829ab397c5f47df734cb4a747edcae2caf0958b85ba1a9a557962da2b16d",
       "note": "Reader-facing research-stage status note; not part of the verified certificate core."
+    },
+    {
+      "path": "docs/STATUS.md",
+      "note": "Public phase-family coordinate, exact classification, reproduction or verification artifact.",
+      "sha256": "b2a4189cd8c2c6fc82440609774ca3d8a385a7ebceae645d1a80a47539e15ed9"
     },
     {
       "path": "lean/HadwigerNelson.lean",
@@ -264,6 +335,11 @@
       "note": "Public artifact; generated source is checked by the accompanying verification command."
     },
     {
+      "path": "requirements-phase.txt",
+      "note": "Public phase-family coordinate, exact classification, reproduction or verification artifact.",
+      "sha256": "47fd19021144e071cc43b6e265aafada0056abe89724ad95bd6e3a8e37995b94"
+    },
+    {
       "path": "tests/test_annulus.py",
       "sha256": "f1f2a99baff578abfba5f23d5fab6ef4099b93d41bf80bc280cbdc2b855ccac8",
       "note": "Public annulus geometry, coloring, proof or verification artifact."
@@ -289,6 +365,16 @@
       "note": "Public artifact; generated source is checked by the accompanying verification command."
     },
     {
+      "path": "tools/phase_fixed_geometry.py",
+      "note": "Public phase-family coordinate, exact classification, reproduction or verification artifact.",
+      "sha256": "d49a82141d23deef5dfc2e425bd72335dbd087258a63525dbf03fb8d500be6cb"
+    },
+    {
+      "path": "tools/phase_geometry.py",
+      "note": "Public phase-family coordinate, exact classification, reproduction or verification artifact.",
+      "sha256": "870ddaee874f6a03a3b8dd4b855736c25f692cba3916970838e8e25f72738112"
+    },
+    {
       "path": "tools/verify_annulus.py",
       "sha256": "a4fdbdf021495f0040b24a3aa5b00f4568af016e1d6685bdb6e63094595230f6",
       "note": "Public annulus geometry, coloring, proof or verification artifact."
@@ -297,6 +383,11 @@
       "path": "tools/verify_finite.py",
       "sha256": "ca8773cb9ce0d281a2d08143f39ea4e2b7d8a96e1d31e1ddd7304dbb2c0dcc03",
       "note": "Public artifact; generated source is checked by the accompanying verification command."
+    },
+    {
+      "path": "tools/verify_phase_family.py",
+      "note": "Public phase-family coordinate, exact classification, reproduction or verification artifact.",
+      "sha256": "38cfad26651315e3f97d7e08d022923f6cba2b91b9e95b39fa517e9b2c954eb4"
     },
     {
       "path": "tools/verify_release.py",

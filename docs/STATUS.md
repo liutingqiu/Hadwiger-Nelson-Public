@@ -12,6 +12,11 @@ The [2026-12-07 annulus result](ANNULUS_714.md) adds an independently checked
 finite four-chromatic subgraph inside a specified open annulus. It does not
 change the interval theorem's formalization scope or the whole-plane bounds.
 
+The [2026-12-08 phase-family result](PHASE_FAMILY_69.md) adds the complete
+unit-distance and coincidence classification for a specified 69-label family
+on its full `x>0` positive-root domain. It is exact computational verification
+with an explicit SymPy dependency, rather than a new Lean theorem.
+
 ## Evidence levels
 
 1. Candidate search parameters are the JSON files under `data/track_b/`.
@@ -76,6 +81,29 @@ ordinary integration argument in [the result note](ANNULUS_714.md) gives the
 stated area bound for Borel proper colorings. Neither that area argument nor
 the finite-graph certificate is claimed as a new Lean theorem. A
 four-coloring of the entire annulus is not supplied.
+
+## Phase-family geometry
+
+`tools/verify_phase_family.py all` checks all 2,346 label pairs for both unit
+distance and coincidence. It verifies 355 reduced equations, 120 rational
+irreducible factors, complete Sturm coverage and 286 substitutions into the
+original positive-root branch. There are 24 exceptional phases and 25 open
+intervals; every open interval has 69 distinct points and the same 201 unit
+edges. At exceptional phases, the complete coincidence relation is closed
+before the geometric graph and its edges are counted. At `phi=±pi/6`, for
+example, 69 labels represent 21 points with 45 geometric edges.
+
+The checker reconstructs the coordinates from the public formulas, checks the
+separate fixed-phase representation, and uses independent Fraction polynomial
+arithmetic for the classification evidence. SymPy supplies symbolic identities
+and irreducibility checks. Eight explicit negative controls accompany the full
+check. This trust boundary is different from Lean kernel verification.
+
+This result classifies each phase's geometry only. It neither establishes
+colorability at every phase nor verifies the cross-phase constraints needed
+for a common assignment. No Borel measurability or full-plane trace/extension
+statement follows from it. The endpoints `x=0` are excluded; the recorded
+one-sided limits are not part of the theorem's domain.
 
 ## Claims outside this release
 

@@ -1,0 +1,170 @@
+{
+  "fixed_201_table_counterexample": {
+    "root_id": "r012",
+    "factor_id": "p_072368fa0b3f7307",
+    "minimal_polynomial_coefficients": [
+      1,
+      -112,
+      258,
+      -112,
+      1
+    ],
+    "rational_isolating_interval": [
+      "237993773461703/26097567093271293",
+      "59970158164009/6576118372824412"
+    ],
+    "phi": "2*atan(t), x=(1-t^2)/(1+t^2), y=2*t/(1+t^2), a=positive_sqrt(s*x/(4*(2-s*x)))",
+    "additional_edges": [
+      {
+        "pair_id": 1889,
+        "labels": [
+          [
+            "D",
+            0,
+            2
+          ],
+          [
+            "D",
+            1,
+            5
+          ]
+        ],
+        "unit_equation_id": 278,
+        "unit_scale": [
+          "1664",
+          "960"
+        ],
+        "back_substitution": {
+          "root_id": "r012",
+          "F_sign": 0,
+          "G_sign": 0,
+          "original_equation_zero": true,
+          "reason": "F_zero"
+        },
+        "nonedge_at_t_zero": true
+      },
+      {
+        "pair_id": 1919,
+        "labels": [
+          [
+            "D",
+            0,
+            3
+          ],
+          [
+            "D",
+            2,
+            0
+          ]
+        ],
+        "unit_equation_id": 278,
+        "unit_scale": [
+          "1664",
+          "960"
+        ],
+        "back_substitution": {
+          "root_id": "r012",
+          "F_sign": 0,
+          "G_sign": 0,
+          "original_equation_zero": true,
+          "reason": "F_zero"
+        },
+        "nonedge_at_t_zero": true
+      },
+      {
+        "pair_id": 2095,
+        "labels": [
+          [
+            "D",
+            1,
+            4
+          ],
+          [
+            "D",
+            2,
+            1
+          ]
+        ],
+        "unit_equation_id": 278,
+        "unit_scale": [
+          "1664",
+          "960"
+        ],
+        "back_substitution": {
+          "root_id": "r012",
+          "F_sign": 0,
+          "G_sign": 0,
+          "original_equation_zero": true,
+          "reason": "F_zero"
+        },
+        "nonedge_at_t_zero": true
+      }
+    ],
+    "closed_form_t": "(4-sqrt(15))/(7+4*sqrt(3))",
+    "exact_D_pair_squared_distance_minus_one": "7-4*sqrt(3)*x-4*y",
+    "quadratic_over_Qsqrt3": "(7+4*sqrt(3))*t^2-8*t+(7-4*sqrt(3))",
+    "radical_in_isolator_certificate": {
+      "sqrt_integer_denominator": "1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "sqrt3_lower_numerator": "1732050807568877293527446341505872366942805253810380628055806979451933016908800037081146186",
+      "sqrt15_lower_numerator": "3872983346207416885179265399782399610832921705291590826587573766113483091936979033519287376",
+      "t_rational_bounds": [
+        "42338884597527704940244866739200129722359431569469724470808744628838969354340322160237541/4642734410091836391369928455341163155923740338413840837407742639269244022545066716108194916",
+        "15877081724072889352591825027200048645884786838551146676553279235814613507877620810089078/1741025403784438646763723170752936183471402626905190314027903489725966508454400018540573093"
+      ]
+    }
+  },
+  "exact_spurious_root_negative_controls": [
+    {
+      "equation_id": 41,
+      "root_id": "r008",
+      "candidate_check": {
+        "root_id": "r008",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      },
+      "pair_id": 58,
+      "labels": [
+        [
+          "A",
+          0,
+          0
+        ],
+        [
+          "U",
+          0,
+          1,
+          2,
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "equation_id": 23,
+      "root_id": "r015",
+      "candidate_check": {
+        "root_id": "r015",
+        "F_sign": -1,
+        "G_sign": 0,
+        "original_equation_zero": false,
+        "reason": "wrong_sqrt3_embedding"
+      },
+      "pair_id": 28,
+      "labels": [
+        [
+          "A",
+          0,
+          0
+        ],
+        [
+          "B",
+          1,
+          5
+        ]
+      ]
+    }
+  ]
+}

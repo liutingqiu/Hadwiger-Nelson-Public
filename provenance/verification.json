@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "verified_at": "2026-12-07",
+  "verified_at": "2026-12-08",
   "checks": [
     {
       "command": "python3 -B tools/verify_release.py",
@@ -11,7 +11,8 @@
         "8/25",
         "1323/2000"
       ],
-      "note": "All four exact rational endpoint checks passed; generated Lean source matched byte for byte without writes."
+      "note": "All four exact rational endpoint checks passed; generated Lean source matched byte for byte without writes.",
+      "verified_at": "2026-12-08"
     },
     {
       "command": "lake build",
@@ -19,7 +20,8 @@
       "toolchain": "leanprover/lean4:v4.19.0",
       "status": "pass",
       "scope": "Complete public library, including all four endpoints, 13 interval certificates, chain-link theorem and final interval theorem",
-      "build_completed_successfully": true
+      "build_completed_successfully": true,
+      "verified_at": "2026-12-07"
     },
     {
       "command": "python3 -B tools/verify_finite.py",
@@ -30,30 +32,33 @@
       "five_color_witness": "pass",
       "four_color_unsat": "pass",
       "proof_records": 62565,
-      "rup_additions": 36573
+      "rup_additions": 36573,
+      "verified_at": "2026-12-08"
     },
     {
       "command": "python3 -B -m unittest discover -s tests -v",
       "status": "pass",
       "tests": 8,
-      "verified_at": "2026-12-07"
+      "verified_at": "2026-12-08"
     },
     {
       "command": "python3 -B tools/check_public_files.py",
       "status": "pass",
-      "scope": "Public files, including decompressed proof text"
+      "scope": "Public files, including decompressed proof text",
+      "verified_at": "2026-12-08"
     },
     {
       "command": "python3 -B tools/export_lean_continuum_chain.py --check",
       "status": "pass",
       "certificates": 13,
       "interval": "319/1000 < d < 1323/2000",
-      "scope": "Public JSON inputs regenerate both checked-in Lean chain modules byte for byte"
+      "scope": "Public JSON inputs regenerate both checked-in Lean chain modules byte for byte",
+      "verified_at": "2026-12-08"
     },
     {
       "command": "python3 -B tools/verify_annulus.py",
       "status": "pass",
-      "verified_at": "2026-12-07",
+      "verified_at": "2026-12-08",
       "vertices": 714,
       "pairs_checked": 254541,
       "edges": 1779,
@@ -68,6 +73,31 @@
       "proof_records": 2712,
       "rup_additions": 2395,
       "scope": "Exact finite graph, strict annulus bounds, disjoint vertex disks, four-color witness, unpinned three-color CNF and positive-hint RUP proof; no new Lean theorem."
+    },
+    {
+      "command": ".venv/bin/python -B tools/verify_phase_family.py all",
+      "status": "pass",
+      "verified_at": "2026-12-08",
+      "dependencies": {
+        "sympy": "1.14.0",
+        "mpmath": "1.3.0"
+      },
+      "labels": 69,
+      "pairs_checked": 2346,
+      "conditions": [
+        "unit_distance",
+        "coincidence"
+      ],
+      "reduced_equations": 355,
+      "rational_irreducible_factors": 120,
+      "original_branch_substitutions": 286,
+      "exceptional_phases": 24,
+      "ordinary_open_intervals": 25,
+      "ordinary_distinct_points": 69,
+      "ordinary_unit_edges": 201,
+      "negative_controls": 8,
+      "domain": "x^2+y^2=1, x>0, a>0; -1<t<1",
+      "scope": "Exact geometry of the specified 69-label positive-root family; full factor/root coverage, original-branch substitutions and geometric quotient graphs; no coloring, Borel, full-plane or new Lean theorem."
     }
   ],
   "formalization_scope": {
@@ -98,7 +128,9 @@
     }
   },
   "artifact_sha256": {
-    ".github/workflows/verify.yml": "dd82eae04306e54d2968aa1ba01e07f44b6a29afbc9dbfbc3c951bed945fefda",
+    ".github/workflows/verify.yml": "056387356a2ad6f955d7974eed6ccaeb6b26c69ae8dc5e38c3dee722cd6655a2",
+    "README.md": "4470d665fb22a0c57586bf89480bca44599b7c5200abf7f2f03c10a231860d35",
+    "README.zh-CN.md": "49ac86d057547187ad7b8828eef2edaba850c96a9b8be8669ad6f5997e990066",
     "data/finite/annulus_714.json": "2dc70645d5d486e1252b503edd7777ac5a2cca4fb7c34641322aa651fb13cbae",
     "data/finite/annulus_714_k3.cnf.gz": "517a49b553d0ea6b833f0e151324533aa08a222f21f23be12c6bbd9811d19acf",
     "data/finite/annulus_714_k3.lrat.gz": "f99598ad12342e1a4ed8d355e02e0d9291b729c937c60ad07e3b7d235e1db935",
@@ -107,6 +139,16 @@
     "data/finite/graph_1614_k4.cnf.gz": "0c0b25fb6ee019b31f64abdfa64d29dff9da7c8b2d146df1b3915bfb5212e609",
     "data/finite/graph_1614_k4.lrat.gz": "1e1635eef933f4d749177ea6d1cd2923213750354ac8dca56b10adb1d4e98c56",
     "data/finite/graph_1614_k5_witness.json": "fef998bbb69ec4da8859185b429539991530ecf07181b90305c684cdb91a5630",
+    "data/phase_family/classification.json": "64091a0b54d1b23237e7a11333df6aaf82bde10c80c49cce5d1dd18d013538a1",
+    "data/phase_family/counterexamples.json": "e5a03df88c02a2880bac248be3710e7364fd828b45bf6a34ae2480cca9931d80",
+    "data/phase_family/equation-classification.json": "5c8d3665ac3fd021cca287953261fa64ac9763c37432dfc5f238c1c3d56d7d56",
+    "data/phase_family/equation-factors.json": "dccb6984d745ba063878f7aecd23a3c6036a7f7fa8b2dbf93a4825f6e68b4305",
+    "data/phase_family/equations.json": "fb0c4cadb329ee9b0b2fa15721711e702ae6f7ce3d228e0e6ff93da3b61f86d9",
+    "data/phase_family/factor-catalog.json": "a72b9382035d65324ce7a72984e87525d86bc20040f1e33165f4b8a8c610be03",
+    "data/phase_family/geometry.json": "c4863210c967233a441daeba4701ceca11717bbefaef0f0e5616985f17dced9e",
+    "data/phase_family/phase-graphs.json": "8dd3144448c9c47d7683000bc5bcd0e78d22e257ec6d1add92a0b8a9984a6b7f",
+    "data/phase_family/phase-table.json": "1cb3199a0c9f908768153a3a7cfb2f7dfe4f714b0947b2a5e1680cd40c799dc3",
+    "data/phase_family/root-catalog.json": "fac05c73f913d214d582a277ac727b5feb827c61de99e12832ab9eb27d5ee1b6",
     "data/track_b/checkpoints_v2/cal_pd_M12c5_d0.45_polygons.json": "f282f4356c900d294540db970be7d32ca94900dfe7890fbe930f1e3f4df81303",
     "data/track_b/checkpoints_v2/cal_pd_M12c5_d0.60_polygons.json": "75cf23a3991f01d68772ab911fe993970d198165499de9bba5ffd814e527c44d",
     "data/track_b/checkpoints_v4/p1_expB_d0.66_polygons.json": "b7a183fef9b332b4021a914084773dfb7d121066ead15d76f7ab37277cd42768",
@@ -127,7 +169,9 @@
     "data/track_b/checkpoints_v5/target2_lower_best_t2l_4p_d0.320_polygons.json": "ab6cac47352258074025f2b593b7a0bce253362fbbdd15d6aff0951c5f9a4b70",
     "data/track_b/checkpoints_v5/target2_upper_best_t2u_splitM22_d0.6615_polygons.json": "2fddf99dbfa2cca65543368d11abc374448ed2e3155e7088dae83887af32195b",
     "docs/ANNULUS_714.md": "6deaa0cb184d80e7d028ad515f66110da8a5efa31204f0478f6349130235437f",
+    "docs/PHASE_FAMILY_69.md": "b09fb0c1e02f4a32ea327d6d9fdf653f130f1827cdc278b08a971bfbb92b3739",
     "docs/RESEARCH_UPDATE_2026-12-06.md": "aaab829ab397c5f47df734cb4a747edcae2caf0958b85ba1a9a557962da2b16d",
+    "docs/STATUS.md": "b2a4189cd8c2c6fc82440609774ca3d8a385a7ebceae645d1a80a47539e15ed9",
     "lean/HadwigerNelson.lean": "ad580ac986d3f095c5216019530be02ca886f91110e2e1fc2228a01991544171",
     "lean/HadwigerNelson/Algebra.lean": "ed4f872fe2af881fabdd28e7d8178505d122218e21517026bcf87ef663444eda",
     "lean/HadwigerNelson/ColoringLRAT.lean": "c294133538e8da0781d675c8aec959cdc70fb7b0353a99799a1d7382210c0fbc",
@@ -149,13 +193,27 @@
     "lean/lake-manifest.json": "2a80b02385ae3e0b57429be7f3e02fc2f59672d60098278a3e242b2f64adedb7",
     "lean/lakefile.toml": "33b7ebc62ad4e3635b97dcfdfb2fad0054c67bfbc7e0553b88f00e6f2f022fa2",
     "lean/lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+    "requirements-phase.txt": "47fd19021144e071cc43b6e265aafada0056abe89724ad95bd6e3a8e37995b94",
     "tests/test_annulus.py": "f1f2a99baff578abfba5f23d5fab6ef4099b93d41bf80bc280cbdc2b855ccac8",
     "tests/test_verifier.py": "f101158450a5c385946a7f8e8a892e00168fcd702693c1d022a312db4ece7131",
     "tools/check_public_files.py": "1f01af57b7115244aca43904c55701bc883215527b6773dee761c0f4257f4046",
     "tools/cluster_certificate.py": "396ab1162c87f8ef4c5899b47f28afee2e41c7d422a76ef82127a1b6365b8272",
     "tools/export_lean_continuum_chain.py": "dacb6d6ab46f39fb22a801e94eb33ba5aec3597ce258c01dd523a9c70d8ba5fe",
+    "tools/phase_fixed_geometry.py": "d49a82141d23deef5dfc2e425bd72335dbd087258a63525dbf03fb8d500be6cb",
+    "tools/phase_geometry.py": "870ddaee874f6a03a3b8dd4b855736c25f692cba3916970838e8e25f72738112",
     "tools/verify_annulus.py": "a4fdbdf021495f0040b24a3aa5b00f4568af016e1d6685bdb6e63094595230f6",
     "tools/verify_finite.py": "ca8773cb9ce0d281a2d08143f39ea4e2b7d8a96e1d31e1ddd7304dbb2c0dcc03",
+    "tools/verify_phase_family.py": "38cfad26651315e3f97d7e08d022923f6cba2b91b9e95b39fa517e9b2c954eb4",
     "tools/verify_release.py": "feb04bacf88c8340111d44c92c3ac05d541c4c1bbcd70d41718e2f49d49e1b24"
+  },
+  "phase_family_scope": {
+    "construction": "positive-root-69-v1",
+    "evidence": "exact_computational_verification",
+    "lean_kernel_proof": false,
+    "cross_phase_edges_checked": false,
+    "common_cross_phase_coloring_established": false,
+    "borel_coloring_established": false,
+    "plane_extension_established": false,
+    "whole_plane_chromatic_bound_changed": false
   }
 }

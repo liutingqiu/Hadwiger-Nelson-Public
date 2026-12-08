@@ -27,6 +27,7 @@ over the standard real plane.
 | Continuum interval theorem | `319/1000 < d < 1323/2000` | 13 overlapping certificates and Lean theorem over `ArchOrderedField` |
 | Finite five-chromatic unit-distance graph | 1,614 vertices, 9,953 edges | Exact edge checks, five-color witness, four-color CNF and RUP proof |
 | Four-chromatic graph in an open annulus | 714 vertices, 1,779 edges; half-width `403/1000` | All-pairs exact geometry, four-color witness, three-color CNF and RUP proof |
+| Positive-root phase family | 69 labels, 2,346 pairs; 24 exceptional phases and 25 open intervals | Exact unit-distance/coincidence classification, Sturm isolation and original-branch checks |
 | Classical examples | Moser spindle and Isbell coloring | Included Lean modules |
 
 The finite graph is a verification example; we do not claim it is the smallest
@@ -43,8 +44,9 @@ with no custom axioms, `sorry`, or `native_decide`. See [status and limitations]
 
 ## Reproduce
 
-Python verification uses only the standard library; Python 3.11 or newer is
-recommended. No GPU, SAT solver, NumPy or PyTorch is required.
+The endpoint and finite-graph Python verifiers use only the standard library;
+Python 3.11 or newer is recommended. No GPU, SAT solver, NumPy or PyTorch is
+required. The separate phase-family verifier uses the pinned SymPy dependency.
 
 ```bash
 python3 -B tools/verify_release.py
@@ -62,6 +64,15 @@ Rounded margin values printed by that command are diagnostics; the checks
 themselves use exact fractions. To deliberately regenerate the four derived
 Lean files, run `python3 -B tools/verify_release.py --write`.
 
+To check the [69-label phase family](docs/PHASE_FAMILY_69.md), install its
+additional dependency in a local environment and run:
+
+```bash
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements-phase.txt
+.venv/bin/python -B tools/verify_phase_family.py all
+```
+
 Install [Lean via elan](https://github.com/leanprover/elan), then run:
 
 ```bash
@@ -72,6 +83,10 @@ lake build
 The toolchain is pinned to **Lean 4.19.0**. No Mathlib dependency is required.
 CI runs the Python checks and the Lean build independently.
 
+The phase-family check is exact computational geometry, with no new Lean
+theorem. It classifies all pairs at every phase of one specified family;
+it supplies no common coloring across phases or extension to the plane.
+
 ## Research context and provenance
 
 Mundinger, Pokutta, Spiegel and Zimmer's *A Continuum of Six-Colorings of the
@@ -80,6 +95,9 @@ lie beyond one or the other end of that reported range. This numerical
 comparison does not establish exhaustive priority over all subsequent work.
 See [references](docs/REFERENCES.md).
 
+The [2026-12-08 phase-family result](docs/PHASE_FAMILY_69.md) gives a complete
+classification of unit distances and coincidences on its positive-root domain,
+including an exact isolated extra-edge example that a finite scan can miss.
 The [2026-12-07 annulus result](docs/ANNULUS_714.md) adds a separately checked
 finite four-chromatic graph inside a specified annulus, with a quantitative
 area consequence for Borel proper colorings. It gives no new chromatic bound
@@ -88,7 +106,7 @@ for the whole plane. The earlier
 separate analytic route at the ordinary-mathematics stage.
 
 The repository contains selected material from research snapshots dated
-**2026-12-03**, **2026-12-04** and **2026-12-07**. Public file hashes are
+**2026-12-03**, **2026-12-04**, **2026-12-07** and **2026-12-08**. Public file hashes are
 recorded in [the source manifest](provenance/source-manifest.json), and the
 machine-readable verification summary is in
 [provenance/verification.json](provenance/verification.json).

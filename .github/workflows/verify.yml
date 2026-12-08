@@ -20,6 +20,14 @@ jobs:
       - run: python3 -B tools/verify_annulus.py
       - run: python3 -B -m unittest discover -s tests -v
       - run: python3 -B tools/check_public_files.py
+  phase-family:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+      - run: python3 -m venv .venv
+      - run: .venv/bin/python -m pip install -r requirements-phase.txt
+      - run: .venv/bin/python -B tools/verify_phase_family.py all
   lean:
     runs-on: ubuntu-latest
     timeout-minutes: 30

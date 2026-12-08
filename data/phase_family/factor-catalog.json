@@ -1,0 +1,1858 @@
+[
+  {
+    "factor_id": "p_072368fa0b3f7307",
+    "coefficients": [
+      1,
+      -112,
+      258,
+      -112,
+      1
+    ],
+    "open_domain_root_count": 2,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 2
+  },
+  {
+    "factor_id": "p_8df5d99c4a1d3944",
+    "coefficients": [
+      1,
+      -30,
+      -70,
+      -30,
+      1
+    ],
+    "open_domain_root_count": 2,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 2
+  },
+  {
+    "factor_id": "p_e89f4ee9fa565480",
+    "coefficients": [
+      1,
+      -14,
+      1
+    ],
+    "open_domain_root_count": 1,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 1
+  },
+  {
+    "factor_id": "p_82751f8dc0fdde6a",
+    "coefficients": [
+      1,
+      -12,
+      90,
+      612,
+      5151,
+      15720,
+      22412,
+      15720,
+      5151,
+      612,
+      90,
+      -12,
+      1
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_e2fe30161b3ba628",
+    "coefficients": [
+      1,
+      -4,
+      1
+    ],
+    "open_domain_root_count": 1,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 1
+  },
+  {
+    "factor_id": "p_90638130113f4cb7",
+    "coefficients": [
+      1,
+      -4,
+      19,
+      40,
+      19,
+      -4,
+      1
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_a332bccdb37afd02",
+    "coefficients": [
+      1,
+      -2,
+      26,
+      -2,
+      1
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_1a51d170d9dc3ba4",
+    "coefficients": [
+      1,
+      -1
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [
+      "1"
+    ],
+    "closed_domain_sturm_count": 1
+  },
+  {
+    "factor_id": "p_c7bb5f341a4da17e",
+    "coefficients": [
+      1,
+      0,
+      1
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_c0311adb0785c932",
+    "coefficients": [
+      1,
+      0,
+      4,
+      0,
+      1
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_ff3a85939a64af42",
+    "coefficients": [
+      1,
+      0,
+      14,
+      0,
+      1
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_9ce46a92f7c837e5",
+    "coefficients": [
+      1,
+      0,
+      22,
+      0,
+      -49,
+      0,
+      628,
+      0,
+      -49,
+      0,
+      22,
+      0,
+      1
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_a7677dd0a53a8a27",
+    "coefficients": [
+      1,
+      0,
+      54,
+      0,
+      -177,
+      0,
+      308,
+      0,
+      -177,
+      0,
+      54,
+      0,
+      1
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_781167b7cce38342",
+    "coefficients": [
+      1,
+      0,
+      114,
+      0,
+      -705,
+      0,
+      1436,
+      0,
+      -705,
+      0,
+      114,
+      0,
+      1
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_0773d6fd93f9d33f",
+    "coefficients": [
+      1,
+      0,
+      194,
+      0,
+      1
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_9f3af92a09dc2b3a",
+    "coefficients": [
+      1,
+      0,
+      438,
+      0,
+      -1713,
+      0,
+      2612,
+      0,
+      -1713,
+      0,
+      438,
+      0,
+      1
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_e61b9f584dbe2774",
+    "coefficients": [
+      1,
+      1
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [
+      "-1"
+    ],
+    "closed_domain_sturm_count": 1
+  },
+  {
+    "factor_id": "p_8308c4da6cd30525",
+    "coefficients": [
+      1,
+      2,
+      26,
+      2,
+      1
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_34993fa07cb3d2f5",
+    "coefficients": [
+      1,
+      4,
+      1
+    ],
+    "open_domain_root_count": 1,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 1
+  },
+  {
+    "factor_id": "p_6394c9124f8ee522",
+    "coefficients": [
+      1,
+      4,
+      19,
+      -40,
+      19,
+      4,
+      1
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_b5706ad425b3e6cf",
+    "coefficients": [
+      1,
+      12,
+      90,
+      -612,
+      5151,
+      -15720,
+      22412,
+      -15720,
+      5151,
+      -612,
+      90,
+      12,
+      1
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_66e523efaf65469c",
+    "coefficients": [
+      1,
+      14,
+      1
+    ],
+    "open_domain_root_count": 1,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 1
+  },
+  {
+    "factor_id": "p_dc0ad6d2a87f3617",
+    "coefficients": [
+      1,
+      30,
+      -70,
+      30,
+      1
+    ],
+    "open_domain_root_count": 2,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 2
+  },
+  {
+    "factor_id": "p_caee359fa5ce32ff",
+    "coefficients": [
+      1,
+      112,
+      258,
+      112,
+      1
+    ],
+    "open_domain_root_count": 2,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 2
+  },
+  {
+    "factor_id": "p_128533edb569ff13",
+    "coefficients": [
+      3,
+      -6,
+      14,
+      -6,
+      3
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_dad921db458443a5",
+    "coefficients": [
+      3,
+      -4,
+      3
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_93d66fdea8b412d4",
+    "coefficients": [
+      3,
+      4,
+      3
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_bbe2bb932efad914",
+    "coefficients": [
+      3,
+      6,
+      14,
+      6,
+      3
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_51221e4c07d07088",
+    "coefficients": [
+      5,
+      -12,
+      5
+    ],
+    "open_domain_root_count": 1,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 1
+  },
+  {
+    "factor_id": "p_b32a5f1b3b82d3a0",
+    "coefficients": [
+      5,
+      -8,
+      5
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_f6afb1af9c26970f",
+    "coefficients": [
+      5,
+      -6,
+      5
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_64cdbf095fb4fd0f",
+    "coefficients": [
+      5,
+      6,
+      5
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_68727369a80aaf3b",
+    "coefficients": [
+      5,
+      8,
+      5
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_b40535eb40892f6a",
+    "coefficients": [
+      5,
+      12,
+      5
+    ],
+    "open_domain_root_count": 1,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 1
+  },
+  {
+    "factor_id": "p_9420c20d45a51ca9",
+    "coefficients": [
+      7,
+      -16,
+      7
+    ],
+    "open_domain_root_count": 1,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 1
+  },
+  {
+    "factor_id": "p_ab35767e4db15ab7",
+    "coefficients": [
+      7,
+      16,
+      7
+    ],
+    "open_domain_root_count": 1,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 1
+  },
+  {
+    "factor_id": "p_455283164cc24b83",
+    "coefficients": [
+      11,
+      -28,
+      11
+    ],
+    "open_domain_root_count": 1,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 1
+  },
+  {
+    "factor_id": "p_1befa8fc342f3e98",
+    "coefficients": [
+      11,
+      -24,
+      38,
+      -24,
+      11
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_2946e46fd2129cdc",
+    "coefficients": [
+      11,
+      -14,
+      78,
+      -14,
+      11
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_82f043bc557e2dfc",
+    "coefficients": [
+      11,
+      0,
+      -26,
+      0,
+      11
+    ],
+    "open_domain_root_count": 2,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 2
+  },
+  {
+    "factor_id": "p_8254b4bbfef44576",
+    "coefficients": [
+      11,
+      14,
+      78,
+      14,
+      11
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_999c7a109685f214",
+    "coefficients": [
+      11,
+      24,
+      38,
+      24,
+      11
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_4cf15fb5da8e894e",
+    "coefficients": [
+      11,
+      28,
+      11
+    ],
+    "open_domain_root_count": 1,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 1
+  },
+  {
+    "factor_id": "p_2962652040706d4b",
+    "coefficients": [
+      13,
+      -60,
+      110,
+      -60,
+      13
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_2f91c309f4bcc0aa",
+    "coefficients": [
+      13,
+      -48,
+      74,
+      -48,
+      13
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_4006580b3e5a58ae",
+    "coefficients": [
+      13,
+      -40,
+      90,
+      -40,
+      13
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_16a455b40bf22053",
+    "coefficients": [
+      13,
+      -32,
+      54,
+      -32,
+      13
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_cc58e0fb430f6d48",
+    "coefficients": [
+      13,
+      -28,
+      13
+    ],
+    "open_domain_root_count": 1,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 1
+  },
+  {
+    "factor_id": "p_c07aa35775fb1856",
+    "coefficients": [
+      13,
+      28,
+      13
+    ],
+    "open_domain_root_count": 1,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 1
+  },
+  {
+    "factor_id": "p_41e86c557f392d64",
+    "coefficients": [
+      13,
+      32,
+      54,
+      32,
+      13
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_de14a7c7e3c0a448",
+    "coefficients": [
+      13,
+      40,
+      90,
+      40,
+      13
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_7370c8e509488924",
+    "coefficients": [
+      13,
+      48,
+      74,
+      48,
+      13
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_9f282e3e700b2013",
+    "coefficients": [
+      13,
+      60,
+      110,
+      60,
+      13
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_86fec2e6c4ed2049",
+    "coefficients": [
+      23,
+      -70,
+      102,
+      -70,
+      23
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_09a7abeeef0c9e06",
+    "coefficients": [
+      23,
+      70,
+      102,
+      70,
+      23
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_3903db29343b9286",
+    "coefficients": [
+      25,
+      -120,
+      386,
+      -120,
+      25
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_98563d4c862f8349",
+    "coefficients": [
+      25,
+      120,
+      386,
+      120,
+      25
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_4ea9397502e60d43",
+    "coefficients": [
+      37,
+      -360,
+      1950,
+      -7080,
+      17835,
+      -30960,
+      37220,
+      -30960,
+      17835,
+      -7080,
+      1950,
+      -360,
+      37
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_c06ab2e0fb64516a",
+    "coefficients": [
+      37,
+      -292,
+      1544,
+      -3660,
+      5318,
+      -3660,
+      1544,
+      -292,
+      37
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_50e098b128796b4b",
+    "coefficients": [
+      37,
+      -168,
+      266,
+      -168,
+      37
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_c81f588e3bc7fb42",
+    "coefficients": [
+      37,
+      -112,
+      186,
+      -112,
+      37
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_f0b03affaeb5e8d4",
+    "coefficients": [
+      37,
+      -52,
+      546,
+      1212,
+      1531,
+      10040,
+      38908,
+      10040,
+      1531,
+      1212,
+      546,
+      -52,
+      37
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_cc26e910f2b6472f",
+    "coefficients": [
+      37,
+      -42,
+      822,
+      -594,
+      3723,
+      -12324,
+      20212,
+      -12324,
+      3723,
+      -594,
+      822,
+      -42,
+      37
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_03fca65a110e37e5",
+    "coefficients": [
+      37,
+      -40,
+      208,
+      -1240,
+      2134,
+      -1240,
+      208,
+      -40,
+      37
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_550af14bd6b65ec8",
+    "coefficients": [
+      37,
+      -32,
+      186,
+      -32,
+      37
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_f752c48c590cc2e2",
+    "coefficients": [
+      37,
+      -16,
+      -64,
+      144,
+      374,
+      144,
+      -64,
+      -16,
+      37
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_fd6c704bb9425edb",
+    "coefficients": [
+      37,
+      -12,
+      1048,
+      -4068,
+      6054,
+      -4068,
+      1048,
+      -12,
+      37
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_6c22d2a905cb841e",
+    "coefficients": [
+      37,
+      0,
+      1194,
+      0,
+      -5925,
+      0,
+      13484,
+      0,
+      -5925,
+      0,
+      1194,
+      0,
+      37
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_1f3f7a223e049fad",
+    "coefficients": [
+      37,
+      12,
+      1048,
+      4068,
+      6054,
+      4068,
+      1048,
+      12,
+      37
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_d6d0598ca92b0827",
+    "coefficients": [
+      37,
+      16,
+      -64,
+      -144,
+      374,
+      -144,
+      -64,
+      16,
+      37
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_57ad770095421da2",
+    "coefficients": [
+      37,
+      32,
+      186,
+      32,
+      37
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_fba93590222ba1bb",
+    "coefficients": [
+      37,
+      40,
+      208,
+      1240,
+      2134,
+      1240,
+      208,
+      40,
+      37
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_9de20de7f302c94c",
+    "coefficients": [
+      37,
+      42,
+      822,
+      594,
+      3723,
+      12324,
+      20212,
+      12324,
+      3723,
+      594,
+      822,
+      42,
+      37
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_a5a3d697d1d678ad",
+    "coefficients": [
+      37,
+      52,
+      546,
+      -1212,
+      1531,
+      -10040,
+      38908,
+      -10040,
+      1531,
+      -1212,
+      546,
+      52,
+      37
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_84a547f25d1fc7a3",
+    "coefficients": [
+      37,
+      112,
+      186,
+      112,
+      37
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_b6b3ab56d9ed0907",
+    "coefficients": [
+      37,
+      168,
+      266,
+      168,
+      37
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_0363ee6512e6cd9b",
+    "coefficients": [
+      37,
+      292,
+      1544,
+      3660,
+      5318,
+      3660,
+      1544,
+      292,
+      37
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_5a803875f579699b",
+    "coefficients": [
+      37,
+      360,
+      1950,
+      7080,
+      17835,
+      30960,
+      37220,
+      30960,
+      17835,
+      7080,
+      1950,
+      360,
+      37
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_c7f7b751d3ea82e1",
+    "coefficients": [
+      49,
+      -280,
+      2516,
+      -9288,
+      14150,
+      -9288,
+      2516,
+      -280,
+      49
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_dc8d960abeebc281",
+    "coefficients": [
+      49,
+      -168,
+      438,
+      -2856,
+      13983,
+      -35376,
+      47924,
+      -35376,
+      13983,
+      -2856,
+      438,
+      -168,
+      49
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_5cbf5b8672f64a9d",
+    "coefficients": [
+      49,
+      -56,
+      692,
+      -2856,
+      4358,
+      -2856,
+      692,
+      -56,
+      49
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_e0e212e8b7e75f46",
+    "coefficients": [
+      49,
+      56,
+      692,
+      2856,
+      4358,
+      2856,
+      692,
+      56,
+      49
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_8b862b3af26ec60f",
+    "coefficients": [
+      49,
+      168,
+      438,
+      2856,
+      13983,
+      35376,
+      47924,
+      35376,
+      13983,
+      2856,
+      438,
+      168,
+      49
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_d179191a269ab0fc",
+    "coefficients": [
+      49,
+      280,
+      2516,
+      9288,
+      14150,
+      9288,
+      2516,
+      280,
+      49
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_f4519153d2faf79f",
+    "coefficients": [
+      59,
+      -166,
+      666,
+      738,
+      -3115,
+      1508,
+      10988,
+      1508,
+      -3115,
+      738,
+      666,
+      -166,
+      59
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_2668d6d916c9438c",
+    "coefficients": [
+      59,
+      166,
+      666,
+      -738,
+      -3115,
+      -1508,
+      10988,
+      -1508,
+      -3115,
+      -738,
+      666,
+      166,
+      59
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_d8998e1466762264",
+    "coefficients": [
+      61,
+      -456,
+      3210,
+      -14664,
+      56067,
+      -138480,
+      188780,
+      -138480,
+      56067,
+      -14664,
+      3210,
+      -456,
+      61
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_1a38b0e4194ca02b",
+    "coefficients": [
+      61,
+      -444,
+      1624,
+      -3636,
+      4854,
+      -3636,
+      1624,
+      -444,
+      61
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_0e99c7f7318c80d0",
+    "coefficients": [
+      61,
+      -284,
+      1240,
+      -2516,
+      8182,
+      -2516,
+      1240,
+      -284,
+      61
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_00a7eae10f2fb289",
+    "coefficients": [
+      61,
+      -252,
+      978,
+      -2028,
+      5091,
+      -14040,
+      20636,
+      -14040,
+      5091,
+      -2028,
+      978,
+      -252,
+      61
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_d857fe35a350700c",
+    "coefficients": [
+      61,
+      -160,
+      234,
+      -160,
+      61
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_391e58d78462b666",
+    "coefficients": [
+      61,
+      160,
+      234,
+      160,
+      61
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_979406f89893e983",
+    "coefficients": [
+      61,
+      252,
+      978,
+      2028,
+      5091,
+      14040,
+      20636,
+      14040,
+      5091,
+      2028,
+      978,
+      252,
+      61
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_7cb900813dd4e525",
+    "coefficients": [
+      61,
+      284,
+      1240,
+      2516,
+      8182,
+      2516,
+      1240,
+      284,
+      61
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_2b43e4dbb4948288",
+    "coefficients": [
+      61,
+      444,
+      1624,
+      3636,
+      4854,
+      3636,
+      1624,
+      444,
+      61
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_89c373fe493f7c96",
+    "coefficients": [
+      61,
+      456,
+      3210,
+      14664,
+      56067,
+      138480,
+      188780,
+      138480,
+      56067,
+      14664,
+      3210,
+      456,
+      61
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_b79b29b8aff8e463",
+    "coefficients": [
+      73,
+      -120,
+      290,
+      -120,
+      73
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_2e7e187d906d9e27",
+    "coefficients": [
+      73,
+      120,
+      290,
+      120,
+      73
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_48ff86001f59c942",
+    "coefficients": [
+      83,
+      -234,
+      559,
+      -2312,
+      6254,
+      -8764,
+      6254,
+      -2312,
+      559,
+      -234,
+      83
+    ],
+    "open_domain_root_count": 1,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 1
+  },
+  {
+    "factor_id": "p_6ee7d3bfe1598ddd",
+    "coefficients": [
+      83,
+      234,
+      559,
+      2312,
+      6254,
+      8764,
+      6254,
+      2312,
+      559,
+      234,
+      83
+    ],
+    "open_domain_root_count": 1,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 1
+  },
+  {
+    "factor_id": "p_7cfad35d71b5d27d",
+    "coefficients": [
+      97,
+      -360,
+      530,
+      -360,
+      97
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_7658b6b905c1ed86",
+    "coefficients": [
+      97,
+      360,
+      530,
+      360,
+      97
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_6467c15ac3b4850f",
+    "coefficients": [
+      121,
+      0,
+      434,
+      0,
+      121
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_14149cfc28fd501e",
+    "coefficients": [
+      121,
+      0,
+      3138,
+      0,
+      -12345,
+      0,
+      18428,
+      0,
+      -12345,
+      0,
+      3138,
+      0,
+      121
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_d1bf2bf15981e215",
+    "coefficients": [
+      157,
+      -312,
+      506,
+      -312,
+      157
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_ab5a33a099e3769a",
+    "coefficients": [
+      157,
+      312,
+      506,
+      312,
+      157
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_f6de0310707119c4",
+    "coefficients": [
+      193,
+      -272,
+      3172,
+      -9008,
+      13126,
+      -9008,
+      3172,
+      -272,
+      193
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_d833810f1aca28f4",
+    "coefficients": [
+      193,
+      272,
+      3172,
+      9008,
+      13126,
+      9008,
+      3172,
+      272,
+      193
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_edc91fe3b193d63a",
+    "coefficients": [
+      349,
+      -2280,
+      9738,
+      -30312,
+      71139,
+      -121008,
+      145004,
+      -121008,
+      71139,
+      -30312,
+      9738,
+      -2280,
+      349
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_6cee8e515af27f07",
+    "coefficients": [
+      349,
+      2280,
+      9738,
+      30312,
+      71139,
+      121008,
+      145004,
+      121008,
+      71139,
+      30312,
+      9738,
+      2280,
+      349
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_c7dbbd963fba764d",
+    "coefficients": [
+      361,
+      -760,
+      2516,
+      -8808,
+      13526,
+      -8808,
+      2516,
+      -760,
+      361
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_880ea1737849bfd9",
+    "coefficients": [
+      361,
+      -304,
+      5680,
+      -20176,
+      29902,
+      -20176,
+      5680,
+      -304,
+      361
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_03ada3b0a9d7b401",
+    "coefficients": [
+      361,
+      304,
+      5680,
+      20176,
+      29902,
+      20176,
+      5680,
+      304,
+      361
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_915aaf75f7dd585b",
+    "coefficients": [
+      361,
+      760,
+      2516,
+      8808,
+      13526,
+      8808,
+      2516,
+      760,
+      361
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_96708a2b565f1af9",
+    "coefficients": [
+      373,
+      -132,
+      7074,
+      -17172,
+      63147,
+      -119976,
+      198908,
+      -119976,
+      63147,
+      -17172,
+      7074,
+      -132,
+      373
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_8434b5f98381e712",
+    "coefficients": [
+      373,
+      132,
+      7074,
+      17172,
+      63147,
+      119976,
+      198908,
+      119976,
+      63147,
+      17172,
+      7074,
+      132,
+      373
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_ecd3bb13491dd948",
+    "coefficients": [
+      397,
+      -756,
+      10194,
+      -15492,
+      63123,
+      -121032,
+      192668,
+      -121032,
+      63123,
+      -15492,
+      10194,
+      -756,
+      397
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_cb08fe225ab78c4e",
+    "coefficients": [
+      397,
+      756,
+      10194,
+      15492,
+      63123,
+      121032,
+      192668,
+      121032,
+      63123,
+      15492,
+      10194,
+      756,
+      397
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_bd628ddd8f8f5ddf",
+    "coefficients": [
+      433,
+      -2000,
+      14032,
+      -35120,
+      50494,
+      -35120,
+      14032,
+      -2000,
+      433
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  },
+  {
+    "factor_id": "p_554ed219c748e560",
+    "coefficients": [
+      433,
+      2000,
+      14032,
+      35120,
+      50494,
+      35120,
+      14032,
+      2000,
+      433
+    ],
+    "open_domain_root_count": 0,
+    "excluded_boundary_roots": [],
+    "closed_domain_sturm_count": 0
+  }
+]

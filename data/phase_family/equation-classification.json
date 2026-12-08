@@ -1,0 +1,4783 @@
+[
+  {
+    "equation_id": 0,
+    "status": "IDENTITY",
+    "candidates": []
+  },
+  {
+    "equation_id": 1,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 2,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r008"
+    ],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": 0,
+        "G_sign": 0,
+        "original_equation_zero": true,
+        "reason": "F_zero"
+      }
+    ]
+  },
+  {
+    "equation_id": 3,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r015"
+    ],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": 0,
+        "G_sign": 0,
+        "original_equation_zero": true,
+        "reason": "F_zero"
+      }
+    ]
+  },
+  {
+    "equation_id": 4,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r015",
+      "r008"
+    ],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": 0,
+        "G_sign": 0,
+        "original_equation_zero": true,
+        "reason": "F_zero"
+      },
+      {
+        "root_id": "r008",
+        "F_sign": 0,
+        "G_sign": 0,
+        "original_equation_zero": true,
+        "reason": "F_zero"
+      }
+    ]
+  },
+  {
+    "equation_id": 5,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 6,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r008"
+    ],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": 0,
+        "G_sign": 0,
+        "original_equation_zero": true,
+        "reason": "F_zero"
+      }
+    ]
+  },
+  {
+    "equation_id": 7,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 8,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r008"
+    ],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": 0,
+        "G_sign": 0,
+        "original_equation_zero": true,
+        "reason": "F_zero"
+      }
+    ]
+  },
+  {
+    "equation_id": 9,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 10,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r008"
+    ],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": 0,
+        "G_sign": 0,
+        "original_equation_zero": true,
+        "reason": "F_zero"
+      }
+    ]
+  },
+  {
+    "equation_id": 11,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 12,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r015"
+    ],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": 0,
+        "G_sign": 0,
+        "original_equation_zero": true,
+        "reason": "F_zero"
+      }
+    ]
+  },
+  {
+    "equation_id": 13,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 14,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r015"
+    ],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": 0,
+        "G_sign": 0,
+        "original_equation_zero": true,
+        "reason": "F_zero"
+      }
+    ]
+  },
+  {
+    "equation_id": 15,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 16,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 17,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r015"
+    ],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": 0,
+        "G_sign": 0,
+        "original_equation_zero": true,
+        "reason": "F_zero"
+      }
+    ]
+  },
+  {
+    "equation_id": 18,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 19,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 20,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 21,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 22,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 23,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": -1,
+        "G_sign": 0,
+        "original_equation_zero": false,
+        "reason": "wrong_sqrt3_embedding"
+      }
+    ]
+  },
+  {
+    "equation_id": 24,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": 1,
+        "G_sign": 0,
+        "original_equation_zero": false,
+        "reason": "wrong_sqrt3_embedding"
+      }
+    ]
+  },
+  {
+    "equation_id": 25,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": -1,
+        "G_sign": 0,
+        "original_equation_zero": false,
+        "reason": "wrong_sqrt3_embedding"
+      }
+    ]
+  },
+  {
+    "equation_id": 26,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": 1,
+        "G_sign": 0,
+        "original_equation_zero": false,
+        "reason": "wrong_sqrt3_embedding"
+      }
+    ]
+  },
+  {
+    "equation_id": 27,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 28,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 29,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 30,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 31,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 32,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r010",
+      "r020"
+    ],
+    "candidates": [
+      {
+        "root_id": "r010",
+        "F_sign": 0,
+        "G_sign": 0,
+        "original_equation_zero": true,
+        "reason": "F_zero"
+      },
+      {
+        "root_id": "r020",
+        "F_sign": 0,
+        "G_sign": 0,
+        "original_equation_zero": true,
+        "reason": "F_zero"
+      }
+    ]
+  },
+  {
+    "equation_id": 33,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 34,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r003",
+      "r013"
+    ],
+    "candidates": [
+      {
+        "root_id": "r003",
+        "F_sign": 0,
+        "G_sign": 0,
+        "original_equation_zero": true,
+        "reason": "F_zero"
+      },
+      {
+        "root_id": "r013",
+        "F_sign": 0,
+        "G_sign": 0,
+        "original_equation_zero": true,
+        "reason": "F_zero"
+      }
+    ]
+  },
+  {
+    "equation_id": 35,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": 1,
+        "G_sign": 0,
+        "original_equation_zero": false,
+        "reason": "wrong_sqrt3_embedding"
+      }
+    ]
+  },
+  {
+    "equation_id": 36,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 37,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": 1,
+        "G_sign": 0,
+        "original_equation_zero": false,
+        "reason": "wrong_sqrt3_embedding"
+      }
+    ]
+  },
+  {
+    "equation_id": 38,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 39,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r008"
+    ],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 40,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r015"
+    ],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 41,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      }
+    ]
+  },
+  {
+    "equation_id": 42,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      }
+    ]
+  },
+  {
+    "equation_id": 43,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      }
+    ]
+  },
+  {
+    "equation_id": 44,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      }
+    ]
+  },
+  {
+    "equation_id": 45,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r015"
+    ],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 46,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r008"
+    ],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 47,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r015",
+      "r008"
+    ],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": 0,
+        "G_sign": 0,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      },
+      {
+        "root_id": "r008",
+        "F_sign": 0,
+        "G_sign": 0,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 48,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 49,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 50,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r000",
+      "r023"
+    ],
+    "candidates": [
+      {
+        "root_id": "r000",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      },
+      {
+        "root_id": "r023",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 51,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r015",
+      "r008"
+    ],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      },
+      {
+        "root_id": "r008",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 52,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": [
+      {
+        "root_id": "r000",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      },
+      {
+        "root_id": "r023",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      }
+    ]
+  },
+  {
+    "equation_id": 53,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      },
+      {
+        "root_id": "r008",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      }
+    ]
+  },
+  {
+    "equation_id": 54,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 55,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 56,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 57,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 58,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 59,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 60,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r006"
+    ],
+    "candidates": [
+      {
+        "root_id": "r006",
+        "F_sign": 0,
+        "G_sign": 0,
+        "original_equation_zero": true,
+        "reason": "F_zero"
+      }
+    ]
+  },
+  {
+    "equation_id": 61,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": -1,
+        "G_sign": 0,
+        "original_equation_zero": false,
+        "reason": "wrong_sqrt3_embedding"
+      },
+      {
+        "root_id": "r008",
+        "F_sign": -1,
+        "G_sign": 0,
+        "original_equation_zero": false,
+        "reason": "wrong_sqrt3_embedding"
+      }
+    ]
+  },
+  {
+    "equation_id": 62,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 63,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r008"
+    ],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": 0,
+        "G_sign": 0,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 64,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": -1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      }
+    ]
+  },
+  {
+    "equation_id": 65,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r008"
+    ],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": 0,
+        "G_sign": 0,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 66,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r015"
+    ],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": -1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 67,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      },
+      {
+        "root_id": "r008",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      }
+    ]
+  },
+  {
+    "equation_id": 68,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 69,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r015",
+      "r008"
+    ],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      },
+      {
+        "root_id": "r008",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 70,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 71,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r003"
+    ],
+    "candidates": [
+      {
+        "root_id": "r003",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      },
+      {
+        "root_id": "r013",
+        "F_sign": -1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      }
+    ]
+  },
+  {
+    "equation_id": 72,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      }
+    ]
+  },
+  {
+    "equation_id": 73,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r013"
+    ],
+    "candidates": [
+      {
+        "root_id": "r003",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      },
+      {
+        "root_id": "r013",
+        "F_sign": -1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 74,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r008"
+    ],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 75,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r015",
+      "r008"
+    ],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      },
+      {
+        "root_id": "r008",
+        "F_sign": 0,
+        "G_sign": 0,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 76,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 77,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r008"
+    ],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      },
+      {
+        "root_id": "r008",
+        "F_sign": 0,
+        "G_sign": 0,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 78,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 79,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 80,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 81,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 82,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 83,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 84,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": [
+      {
+        "root_id": "r003",
+        "F_sign": -1,
+        "G_sign": 0,
+        "original_equation_zero": false,
+        "reason": "wrong_sqrt3_embedding"
+      },
+      {
+        "root_id": "r013",
+        "F_sign": -1,
+        "G_sign": 0,
+        "original_equation_zero": false,
+        "reason": "wrong_sqrt3_embedding"
+      }
+    ]
+  },
+  {
+    "equation_id": 85,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 86,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r008"
+    ],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": -1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      },
+      {
+        "root_id": "r008",
+        "F_sign": -1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 87,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 88,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r015"
+    ],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": -1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      },
+      {
+        "root_id": "r008",
+        "F_sign": -1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      }
+    ]
+  },
+  {
+    "equation_id": 89,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 90,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 91,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 92,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": -1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 1,
+        "original_equation_zero": false,
+        "reason": "wrong_sqrt3_embedding"
+      },
+      {
+        "root_id": "r008",
+        "F_sign": -1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      }
+    ]
+  },
+  {
+    "equation_id": 93,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 94,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r008"
+    ],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": -1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 1,
+        "original_equation_zero": false,
+        "reason": "wrong_sqrt3_embedding"
+      },
+      {
+        "root_id": "r008",
+        "F_sign": -1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 95,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 96,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 97,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 98,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 99,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 100,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 101,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": [
+      {
+        "root_id": "r010",
+        "F_sign": -1,
+        "G_sign": 0,
+        "original_equation_zero": false,
+        "reason": "wrong_sqrt3_embedding"
+      },
+      {
+        "root_id": "r020",
+        "F_sign": -1,
+        "G_sign": 0,
+        "original_equation_zero": false,
+        "reason": "wrong_sqrt3_embedding"
+      }
+    ]
+  },
+  {
+    "equation_id": 102,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r008"
+    ],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": -1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 103,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 104,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": -1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      }
+    ]
+  },
+  {
+    "equation_id": 105,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 106,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 107,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 108,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 109,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 110,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": -1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      },
+      {
+        "root_id": "r008",
+        "F_sign": -1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      }
+    ]
+  },
+  {
+    "equation_id": 111,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 112,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r015",
+      "r008"
+    ],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": -1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      },
+      {
+        "root_id": "r008",
+        "F_sign": -1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 113,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 114,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 115,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 116,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 117,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 118,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 119,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r017"
+    ],
+    "candidates": [
+      {
+        "root_id": "r017",
+        "F_sign": 0,
+        "G_sign": 0,
+        "original_equation_zero": true,
+        "reason": "F_zero"
+      }
+    ]
+  },
+  {
+    "equation_id": 120,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r008",
+      "r015"
+    ],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      },
+      {
+        "root_id": "r015",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 121,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 122,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      },
+      {
+        "root_id": "r015",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      }
+    ]
+  },
+  {
+    "equation_id": 123,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 124,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r015"
+    ],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": 0,
+        "G_sign": 0,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 125,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r015"
+    ],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": 0,
+        "G_sign": 0,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 126,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": -1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 1,
+        "original_equation_zero": false,
+        "reason": "wrong_sqrt3_embedding"
+      },
+      {
+        "root_id": "r015",
+        "F_sign": -1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      }
+    ]
+  },
+  {
+    "equation_id": 127,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 128,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r015"
+    ],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": -1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 1,
+        "original_equation_zero": false,
+        "reason": "wrong_sqrt3_embedding"
+      },
+      {
+        "root_id": "r015",
+        "F_sign": -1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 129,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 130,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r020"
+    ],
+    "candidates": [
+      {
+        "root_id": "r010",
+        "F_sign": -1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      },
+      {
+        "root_id": "r020",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 131,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      }
+    ]
+  },
+  {
+    "equation_id": 132,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r010"
+    ],
+    "candidates": [
+      {
+        "root_id": "r010",
+        "F_sign": -1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      },
+      {
+        "root_id": "r020",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      }
+    ]
+  },
+  {
+    "equation_id": 133,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r015"
+    ],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 134,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 135,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r008",
+      "r015"
+    ],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      },
+      {
+        "root_id": "r015",
+        "F_sign": 0,
+        "G_sign": 0,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 136,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 137,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r015"
+    ],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      },
+      {
+        "root_id": "r015",
+        "F_sign": 0,
+        "G_sign": 0,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 138,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 139,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 140,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 141,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 142,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 143,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 144,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 145,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 146,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 147,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 148,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 149,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r008",
+      "r009"
+    ],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": 0,
+        "G_sign": 0,
+        "original_equation_zero": true,
+        "reason": "F_zero"
+      },
+      {
+        "root_id": "r009",
+        "F_sign": 0,
+        "G_sign": 0,
+        "original_equation_zero": true,
+        "reason": "F_zero"
+      }
+    ]
+  },
+  {
+    "equation_id": 150,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 151,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r008",
+      "r007"
+    ],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": 0,
+        "G_sign": 0,
+        "original_equation_zero": true,
+        "reason": "F_zero"
+      },
+      {
+        "root_id": "r007",
+        "F_sign": 0,
+        "G_sign": 0,
+        "original_equation_zero": true,
+        "reason": "F_zero"
+      }
+    ]
+  },
+  {
+    "equation_id": 152,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 153,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      }
+    ]
+  },
+  {
+    "equation_id": 154,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 155,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r008"
+    ],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 156,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 157,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r015"
+    ],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 158,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 159,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      }
+    ]
+  },
+  {
+    "equation_id": 160,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 161,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 162,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 163,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r015",
+      "r008"
+    ],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      },
+      {
+        "root_id": "r008",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 164,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 165,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      },
+      {
+        "root_id": "r008",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      }
+    ]
+  },
+  {
+    "equation_id": 166,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 167,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 168,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 169,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 170,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 171,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r002"
+    ],
+    "candidates": [
+      {
+        "root_id": "r002",
+        "F_sign": 0,
+        "G_sign": 0,
+        "original_equation_zero": true,
+        "reason": "F_zero"
+      }
+    ]
+  },
+  {
+    "equation_id": 172,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 173,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": [
+      {
+        "root_id": "r002",
+        "F_sign": 1,
+        "G_sign": 0,
+        "original_equation_zero": false,
+        "reason": "wrong_sqrt3_embedding"
+      }
+    ]
+  },
+  {
+    "equation_id": 174,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 175,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 176,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 177,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 178,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 179,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      }
+    ]
+  },
+  {
+    "equation_id": 180,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 181,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r008"
+    ],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 182,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 183,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      }
+    ]
+  },
+  {
+    "equation_id": 184,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 185,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r008"
+    ],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 186,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 187,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 188,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 189,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 190,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 191,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": 1,
+        "G_sign": 0,
+        "original_equation_zero": false,
+        "reason": "wrong_sqrt3_embedding"
+      },
+      {
+        "root_id": "r009",
+        "F_sign": 1,
+        "G_sign": 0,
+        "original_equation_zero": false,
+        "reason": "wrong_sqrt3_embedding"
+      }
+    ]
+  },
+  {
+    "equation_id": 192,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 193,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": 1,
+        "G_sign": 0,
+        "original_equation_zero": false,
+        "reason": "wrong_sqrt3_embedding"
+      },
+      {
+        "root_id": "r007",
+        "F_sign": 1,
+        "G_sign": 0,
+        "original_equation_zero": false,
+        "reason": "wrong_sqrt3_embedding"
+      }
+    ]
+  },
+  {
+    "equation_id": 194,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 195,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": -1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 1,
+        "original_equation_zero": false,
+        "reason": "wrong_sqrt3_embedding"
+      }
+    ]
+  },
+  {
+    "equation_id": 196,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 197,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": -1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 1,
+        "original_equation_zero": false,
+        "reason": "wrong_sqrt3_embedding"
+      }
+    ]
+  },
+  {
+    "equation_id": 198,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 199,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": -1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 1,
+        "original_equation_zero": false,
+        "reason": "wrong_sqrt3_embedding"
+      }
+    ]
+  },
+  {
+    "equation_id": 200,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 201,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": -1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 1,
+        "original_equation_zero": false,
+        "reason": "wrong_sqrt3_embedding"
+      }
+    ]
+  },
+  {
+    "equation_id": 202,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 203,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 204,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 205,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 206,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 207,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 208,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 209,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 210,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 211,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": [
+      {
+        "root_id": "r014",
+        "F_sign": 1,
+        "G_sign": 0,
+        "original_equation_zero": false,
+        "reason": "wrong_sqrt3_embedding"
+      },
+      {
+        "root_id": "r015",
+        "F_sign": 1,
+        "G_sign": 0,
+        "original_equation_zero": false,
+        "reason": "wrong_sqrt3_embedding"
+      }
+    ]
+  },
+  {
+    "equation_id": 212,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 213,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": 1,
+        "G_sign": 0,
+        "original_equation_zero": false,
+        "reason": "wrong_sqrt3_embedding"
+      },
+      {
+        "root_id": "r016",
+        "F_sign": 1,
+        "G_sign": 0,
+        "original_equation_zero": false,
+        "reason": "wrong_sqrt3_embedding"
+      }
+    ]
+  },
+  {
+    "equation_id": 214,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 215,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 216,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 217,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 218,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 219,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 220,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 221,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 222,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 223,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 224,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 225,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": [
+      {
+        "root_id": "r021",
+        "F_sign": 1,
+        "G_sign": 0,
+        "original_equation_zero": false,
+        "reason": "wrong_sqrt3_embedding"
+      }
+    ]
+  },
+  {
+    "equation_id": 226,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 227,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r021"
+    ],
+    "candidates": [
+      {
+        "root_id": "r021",
+        "F_sign": 0,
+        "G_sign": 0,
+        "original_equation_zero": true,
+        "reason": "F_zero"
+      }
+    ]
+  },
+  {
+    "equation_id": 228,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 229,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 230,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 231,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      }
+    ]
+  },
+  {
+    "equation_id": 232,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 233,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r015"
+    ],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 234,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 235,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      }
+    ]
+  },
+  {
+    "equation_id": 236,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 237,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r015"
+    ],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 238,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 239,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r015",
+      "r016"
+    ],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": 0,
+        "G_sign": 0,
+        "original_equation_zero": true,
+        "reason": "F_zero"
+      },
+      {
+        "root_id": "r016",
+        "F_sign": 0,
+        "G_sign": 0,
+        "original_equation_zero": true,
+        "reason": "F_zero"
+      }
+    ]
+  },
+  {
+    "equation_id": 240,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 241,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r014",
+      "r015"
+    ],
+    "candidates": [
+      {
+        "root_id": "r014",
+        "F_sign": 0,
+        "G_sign": 0,
+        "original_equation_zero": true,
+        "reason": "F_zero"
+      },
+      {
+        "root_id": "r015",
+        "F_sign": 0,
+        "G_sign": 0,
+        "original_equation_zero": true,
+        "reason": "F_zero"
+      }
+    ]
+  },
+  {
+    "equation_id": 242,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 243,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r008",
+      "r015"
+    ],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      },
+      {
+        "root_id": "r015",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 244,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 245,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      },
+      {
+        "root_id": "r015",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      }
+    ]
+  },
+  {
+    "equation_id": 246,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 247,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": [
+      {
+        "root_id": "r012",
+        "F_sign": 1,
+        "G_sign": 0,
+        "original_equation_zero": false,
+        "reason": "wrong_sqrt3_embedding"
+      },
+      {
+        "root_id": "r018",
+        "F_sign": 1,
+        "G_sign": 0,
+        "original_equation_zero": false,
+        "reason": "wrong_sqrt3_embedding"
+      }
+    ]
+  },
+  {
+    "equation_id": 248,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": [
+      {
+        "root_id": "r005",
+        "F_sign": 1,
+        "G_sign": 0,
+        "original_equation_zero": false,
+        "reason": "wrong_sqrt3_embedding"
+      },
+      {
+        "root_id": "r011",
+        "F_sign": 1,
+        "G_sign": 0,
+        "original_equation_zero": false,
+        "reason": "wrong_sqrt3_embedding"
+      }
+    ]
+  },
+  {
+    "equation_id": 249,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": -1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      }
+    ]
+  },
+  {
+    "equation_id": 250,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 251,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r008"
+    ],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": -1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 252,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 253,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r015"
+    ],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": -1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 254,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 255,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": -1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      }
+    ]
+  },
+  {
+    "equation_id": 256,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 257,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 258,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 259,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 260,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 261,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 262,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 263,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 264,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 265,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r019"
+    ],
+    "candidates": [
+      {
+        "root_id": "r019",
+        "F_sign": 0,
+        "G_sign": 0,
+        "original_equation_zero": true,
+        "reason": "F_zero"
+      }
+    ]
+  },
+  {
+    "equation_id": 266,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r020"
+    ],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": -1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      },
+      {
+        "root_id": "r010",
+        "F_sign": -1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      },
+      {
+        "root_id": "r020",
+        "F_sign": -1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 267,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 268,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r008",
+      "r010"
+    ],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": -1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      },
+      {
+        "root_id": "r010",
+        "F_sign": -1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      },
+      {
+        "root_id": "r020",
+        "F_sign": -1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      }
+    ]
+  },
+  {
+    "equation_id": 269,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 270,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r015"
+    ],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      },
+      {
+        "root_id": "r022",
+        "F_sign": -1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      }
+    ]
+  },
+  {
+    "equation_id": 271,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 272,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r022"
+    ],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      },
+      {
+        "root_id": "r022",
+        "F_sign": -1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 273,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 274,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 275,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 276,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 277,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 278,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r012",
+      "r018"
+    ],
+    "candidates": [
+      {
+        "root_id": "r012",
+        "F_sign": 0,
+        "G_sign": 0,
+        "original_equation_zero": true,
+        "reason": "F_zero"
+      },
+      {
+        "root_id": "r018",
+        "F_sign": 0,
+        "G_sign": 0,
+        "original_equation_zero": true,
+        "reason": "F_zero"
+      }
+    ]
+  },
+  {
+    "equation_id": 279,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r015"
+    ],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      },
+      {
+        "root_id": "r015",
+        "F_sign": 0,
+        "G_sign": 0,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 280,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r020"
+    ],
+    "candidates": [
+      {
+        "root_id": "r010",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      },
+      {
+        "root_id": "r020",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 281,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r008",
+      "r015"
+    ],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      },
+      {
+        "root_id": "r015",
+        "F_sign": 0,
+        "G_sign": 0,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 282,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r010"
+    ],
+    "candidates": [
+      {
+        "root_id": "r010",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      },
+      {
+        "root_id": "r020",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      }
+    ]
+  },
+  {
+    "equation_id": 283,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r015",
+      "r020"
+    ],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      },
+      {
+        "root_id": "r015",
+        "F_sign": 0,
+        "G_sign": 0,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      },
+      {
+        "root_id": "r010",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      },
+      {
+        "root_id": "r020",
+        "F_sign": -1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 284,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 285,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r008",
+      "r015",
+      "r010"
+    ],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      },
+      {
+        "root_id": "r015",
+        "F_sign": 0,
+        "G_sign": 0,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      },
+      {
+        "root_id": "r010",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      },
+      {
+        "root_id": "r020",
+        "F_sign": -1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      }
+    ]
+  },
+  {
+    "equation_id": 286,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 287,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r013"
+    ],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      },
+      {
+        "root_id": "r003",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      },
+      {
+        "root_id": "r013",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 288,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r015"
+    ],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 289,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r008",
+      "r003"
+    ],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      },
+      {
+        "root_id": "r003",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      },
+      {
+        "root_id": "r013",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      }
+    ]
+  },
+  {
+    "equation_id": 290,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      }
+    ]
+  },
+  {
+    "equation_id": 291,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r020"
+    ],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      },
+      {
+        "root_id": "r010",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      },
+      {
+        "root_id": "r020",
+        "F_sign": -1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 292,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 293,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r015",
+      "r010"
+    ],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      },
+      {
+        "root_id": "r010",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      },
+      {
+        "root_id": "r020",
+        "F_sign": -1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      }
+    ]
+  },
+  {
+    "equation_id": 294,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 295,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r005",
+      "r011"
+    ],
+    "candidates": [
+      {
+        "root_id": "r005",
+        "F_sign": 0,
+        "G_sign": 0,
+        "original_equation_zero": true,
+        "reason": "F_zero"
+      },
+      {
+        "root_id": "r011",
+        "F_sign": 0,
+        "G_sign": 0,
+        "original_equation_zero": true,
+        "reason": "F_zero"
+      }
+    ]
+  },
+  {
+    "equation_id": 296,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r008",
+      "r020"
+    ],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": 0,
+        "G_sign": 0,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      },
+      {
+        "root_id": "r010",
+        "F_sign": -1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      },
+      {
+        "root_id": "r020",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 297,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r015"
+    ],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 298,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r008",
+      "r010"
+    ],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": 0,
+        "G_sign": 0,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      },
+      {
+        "root_id": "r010",
+        "F_sign": -1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      },
+      {
+        "root_id": "r020",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      }
+    ]
+  },
+  {
+    "equation_id": 299,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      }
+    ]
+  },
+  {
+    "equation_id": 300,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r015",
+      "r013"
+    ],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": 0,
+        "G_sign": 0,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      },
+      {
+        "root_id": "r003",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      },
+      {
+        "root_id": "r013",
+        "F_sign": -1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 301,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      }
+    ]
+  },
+  {
+    "equation_id": 302,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r015",
+      "r003"
+    ],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": 0,
+        "G_sign": 0,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      },
+      {
+        "root_id": "r003",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      },
+      {
+        "root_id": "r013",
+        "F_sign": -1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      }
+    ]
+  },
+  {
+    "equation_id": 303,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r008"
+    ],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 304,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r015",
+      "r008"
+    ],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      },
+      {
+        "root_id": "r008",
+        "F_sign": 0,
+        "G_sign": 0,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 305,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r013"
+    ],
+    "candidates": [
+      {
+        "root_id": "r003",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      },
+      {
+        "root_id": "r013",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 306,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r008"
+    ],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      },
+      {
+        "root_id": "r008",
+        "F_sign": 0,
+        "G_sign": 0,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 307,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r003"
+    ],
+    "candidates": [
+      {
+        "root_id": "r003",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      },
+      {
+        "root_id": "r013",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      }
+    ]
+  },
+  {
+    "equation_id": 308,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r004"
+    ],
+    "candidates": [
+      {
+        "root_id": "r004",
+        "F_sign": 0,
+        "G_sign": 0,
+        "original_equation_zero": true,
+        "reason": "F_zero"
+      }
+    ]
+  },
+  {
+    "equation_id": 309,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r015",
+      "r008",
+      "r013"
+    ],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      },
+      {
+        "root_id": "r008",
+        "F_sign": 0,
+        "G_sign": 0,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      },
+      {
+        "root_id": "r003",
+        "F_sign": -1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      },
+      {
+        "root_id": "r013",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 310,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 311,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r008",
+      "r003"
+    ],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      },
+      {
+        "root_id": "r008",
+        "F_sign": 0,
+        "G_sign": 0,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      },
+      {
+        "root_id": "r003",
+        "F_sign": -1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      },
+      {
+        "root_id": "r013",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      }
+    ]
+  },
+  {
+    "equation_id": 312,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 313,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r008",
+      "r013"
+    ],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      },
+      {
+        "root_id": "r003",
+        "F_sign": -1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      },
+      {
+        "root_id": "r013",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 314,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 315,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r003"
+    ],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      },
+      {
+        "root_id": "r003",
+        "F_sign": -1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      },
+      {
+        "root_id": "r013",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      }
+    ]
+  },
+  {
+    "equation_id": 316,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 317,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r015",
+      "r020"
+    ],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      },
+      {
+        "root_id": "r010",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      },
+      {
+        "root_id": "r020",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 318,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      }
+    ]
+  },
+  {
+    "equation_id": 319,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r010"
+    ],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      },
+      {
+        "root_id": "r010",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      },
+      {
+        "root_id": "r020",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      }
+    ]
+  },
+  {
+    "equation_id": 320,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r008"
+    ],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 321,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r001"
+    ],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      },
+      {
+        "root_id": "r001",
+        "F_sign": -1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 322,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 323,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r008"
+    ],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      },
+      {
+        "root_id": "r001",
+        "F_sign": -1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      }
+    ]
+  },
+  {
+    "equation_id": 324,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 325,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r015",
+      "r013"
+    ],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": -1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      },
+      {
+        "root_id": "r003",
+        "F_sign": -1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      },
+      {
+        "root_id": "r013",
+        "F_sign": -1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 326,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 327,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r003"
+    ],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": -1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      },
+      {
+        "root_id": "r003",
+        "F_sign": -1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      },
+      {
+        "root_id": "r013",
+        "F_sign": -1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      }
+    ]
+  },
+  {
+    "equation_id": 328,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 329,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 330,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 331,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 332,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 333,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r000",
+      "r023"
+    ],
+    "candidates": [
+      {
+        "root_id": "r000",
+        "F_sign": 0,
+        "G_sign": 0,
+        "original_equation_zero": true,
+        "reason": "F_zero"
+      },
+      {
+        "root_id": "r023",
+        "F_sign": 0,
+        "G_sign": 0,
+        "original_equation_zero": true,
+        "reason": "F_zero"
+      }
+    ]
+  },
+  {
+    "equation_id": 334,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 335,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r015",
+      "r008"
+    ],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": -1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      },
+      {
+        "root_id": "r008",
+        "F_sign": -1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 336,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r000",
+      "r023"
+    ],
+    "candidates": [
+      {
+        "root_id": "r000",
+        "F_sign": -1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      },
+      {
+        "root_id": "r023",
+        "F_sign": -1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 337,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r000",
+      "r023"
+    ],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": -1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      },
+      {
+        "root_id": "r000",
+        "F_sign": -1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      },
+      {
+        "root_id": "r023",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 338,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 339,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r015",
+      "r008"
+    ],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": -1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      },
+      {
+        "root_id": "r008",
+        "F_sign": -1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 340,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 341,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r000",
+      "r023"
+    ],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": -1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      },
+      {
+        "root_id": "r000",
+        "F_sign": 1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      },
+      {
+        "root_id": "r023",
+        "F_sign": -1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 342,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 343,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": -1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      },
+      {
+        "root_id": "r008",
+        "F_sign": -1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      }
+    ]
+  },
+  {
+    "equation_id": 344,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": [
+      {
+        "root_id": "r000",
+        "F_sign": -1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      },
+      {
+        "root_id": "r023",
+        "F_sign": -1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      }
+    ]
+  },
+  {
+    "equation_id": 345,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r015"
+    ],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": -1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      },
+      {
+        "root_id": "r000",
+        "F_sign": -1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      },
+      {
+        "root_id": "r023",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      }
+    ]
+  },
+  {
+    "equation_id": 346,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 347,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": -1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      },
+      {
+        "root_id": "r008",
+        "F_sign": -1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      }
+    ]
+  },
+  {
+    "equation_id": 348,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 349,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r008"
+    ],
+    "candidates": [
+      {
+        "root_id": "r008",
+        "F_sign": -1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      },
+      {
+        "root_id": "r000",
+        "F_sign": 1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      },
+      {
+        "root_id": "r023",
+        "F_sign": -1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      }
+    ]
+  },
+  {
+    "equation_id": 350,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 351,
+    "status": "PHASE_DEPENDENT",
+    "roots": [
+      "r015",
+      "r008",
+      "r000",
+      "r023"
+    ],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": -1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      },
+      {
+        "root_id": "r008",
+        "F_sign": -1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      },
+      {
+        "root_id": "r000",
+        "F_sign": -1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      },
+      {
+        "root_id": "r023",
+        "F_sign": -1,
+        "G_sign": 1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": true,
+        "reason": "positive_root_back_substitution"
+      }
+    ]
+  },
+  {
+    "equation_id": 352,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  },
+  {
+    "equation_id": 353,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": [
+      {
+        "root_id": "r015",
+        "F_sign": -1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      },
+      {
+        "root_id": "r008",
+        "F_sign": -1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      },
+      {
+        "root_id": "r000",
+        "F_sign": -1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      },
+      {
+        "root_id": "r023",
+        "F_sign": -1,
+        "G_sign": -1,
+        "positive_embedding_norm_sign": 0,
+        "original_equation_zero": false,
+        "reason": "squaring_wrong_a_sign"
+      }
+    ]
+  },
+  {
+    "equation_id": 354,
+    "status": "NEVER_ZERO",
+    "roots": [],
+    "candidates": []
+  }
+]

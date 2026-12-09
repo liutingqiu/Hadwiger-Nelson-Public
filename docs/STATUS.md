@@ -17,6 +17,13 @@ unit-distance and coincidence classification for a specified 69-label family
 on its full `x>0` positive-root domain. It is exact computational verification
 with an explicit SymPy dependency, rather than a new Lean theorem.
 
+The [2026-12-09 unit-arc result](UNIT_ARC_BANDS.md) gives a conditional
+exclusion for nearby complementary three-color centers in locally finite
+Jordan maps with unit circular arcs. Both transverse intersections require
+at least four incident open-face colors. The accompanying exact replay
+checks a local geometry example. The general arc-map recoloring problem
+remains open.
+
 ## Evidence levels
 
 1. Candidate search parameters are the JSON files under `data/track_b/`.

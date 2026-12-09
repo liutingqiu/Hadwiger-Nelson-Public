@@ -15,6 +15,13 @@
    Context for the classical finite-graph constructions and the included
    verification infrastructure.
 
+4. Georgy Sokolov and Vsevolod Voronov.
+   *On the Chromatic Number of the Plane for Map-Type Colorings* (2025), v1.
+   <https://arxiv.org/abs/2502.01958v1>.
+   §6, Propositions 9–11 and Corollary 3 are the starting point for the
+   unit-arc analysis. Theorem 1 assumes finite boundary intersections with
+   unit circles. Theorem 2 covers polygonal maps.
+
 These references identify the comparison and background used by this snapshot.
 They are not an exhaustive bibliography or a claim about the latest global
 state of the problem.

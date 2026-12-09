@@ -37,6 +37,10 @@
 这只是该固定点族的几何分类，不给出跨相位公共着色、Borel 性、全平面延拓或新的
 平面色数结论。详见[69 标签相位族说明](docs/PHASE_FAMILY_69.md)。
 
+2026-12-09 的[单位圆弧地图说明](docs/UNIT_ARC_BANDS.md)给出一项条件性结论：
+在文中指定的地图假设下，距离小于 2 的互补三色三价中心，其单位圆的两个交点都至少
+邻接四种开面色。文中给出普通数学证明，并附有独立的有理数几何重放。
+
 ## 如何自己检查
 
 端点和有限图的检查只需 Python 3.11 或以上版本，无需显卡或第三方 Python 库：
@@ -46,6 +50,7 @@ python3 -B tools/verify_release.py
 python3 -B tools/export_lean_continuum_chain.py --check
 python3 -B tools/verify_finite.py
 python3 -B tools/verify_annulus.py
+python3 -B tools/verify_unit_arc_bands.py
 python3 -B -m unittest discover -s tests -v
 python3 -B tools/check_public_files.py
 ```
@@ -76,7 +81,7 @@ Lean 版本固定为 4.19.0。形式化定理目前使用自定义的有序域�
 类型和标准欧氏距离的接口尚待补齐。请结合[状态说明](docs/STATUS.md)理解证明范围。
 
 研究探索和实现由 Gemini 辅助完成，独立复核及公开版整理由 Codex 辅助完成。
-最新公开精确分类见[2026-12-08 相位族说明](docs/PHASE_FAMILY_69.md)，
+相位族的精确分类见[2026-12-08 相位族说明](docs/PHASE_FAMILY_69.md)，
 有限着色证书见[2026-12-07 圆环四色图说明](docs/ANNULUS_714.md)。
 较早的普通数学路线进展见[2026-12-06 研究说明](docs/RESEARCH_UPDATE_2026-12-06.md)。
 各项成果均保留自己的验证范围，不宣称原始问题已经解决。

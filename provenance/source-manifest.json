@@ -5,24 +5,25 @@
     "2026-12-03",
     "2026-12-04",
     "2026-12-07",
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-09"
   ],
   "description": "File-level hashes for the research artifacts in this repository.",
   "files": [
     {
       "path": ".github/workflows/verify.yml",
-      "sha256": "056387356a2ad6f955d7974eed6ccaeb6b26c69ae8dc5e38c3dee722cd6655a2",
+      "sha256": "49101af83198158052c13dc6de985e3b46c999c4a0d7c451c58fba499e60553c",
       "note": "Public input or verification artifact."
     },
     {
       "path": "README.md",
       "note": "Public phase-family coordinate, exact classification, reproduction or verification artifact.",
-      "sha256": "4470d665fb22a0c57586bf89480bca44599b7c5200abf7f2f03c10a231860d35"
+      "sha256": "b53bdaa8c848b748f4705bbc0713b52f43185fb1b63869152c100fe1dce0e1be"
     },
     {
       "path": "README.zh-CN.md",
       "note": "Public phase-family coordinate, exact classification, reproduction or verification artifact.",
-      "sha256": "49ac86d057547187ad7b8828eef2edaba850c96a9b8be8669ad6f5997e990066"
+      "sha256": "f9b539215893813a70589d8639bb93ea614ccf3003e8bc6ac9ca071b79d48891"
     },
     {
       "path": "data/finite/annulus_714.json",
@@ -220,6 +221,11 @@
       "sha256": "b09fb0c1e02f4a32ea327d6d9fdf653f130f1827cdc278b08a971bfbb92b3739"
     },
     {
+      "path": "docs/REFERENCES.md",
+      "sha256": "40085d00aec7061b13d4aa508c1e6a5e63984f0500515a5af9a176465ff63db2",
+      "note": "Bibliographic references for the public research artifacts."
+    },
+    {
       "path": "docs/RESEARCH_UPDATE_2026-12-06.md",
       "sha256": "aaab829ab397c5f47df734cb4a747edcae2caf0958b85ba1a9a557962da2b16d",
       "note": "Reader-facing research-stage status note; not part of the verified certificate core."
@@ -227,7 +233,12 @@
     {
       "path": "docs/STATUS.md",
       "note": "Public phase-family coordinate, exact classification, reproduction or verification artifact.",
-      "sha256": "b2a4189cd8c2c6fc82440609774ca3d8a385a7ebceae645d1a80a47539e15ed9"
+      "sha256": "b938f88eae3d5542a68e4cefbc3eb2b25f5dab3dde7115834ea46880bbcb6ba3"
+    },
+    {
+      "path": "docs/UNIT_ARC_BANDS.md",
+      "sha256": "17db849a6157a71f69e234848de7c97ef83efda491f2fe22026b349dd76611c4",
+      "note": "Conditional ordinary-mathematics proof for unit-arc maps and a reproducible exact local geometry example."
     },
     {
       "path": "lean/HadwigerNelson.lean",
@@ -393,6 +404,11 @@
       "path": "tools/verify_release.py",
       "sha256": "feb04bacf88c8340111d44c92c3ac05d541c4c1bbcd70d41718e2f49d49e1b24",
       "note": "Public artifact; generated source is checked by the accompanying verification command."
+    },
+    {
+      "path": "tools/verify_unit_arc_bands.py",
+      "sha256": "a75d657a74a99f3aa505cbabb8405e5661924e6805577c4017bd12b8370ce961",
+      "note": "Exact rational checks of the local geometry example in the unit-arc note."
     }
   ]
 }

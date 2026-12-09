@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "verified_at": "2026-12-08",
+  "verified_at": "2026-12-09",
   "checks": [
     {
       "command": "python3 -B tools/verify_release.py",
@@ -98,6 +98,16 @@
       "negative_controls": 8,
       "domain": "x^2+y^2=1, x>0, a>0; -1<t<1",
       "scope": "Exact geometry of the specified 69-label positive-root family; full factor/root coverage, original-branch substitutions and geometric quotient graphs; no coloring, Borel, full-plane or new Lean theorem."
+    },
+    {
+      "command": "python3 -B tools/verify_unit_arc_bands.py",
+      "status": "pass",
+      "verified_at": "2026-12-09",
+      "centers": 2,
+      "intersections": 2,
+      "median_threshold_checks": 4,
+      "transverse_sign_checks": 4,
+      "scope": "Exact rational checks for a local unit-circle example: simultaneous vanishing median thresholds, a rational chord, an antipodal sign, and transverse signs in both circle orders. The example supplies no coloring."
     }
   ],
   "formalization_scope": {
@@ -128,9 +138,9 @@
     }
   },
   "artifact_sha256": {
-    ".github/workflows/verify.yml": "056387356a2ad6f955d7974eed6ccaeb6b26c69ae8dc5e38c3dee722cd6655a2",
-    "README.md": "4470d665fb22a0c57586bf89480bca44599b7c5200abf7f2f03c10a231860d35",
-    "README.zh-CN.md": "49ac86d057547187ad7b8828eef2edaba850c96a9b8be8669ad6f5997e990066",
+    ".github/workflows/verify.yml": "49101af83198158052c13dc6de985e3b46c999c4a0d7c451c58fba499e60553c",
+    "README.md": "b53bdaa8c848b748f4705bbc0713b52f43185fb1b63869152c100fe1dce0e1be",
+    "README.zh-CN.md": "f9b539215893813a70589d8639bb93ea614ccf3003e8bc6ac9ca071b79d48891",
     "data/finite/annulus_714.json": "2dc70645d5d486e1252b503edd7777ac5a2cca4fb7c34641322aa651fb13cbae",
     "data/finite/annulus_714_k3.cnf.gz": "517a49b553d0ea6b833f0e151324533aa08a222f21f23be12c6bbd9811d19acf",
     "data/finite/annulus_714_k3.lrat.gz": "f99598ad12342e1a4ed8d355e02e0d9291b729c937c60ad07e3b7d235e1db935",
@@ -170,8 +180,10 @@
     "data/track_b/checkpoints_v5/target2_upper_best_t2u_splitM22_d0.6615_polygons.json": "2fddf99dbfa2cca65543368d11abc374448ed2e3155e7088dae83887af32195b",
     "docs/ANNULUS_714.md": "6deaa0cb184d80e7d028ad515f66110da8a5efa31204f0478f6349130235437f",
     "docs/PHASE_FAMILY_69.md": "b09fb0c1e02f4a32ea327d6d9fdf653f130f1827cdc278b08a971bfbb92b3739",
+    "docs/REFERENCES.md": "40085d00aec7061b13d4aa508c1e6a5e63984f0500515a5af9a176465ff63db2",
     "docs/RESEARCH_UPDATE_2026-12-06.md": "aaab829ab397c5f47df734cb4a747edcae2caf0958b85ba1a9a557962da2b16d",
-    "docs/STATUS.md": "b2a4189cd8c2c6fc82440609774ca3d8a385a7ebceae645d1a80a47539e15ed9",
+    "docs/STATUS.md": "b938f88eae3d5542a68e4cefbc3eb2b25f5dab3dde7115834ea46880bbcb6ba3",
+    "docs/UNIT_ARC_BANDS.md": "17db849a6157a71f69e234848de7c97ef83efda491f2fe22026b349dd76611c4",
     "lean/HadwigerNelson.lean": "ad580ac986d3f095c5216019530be02ca886f91110e2e1fc2228a01991544171",
     "lean/HadwigerNelson/Algebra.lean": "ed4f872fe2af881fabdd28e7d8178505d122218e21517026bcf87ef663444eda",
     "lean/HadwigerNelson/ColoringLRAT.lean": "c294133538e8da0781d675c8aec959cdc70fb7b0353a99799a1d7382210c0fbc",
@@ -204,7 +216,8 @@
     "tools/verify_annulus.py": "a4fdbdf021495f0040b24a3aa5b00f4568af016e1d6685bdb6e63094595230f6",
     "tools/verify_finite.py": "ca8773cb9ce0d281a2d08143f39ea4e2b7d8a96e1d31e1ddd7304dbb2c0dcc03",
     "tools/verify_phase_family.py": "38cfad26651315e3f97d7e08d022923f6cba2b91b9e95b39fa517e9b2c954eb4",
-    "tools/verify_release.py": "feb04bacf88c8340111d44c92c3ac05d541c4c1bbcd70d41718e2f49d49e1b24"
+    "tools/verify_release.py": "feb04bacf88c8340111d44c92c3ac05d541c4c1bbcd70d41718e2f49d49e1b24",
+    "tools/verify_unit_arc_bands.py": "a75d657a74a99f3aa505cbabb8405e5661924e6805577c4017bd12b8370ce961"
   },
   "phase_family_scope": {
     "construction": "positive-root-69-v1",
@@ -215,5 +228,13 @@
     "borel_coloring_established": false,
     "plane_extension_established": false,
     "whole_plane_chromatic_bound_changed": false
+  },
+  "unit_arc_map_scope": {
+    "result": "Both intersections of the unit circles of nearby complementary three-color vertices require at least four incident open-face colors under the stated map hypotheses.",
+    "proof": "ordinary mathematics",
+    "replay": "exact local geometry using rational arithmetic",
+    "general_arc_map_recoloring_established": false,
+    "whole_plane_chromatic_bound_changed": false,
+    "lean_kernel_proof": false
   }
 }

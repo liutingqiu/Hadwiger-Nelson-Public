@@ -53,6 +53,7 @@ python3 -B tools/verify_release.py
 python3 -B tools/export_lean_continuum_chain.py --check
 python3 -B tools/verify_finite.py
 python3 -B tools/verify_annulus.py
+python3 -B tools/verify_unit_arc_bands.py
 python3 -B -m unittest discover -s tests -v
 python3 -B tools/check_public_files.py
 ```
@@ -95,6 +96,10 @@ lie beyond one or the other end of that reported range. This numerical
 comparison does not establish exhaustive priority over all subsequent work.
 See [references](docs/REFERENCES.md).
 
+The [2026-12-09 unit-arc note](docs/UNIT_ARC_BANDS.md) proves that the two
+unit circles of nearby three-color vertices with complementary color groups
+must intersect at points with at least four incident open-face colors. The
+note gives the map hypotheses and includes a separate exact geometry replay.
 The [2026-12-08 phase-family result](docs/PHASE_FAMILY_69.md) gives a complete
 classification of unit distances and coincidences on its positive-root domain,
 including an exact isolated extra-edge example that a finite scan can miss.
@@ -106,8 +111,8 @@ for the whole plane. The earlier
 separate analytic route at the ordinary-mathematics stage.
 
 The repository contains selected material from research snapshots dated
-**2026-12-03**, **2026-12-04**, **2026-12-07** and **2026-12-08**. Public file hashes are
-recorded in [the source manifest](provenance/source-manifest.json), and the
+**2026-12-03**, **2026-12-04**, **2026-12-07**, **2026-12-08** and **2026-12-09**.
+Public file hashes are recorded in [the source manifest](provenance/source-manifest.json), and the
 machine-readable verification summary is in
 [provenance/verification.json](provenance/verification.json).
 

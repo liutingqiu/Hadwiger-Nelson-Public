@@ -24,6 +24,13 @@ at least four incident open-face colors. The accompanying exact replay
 checks a local geometry example. The general arc-map recoloring problem
 remains open.
 
+The [2026-12-10 local recoloring note](LOCAL_RECOLORING_LIMITATION.md) gives
+an exact four-disk witness where a true local two-color switch has no joining
+edge of those colors, and proves a conditional endpoint-distance lemma when
+the same connected open faces can be tracked to the endpoints. Its rational
+checker covers the local incidences and distance margins. This does not close
+the global candidate-avoidance argument or change a plane chromatic bound.
+
 ## Evidence levels
 
 1. Candidate search parameters are the JSON files under `data/track_b/`.
@@ -42,6 +49,9 @@ remains open.
    periodic-cluster soundness theorem over a custom `ArchOrderedField`. A
    standard `Real` instance and a bridge to standard Euclidean distance remain
    to be supplied.
+6. `tools/verify_local_recoloring.py` checks exact rational bounds and local
+   incidences for the four-disk witness. The conditional endpoint-distance
+   argument is ordinary mathematics, not a Lean theorem or a full-plane result.
 
 The original snapshot contained Lean endpoint certificates for `0.330` and
 `0.660`. The public generator also exports the checked `0.320` and `0.6615`

@@ -6,24 +6,25 @@
     "2026-12-04",
     "2026-12-07",
     "2026-12-08",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-10"
   ],
   "description": "File-level hashes for the research artifacts in this repository.",
   "files": [
     {
       "path": ".github/workflows/verify.yml",
-      "sha256": "49101af83198158052c13dc6de985e3b46c999c4a0d7c451c58fba499e60553c",
-      "note": "Public input or verification artifact."
+      "sha256": "9ecc1ce0821f1841b89b8f1de380b4a18315c4064f26281675ab34fbe820e53c",
+      "note": "Public CI verification workflow."
     },
     {
       "path": "README.md",
-      "note": "Public phase-family coordinate, exact classification, reproduction or verification artifact.",
-      "sha256": "b53bdaa8c848b748f4705bbc0713b52f43185fb1b63869152c100fe1dce0e1be"
+      "note": "English public reader guide and reproduction commands.",
+      "sha256": "33e7551e066f5f772fd3bb7ddbed05350b447d3be1e70e011543456e2d7f8ae7"
     },
     {
       "path": "README.zh-CN.md",
-      "note": "Public phase-family coordinate, exact classification, reproduction or verification artifact.",
-      "sha256": "f9b539215893813a70589d8639bb93ea614ccf3003e8bc6ac9ca071b79d48891"
+      "note": "Chinese public reader guide and reproduction commands.",
+      "sha256": "a65385721f5bd86b9dc4f8a9f2321a5124489209e892f8499441dea24e4aa517"
     },
     {
       "path": "data/finite/annulus_714.json",
@@ -216,6 +217,11 @@
       "note": "Public annulus geometry, coloring, proof or verification artifact."
     },
     {
+      "path": "docs/LOCAL_RECOLORING_LIMITATION.md",
+      "sha256": "780e04a30054d7e9a90e48f5785042412820cc380bc6f40e45d5ae3a634df7e3",
+      "note": "Exact local witness and conditional endpoint-distance argument."
+    },
+    {
       "path": "docs/PHASE_FAMILY_69.md",
       "note": "Public phase-family coordinate, exact classification, reproduction or verification artifact.",
       "sha256": "b09fb0c1e02f4a32ea327d6d9fdf653f130f1827cdc278b08a971bfbb92b3739"
@@ -232,8 +238,8 @@
     },
     {
       "path": "docs/STATUS.md",
-      "note": "Public phase-family coordinate, exact classification, reproduction or verification artifact.",
-      "sha256": "b938f88eae3d5542a68e4cefbc3eb2b25f5dab3dde7115834ea46880bbcb6ba3"
+      "note": "Public verification scope and limitations.",
+      "sha256": "97200de6ac200676016708278f5ed2af14c7a99b8b12a2db867e0b661d6f6928"
     },
     {
       "path": "docs/UNIT_ARC_BANDS.md",
@@ -394,6 +400,11 @@
       "path": "tools/verify_finite.py",
       "sha256": "ca8773cb9ce0d281a2d08143f39ea4e2b7d8a96e1d31e1ddd7304dbb2c0dcc03",
       "note": "Public artifact; generated source is checked by the accompanying verification command."
+    },
+    {
+      "path": "tools/verify_local_recoloring.py",
+      "sha256": "3d9859c253c802fe1e4032e01abe531abe66c6f62678ec70cebdaa8d4051d4b8",
+      "note": "Exact rational checks for the public four-disk witness."
     },
     {
       "path": "tools/verify_phase_family.py",

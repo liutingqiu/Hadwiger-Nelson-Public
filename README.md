@@ -54,6 +54,7 @@ python3 -B tools/export_lean_continuum_chain.py --check
 python3 -B tools/verify_finite.py
 python3 -B tools/verify_annulus.py
 python3 -B tools/verify_unit_arc_bands.py
+python3 -B tools/verify_local_recoloring.py
 python3 -B -m unittest discover -s tests -v
 python3 -B tools/check_public_files.py
 ```
@@ -100,6 +101,11 @@ The [2026-12-09 unit-arc note](docs/UNIT_ARC_BANDS.md) proves that the two
 unit circles of nearby three-color vertices with complementary color groups
 must intersect at points with at least four incident open-face colors. The
 note gives the map hypotheses and includes a separate exact geometry replay.
+The [local recoloring note](docs/LOCAL_RECOLORING_LIMITATION.md) gives an
+exact four-disk witness showing that a true two-color switch need not produce
+a traceable edge of those colors. It also states a conditional endpoint
+distance lemma with its same-face tracking hypothesis. Neither result gives a
+full-plane coloring or a new chromatic bound.
 The [2026-12-08 phase-family result](docs/PHASE_FAMILY_69.md) gives a complete
 classification of unit distances and coincidences on its positive-root domain,
 including an exact isolated extra-edge example that a finite scan can miss.

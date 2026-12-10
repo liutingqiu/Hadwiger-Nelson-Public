@@ -41,6 +41,10 @@
 在文中指定的地图假设下，距离小于 2 的互补三色三价中心，其单位圆的两个交点都至少
 邻接四种开面色。文中给出普通数学证明，并附有独立的有理数几何重放。
 
+[局部换色限制说明](docs/LOCAL_RECOLORING_LIMITATION.md)给出四个小圆盘上的精确构造，
+表明真实双色换色本身不保证存在连接这两色的边；另证明一个带明确同一开面追踪条件的端点距离引理。
+这两项都不构成全平面着色，也不改变平面色数界。
+
 ## 如何自己检查
 
 端点和有限图的检查只需 Python 3.11 或以上版本，无需显卡或第三方 Python 库：
@@ -51,6 +55,7 @@ python3 -B tools/export_lean_continuum_chain.py --check
 python3 -B tools/verify_finite.py
 python3 -B tools/verify_annulus.py
 python3 -B tools/verify_unit_arc_bands.py
+python3 -B tools/verify_local_recoloring.py
 python3 -B -m unittest discover -s tests -v
 python3 -B tools/check_public_files.py
 ```

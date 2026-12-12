@@ -22,6 +22,19 @@
    unit-arc analysis. Theorem 1 assumes finite boundary intersections with
    unit circles. Theorem 2 covers polygonal maps.
 
+5. Ákos Dúcz and Dániel Varga.
+   *A unit-distance graph in the plane with independence ratio below 1/4*
+   (2026), arXiv:2606.28157v1, §4.
+   <https://arxiv.org/abs/2606.28157v1>.
+   G29 coordinates and the existing geometric fractional certificate.
+   Author attachment: <https://users.renyi.hu/~akos/ep1070/data/snail.zip>.
+6. Máté Matolcsi, Imre Z. Ruzsa, Dániel Varga and Pál Zsámboki.
+   *The fractional chromatic number of the plane is at least 4* (2025),
+   arXiv:2311.10069v4, Definition 2.
+   <https://arxiv.org/abs/2311.10069v4>.
+   Source of the 27-point coordinate table used inside G29. The external
+   amplification theorems are outside the finite verifier's scope.
+
 These references identify the comparison and background used by this snapshot.
 They are not an exhaustive bibliography or a claim about the latest global
 state of the problem.

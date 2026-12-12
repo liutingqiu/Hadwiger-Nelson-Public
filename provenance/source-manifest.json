@@ -7,24 +7,30 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-12"
   ],
   "description": "File-level hashes for the research artifacts in this repository.",
   "files": [
     {
       "path": ".github/workflows/verify.yml",
-      "sha256": "9ecc1ce0821f1841b89b8f1de380b4a18315c4064f26281675ab34fbe820e53c",
+      "sha256": "31ee8f68fb91335f9f04416934ba6a086c2e86acc1ccd3e9c626adf79d734479",
       "note": "Public CI verification workflow."
+    },
+    {
+      "path": ".gitignore",
+      "note": "Local build and environment exclusions.",
+      "sha256": "771f400b9b28872042f1d2e5d2732b209d1e46e13ce8d113d4bb036d934621f3"
     },
     {
       "path": "README.md",
       "note": "English public reader guide and reproduction commands.",
-      "sha256": "33e7551e066f5f772fd3bb7ddbed05350b447d3be1e70e011543456e2d7f8ae7"
+      "sha256": "8aa2128df45acb2394d0c4d6e35873ce37d3689476d99a1f5c6cb897aeeac640"
     },
     {
       "path": "README.zh-CN.md",
       "note": "Chinese public reader guide and reproduction commands.",
-      "sha256": "a65385721f5bd86b9dc4f8a9f2321a5124489209e892f8499441dea24e4aa517"
+      "sha256": "a90827945cd4e4c33b46b2435fb90bd8d2a9200f3dd83c39520188ec25bafe76"
     },
     {
       "path": "data/finite/annulus_714.json",
@@ -65,6 +71,16 @@
       "path": "data/finite/graph_1614_k5_witness.json",
       "sha256": "fef998bbb69ec4da8859185b429539991530ecf07181b90305c684cdb91a5630",
       "note": "Public input or verification artifact."
+    },
+    {
+      "path": "data/g29/congruences.txt",
+      "note": "Unchanged given congruences from the Dúcz–Varga public snail.zip attachment.",
+      "sha256": "f6374e5f79cd4565c36c613656d3b75410c9258a010bf859a1c7cff526f87110"
+    },
+    {
+      "path": "data/g29/rational_dual.txt",
+      "note": "Unchanged rational dual from the Dúcz–Varga public snail.zip attachment.",
+      "sha256": "c30e2b3d3e7b50c01fe3bcdc17df80cf7053f0e73a756ec9965088c8dd50c106"
     },
     {
       "path": "data/phase_family/classification.json",
@@ -217,6 +233,11 @@
       "note": "Public annulus geometry, coloring, proof or verification artifact."
     },
     {
+      "path": "docs/G29_GEOMETRIC_FRACTIONAL.md",
+      "note": "Attribution, finite dual argument, exact arithmetic scope and standalone reproduction.",
+      "sha256": "4f82176f34bb64ff7306422411308c5fb861823304eca14f45b31a8e877980a9"
+    },
+    {
       "path": "docs/LOCAL_RECOLORING_LIMITATION.md",
       "sha256": "780e04a30054d7e9a90e48f5785042412820cc380bc6f40e45d5ae3a634df7e3",
       "note": "Exact local witness and conditional endpoint-distance argument."
@@ -228,7 +249,7 @@
     },
     {
       "path": "docs/REFERENCES.md",
-      "sha256": "40085d00aec7061b13d4aa508c1e6a5e63984f0500515a5af9a176465ff63db2",
+      "sha256": "933ac93efcb2424fbac55d77a8c996d9ad98a7f57a2a60ef0587dba796c2f042",
       "note": "Bibliographic references for the public research artifacts."
     },
     {
@@ -239,7 +260,7 @@
     {
       "path": "docs/STATUS.md",
       "note": "Public verification scope and limitations.",
-      "sha256": "97200de6ac200676016708278f5ed2af14c7a99b8b12a2db867e0b661d6f6928"
+      "sha256": "eddb4523ba95f5db253aade92d5b34766e8f52c310ad731aaf8563214dd94486"
     },
     {
       "path": "docs/UNIT_ARC_BANDS.md",
@@ -352,6 +373,11 @@
       "note": "Public artifact; generated source is checked by the accompanying verification command."
     },
     {
+      "path": "requirements-g29.txt",
+      "note": "Pinned NumPy dependency for the finite G29 verifier.",
+      "sha256": "738071c1d9633f276433ad6738de256d2bf0d22f66dc4bd3179012bebb63bdd1"
+    },
+    {
       "path": "requirements-phase.txt",
       "note": "Public phase-family coordinate, exact classification, reproduction or verification artifact.",
       "sha256": "47fd19021144e071cc43b6e265aafada0056abe89724ad95bd6e3a8e37995b94"
@@ -400,6 +426,11 @@
       "path": "tools/verify_finite.py",
       "sha256": "ca8773cb9ce0d281a2d08143f39ea4e2b7d8a96e1d31e1ddd7304dbb2c0dcc03",
       "note": "Public artifact; generated source is checked by the accompanying verification command."
+    },
+    {
+      "path": "tools/verify_g29.py",
+      "note": "Independent finite verifier reconstructing published coordinates without symbolic serialization.",
+      "sha256": "1d604d6be113de951d6efb092b52cf55d1ea9d818c34e62d1c396d1dc9385366"
     },
     {
       "path": "tools/verify_local_recoloring.py",

@@ -29,6 +29,7 @@ over the standard real plane.
 | Four-chromatic graph in an open annulus | 714 vertices, 1,779 edges; half-width `403/1000` | All-pairs exact geometry, four-color witness, three-color CNF and RUP proof |
 | Positive-root phase family | 69 labels, 2,346 pairs; 24 exceptional phases and 25 open intervals | Exact unit-distance/coincidence classification, Sturm isolation and original-branch checks |
 | Classical examples | Moser spindle and Isbell coloring | Included Lean modules |
+| Published G29 geometric fractional dual | 29 vertices, 51 unit edges; bound `4000716307/1000000018 > 4.0007` | Independent exact finite verifier for the Dúcz–Varga certificate; NumPy required |
 
 The finite graph is a verification example; we do not claim it is the smallest
 known five-chromatic graph. The interval theorem is an abstract Lean theorem
@@ -89,6 +90,12 @@ The phase-family check is exact computational geometry, with no new Lean
 theorem. It classifies all pairs at every phase of one specified family;
 it supplies no common coloring across phases or extension to the plane.
 
+The [G29 verifier](docs/G29_GEOMETRIC_FRACTIONAL.md) independently checks an
+existing result of Dúcz and Varga. It reconstructs the paper coordinates and
+checks all 498,168 finite dual inequalities. To run it, install the separate
+`requirements-g29.txt` dependency and run `python3 -B tools/verify_g29.py`.
+The bound is geometric fractional; it gives no new plane chromatic bound.
+
 ## Research context and provenance
 
 Mundinger, Pokutta, Spiegel and Zimmer's *A Continuum of Six-Colorings of the
@@ -117,7 +124,8 @@ for the whole plane. The earlier
 separate analytic route at the ordinary-mathematics stage.
 
 The repository contains selected material from research snapshots dated
-**2026-12-03**, **2026-12-04**, **2026-12-07**, **2026-12-08** and **2026-12-09**.
+**2026-12-03**, **2026-12-04**, **2026-12-07**, **2026-12-08**, **2026-12-09**,
+**2026-12-10** and **2026-12-12**.
 Public file hashes are recorded in [the source manifest](provenance/source-manifest.json), and the
 machine-readable verification summary is in
 [provenance/verification.json](provenance/verification.json).

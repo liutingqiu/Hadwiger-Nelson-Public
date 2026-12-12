@@ -30,6 +30,14 @@ jobs:
       - run: python3 -m venv .venv
       - run: .venv/bin/python -m pip install -r requirements-phase.txt
       - run: .venv/bin/python -B tools/verify_phase_family.py all
+  g29:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+      - run: python3 -m venv .venv-g29
+      - run: .venv-g29/bin/python -m pip install -r requirements-g29.txt
+      - run: .venv-g29/bin/python -B tools/verify_g29.py
   lean:
     runs-on: ubuntu-latest
     timeout-minutes: 30

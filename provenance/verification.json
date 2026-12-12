@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "verified_at": "2026-12-10",
+  "verified_at": "2026-12-12",
   "checks": [
     {
       "command": "python3 -B tools/verify_release.py",
@@ -114,6 +114,22 @@
       "status": "pass",
       "verified_at": "2026-12-10",
       "scope": "Exact rational bounds, local face incidences, two-color switches, and unit-distance exclusion for the four-disk witness; no full-plane coloring or chromatic bound."
+    },
+    {
+      "command": "python3 -B tools/verify_g29.py",
+      "status": "pass",
+      "verified_at": "2026-12-12",
+      "vertices": 29,
+      "pairs": 406,
+      "unit_edges": 51,
+      "given_congruences": 16859,
+      "independent_atoms": 498168,
+      "minimum_integer_slack": 0,
+      "dual_value": "4000716307/1000000018",
+      "dependencies": {
+        "numpy": "2.5.4"
+      },
+      "scope": "Independent exact finite check of the published Dúcz–Varga geometric fractional certificate; no external amplification or Lean proof."
     }
   ],
   "formalization_scope": {
@@ -144,9 +160,10 @@
     }
   },
   "artifact_sha256": {
-    ".github/workflows/verify.yml": "9ecc1ce0821f1841b89b8f1de380b4a18315c4064f26281675ab34fbe820e53c",
-    "README.md": "33e7551e066f5f772fd3bb7ddbed05350b447d3be1e70e011543456e2d7f8ae7",
-    "README.zh-CN.md": "a65385721f5bd86b9dc4f8a9f2321a5124489209e892f8499441dea24e4aa517",
+    ".github/workflows/verify.yml": "31ee8f68fb91335f9f04416934ba6a086c2e86acc1ccd3e9c626adf79d734479",
+    ".gitignore": "771f400b9b28872042f1d2e5d2732b209d1e46e13ce8d113d4bb036d934621f3",
+    "README.md": "8aa2128df45acb2394d0c4d6e35873ce37d3689476d99a1f5c6cb897aeeac640",
+    "README.zh-CN.md": "a90827945cd4e4c33b46b2435fb90bd8d2a9200f3dd83c39520188ec25bafe76",
     "data/finite/annulus_714.json": "2dc70645d5d486e1252b503edd7777ac5a2cca4fb7c34641322aa651fb13cbae",
     "data/finite/annulus_714_k3.cnf.gz": "517a49b553d0ea6b833f0e151324533aa08a222f21f23be12c6bbd9811d19acf",
     "data/finite/annulus_714_k3.lrat.gz": "f99598ad12342e1a4ed8d355e02e0d9291b729c937c60ad07e3b7d235e1db935",
@@ -155,6 +172,8 @@
     "data/finite/graph_1614_k4.cnf.gz": "0c0b25fb6ee019b31f64abdfa64d29dff9da7c8b2d146df1b3915bfb5212e609",
     "data/finite/graph_1614_k4.lrat.gz": "1e1635eef933f4d749177ea6d1cd2923213750354ac8dca56b10adb1d4e98c56",
     "data/finite/graph_1614_k5_witness.json": "fef998bbb69ec4da8859185b429539991530ecf07181b90305c684cdb91a5630",
+    "data/g29/congruences.txt": "f6374e5f79cd4565c36c613656d3b75410c9258a010bf859a1c7cff526f87110",
+    "data/g29/rational_dual.txt": "c30e2b3d3e7b50c01fe3bcdc17df80cf7053f0e73a756ec9965088c8dd50c106",
     "data/phase_family/classification.json": "64091a0b54d1b23237e7a11333df6aaf82bde10c80c49cce5d1dd18d013538a1",
     "data/phase_family/counterexamples.json": "e5a03df88c02a2880bac248be3710e7364fd828b45bf6a34ae2480cca9931d80",
     "data/phase_family/equation-classification.json": "5c8d3665ac3fd021cca287953261fa64ac9763c37432dfc5f238c1c3d56d7d56",
@@ -185,10 +204,12 @@
     "data/track_b/checkpoints_v5/target2_lower_best_t2l_4p_d0.320_polygons.json": "ab6cac47352258074025f2b593b7a0bce253362fbbdd15d6aff0951c5f9a4b70",
     "data/track_b/checkpoints_v5/target2_upper_best_t2u_splitM22_d0.6615_polygons.json": "2fddf99dbfa2cca65543368d11abc374448ed2e3155e7088dae83887af32195b",
     "docs/ANNULUS_714.md": "6deaa0cb184d80e7d028ad515f66110da8a5efa31204f0478f6349130235437f",
+    "docs/G29_GEOMETRIC_FRACTIONAL.md": "4f82176f34bb64ff7306422411308c5fb861823304eca14f45b31a8e877980a9",
+    "docs/LOCAL_RECOLORING_LIMITATION.md": "780e04a30054d7e9a90e48f5785042412820cc380bc6f40e45d5ae3a634df7e3",
     "docs/PHASE_FAMILY_69.md": "b09fb0c1e02f4a32ea327d6d9fdf653f130f1827cdc278b08a971bfbb92b3739",
-    "docs/REFERENCES.md": "40085d00aec7061b13d4aa508c1e6a5e63984f0500515a5af9a176465ff63db2",
+    "docs/REFERENCES.md": "933ac93efcb2424fbac55d77a8c996d9ad98a7f57a2a60ef0587dba796c2f042",
     "docs/RESEARCH_UPDATE_2026-12-06.md": "aaab829ab397c5f47df734cb4a747edcae2caf0958b85ba1a9a557962da2b16d",
-    "docs/STATUS.md": "97200de6ac200676016708278f5ed2af14c7a99b8b12a2db867e0b661d6f6928",
+    "docs/STATUS.md": "eddb4523ba95f5db253aade92d5b34766e8f52c310ad731aaf8563214dd94486",
     "docs/UNIT_ARC_BANDS.md": "17db849a6157a71f69e234848de7c97ef83efda491f2fe22026b349dd76611c4",
     "lean/HadwigerNelson.lean": "ad580ac986d3f095c5216019530be02ca886f91110e2e1fc2228a01991544171",
     "lean/HadwigerNelson/Algebra.lean": "ed4f872fe2af881fabdd28e7d8178505d122218e21517026bcf87ef663444eda",
@@ -211,6 +232,7 @@
     "lean/lake-manifest.json": "2a80b02385ae3e0b57429be7f3e02fc2f59672d60098278a3e242b2f64adedb7",
     "lean/lakefile.toml": "33b7ebc62ad4e3635b97dcfdfb2fad0054c67bfbc7e0553b88f00e6f2f022fa2",
     "lean/lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+    "requirements-g29.txt": "738071c1d9633f276433ad6738de256d2bf0d22f66dc4bd3179012bebb63bdd1",
     "requirements-phase.txt": "47fd19021144e071cc43b6e265aafada0056abe89724ad95bd6e3a8e37995b94",
     "tests/test_annulus.py": "f1f2a99baff578abfba5f23d5fab6ef4099b93d41bf80bc280cbdc2b855ccac8",
     "tests/test_verifier.py": "f101158450a5c385946a7f8e8a892e00168fcd702693c1d022a312db4ece7131",
@@ -221,11 +243,11 @@
     "tools/phase_geometry.py": "870ddaee874f6a03a3b8dd4b855736c25f692cba3916970838e8e25f72738112",
     "tools/verify_annulus.py": "a4fdbdf021495f0040b24a3aa5b00f4568af016e1d6685bdb6e63094595230f6",
     "tools/verify_finite.py": "ca8773cb9ce0d281a2d08143f39ea4e2b7d8a96e1d31e1ddd7304dbb2c0dcc03",
+    "tools/verify_g29.py": "1d604d6be113de951d6efb092b52cf55d1ea9d818c34e62d1c396d1dc9385366",
+    "tools/verify_local_recoloring.py": "3d9859c253c802fe1e4032e01abe531abe66c6f62678ec70cebdaa8d4051d4b8",
     "tools/verify_phase_family.py": "38cfad26651315e3f97d7e08d022923f6cba2b91b9e95b39fa517e9b2c954eb4",
     "tools/verify_release.py": "feb04bacf88c8340111d44c92c3ac05d541c4c1bbcd70d41718e2f49d49e1b24",
-    "tools/verify_unit_arc_bands.py": "a75d657a74a99f3aa505cbabb8405e5661924e6805577c4017bd12b8370ce961",
-    "docs/LOCAL_RECOLORING_LIMITATION.md": "780e04a30054d7e9a90e48f5785042412820cc380bc6f40e45d5ae3a634df7e3",
-    "tools/verify_local_recoloring.py": "3d9859c253c802fe1e4032e01abe531abe66c6f62678ec70cebdaa8d4051d4b8"
+    "tools/verify_unit_arc_bands.py": "a75d657a74a99f3aa505cbabb8405e5661924e6805577c4017bd12b8370ce961"
   },
   "phase_family_scope": {
     "construction": "positive-root-69-v1",
@@ -244,5 +266,14 @@
     "general_arc_map_recoloring_established": false,
     "whole_plane_chromatic_bound_changed": false,
     "lean_kernel_proof": false
+  },
+  "g29_scope": {
+    "source": "Dúcz–Varga, arXiv:2606.28157v1, section 4; coordinate table in arXiv:2311.10069v4, Definition 2",
+    "evidence": "exact rational geometry and bounded integer finite dual verification",
+    "geometric_fractional_lower_bound": "4000716307/1000000018",
+    "ordinary_fractional_bound_for_same_graph_established": false,
+    "external_amplification_verified_by_script": false,
+    "lean_kernel_proof": false,
+    "whole_plane_chromatic_bound_changed": false
   }
 }

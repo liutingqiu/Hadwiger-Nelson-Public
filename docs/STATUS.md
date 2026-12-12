@@ -1,5 +1,14 @@
 # Verification status and limitations
 
+The [2026-12-12 G29 verifier](G29_GEOMETRIC_FRACTIONAL.md) independently checks
+the existing Dúcz–Varga geometric fractional dual: 29 distinct points, all 406
+pairs, 51 unit edges, 16,859 given valid congruences and all 498,168 atom
+inequalities. It proves the finite geometric fractional lower bound
+`4000716307/1000000018 > 4.0007` by exact rational geometry and bounded integer
+accumulation. This is Python/NumPy evidence, not a new Lean theorem, ordinary
+fractional bound for the same graph, or a new plane chromatic bound. External
+amplification results are excluded.
+
 Initial snapshot date: 2026-12-03 (Asia/Shanghai). Continuum-chain update
 prepared on 2026-12-05 from the source snapshot committed on 2026-12-04.
 

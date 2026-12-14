@@ -20,6 +20,13 @@ fractional chromatic number of this same graph. It gives no new bound on the
 ordinary chromatic number of the plane, no six-color obstruction, and no
 optimality or priority claim.
 
+The separate [effective-box note](G29_EFFECTIVE_BOX.md) derives a finite,
+non-enumerated integer-box construction from the same public G29 coordinates,
+ordered congruences, and dual weights. It records a directly reproducible
+parameter calculation and an ordinary averaging argument; it does not add
+new input data, a Lean theorem, or a claim about the ordinary fractional
+chromatic number.
+
 ## Reproduce from this repository
 
 Python 3.12 or newer and NumPy are required. The checked environment uses
@@ -99,7 +106,9 @@ The coordinate serialization in that attachment is unnecessary here.
 Bibliographic and attachment links are in [References](REFERENCES.md).
 
 This is exact finite Python/NumPy verification and an ordinary mathematical
-dual argument. It is not a Lean kernel proof. External finite amplification
-theorems, density claims, and a final amplified graph are outside this
+dual argument. It is not a Lean kernel proof. The effective-box construction
+is checked only at the parameter level: the huge point set and its edge set
+are not enumerated. External amplification theorems, density claims, and
+claims about the ordinary fractional chromatic number remain outside this
 release. The standard-real and Euclidean-distance bridges for the separate
 Lean interval theorem remain open.

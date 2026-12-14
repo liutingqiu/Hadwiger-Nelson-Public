@@ -9,6 +9,17 @@ accumulation. This is Python/NumPy evidence, not a new Lean theorem, ordinary
 fractional bound for the same graph, or a new plane chromatic bound. External
 amplification results are excluded.
 
+The [effective-box note](G29_EFFECTIVE_BOX.md) derives a finite, non-enumerated
+box from those same public G29 coordinates, ordered congruences, and dual
+weights. Its public checker verifies 19 grouped parameters, the common
+denominator and coefficient height, the exact exponent
+`|Y| = 2^300118176`, and
+`alpha(Y)/|Y| <= 1/4 - 537847/10^12`. The field-degree, injectivity, and
+full-group translation steps are ordinary mathematics; the checker does not
+enumerate the box or its edges. This is not a new Lean theorem, ordinary
+fractional value for G29, density or spectral record, or whole-plane
+chromatic bound.
+
 Initial snapshot date: 2026-12-03 (Asia/Shanghai). Continuum-chain update
 prepared on 2026-12-05 from the source snapshot committed on 2026-12-04.
 
@@ -61,6 +72,10 @@ the global candidate-avoidance argument or change a plane chromatic bound.
 6. `tools/verify_local_recoloring.py` checks exact rational bounds and local
    incidences for the four-disk witness. The conditional endpoint-distance
    argument is ordinary mathematics, not a Lean theorem or a full-plane result.
+7. `tools/verify_g29_box.py` reuses the public G29 verifier's checked points,
+   ordered congruence labels, and integer weights. It checks the 19 grouped
+   parameter rows and exact rational bounds; the finite box construction and
+   its averaging proof are not machine enumeration or Lean formalization.
 
 The original snapshot contained Lean endpoint certificates for `0.330` and
 `0.660`. The public generator also exports the checked `0.320` and `0.6615`

@@ -38,6 +38,8 @@ jobs:
       - run: python3 -m venv .venv-g29
       - run: .venv-g29/bin/python -m pip install -r requirements-g29.txt
       - run: .venv-g29/bin/python -B tools/verify_g29.py
+      - run: .venv-g29/bin/python -B tools/verify_g29_box.py
+      - run: .venv-g29/bin/python -B -m unittest discover -s tests -p test_g29_box.py -v
   lean:
     runs-on: ubuntu-latest
     timeout-minutes: 30

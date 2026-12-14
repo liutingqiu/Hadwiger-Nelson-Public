@@ -30,6 +30,7 @@ over the standard real plane.
 | Positive-root phase family | 69 labels, 2,346 pairs; 24 exceptional phases and 25 open intervals | Exact unit-distance/coincidence classification, Sturm isolation and original-branch checks |
 | Classical examples | Moser spindle and Isbell coloring | Included Lean modules |
 | Published G29 geometric fractional dual | 29 vertices, 51 unit edges; bound `4000716307/1000000018 > 4.0007` | Independent exact finite verifier for the Dúcz–Varga certificate; NumPy required |
+| Effective finite box derived from G29 | `2^300118176` points; `α(Y)/|Y| ≤ 1/4 − 537847/10^12` | Exact public parameter checker plus ordinary averaging/field argument; box not enumerated |
 
 The finite graph is a verification example; we do not claim it is the smallest
 known five-chromatic graph. The interval theorem is an abstract Lean theorem
@@ -95,6 +96,12 @@ existing result of Dúcz and Varga. It reconstructs the paper coordinates and
 checks all 498,168 finite dual inequalities. To run it, install the separate
 `requirements-g29.txt` dependency and run `python3 -B tools/verify_g29.py`.
 The bound is geometric fractional; it gives no new plane chromatic bound.
+The [effective-box note](docs/G29_EFFECTIVE_BOX.md) uses the same public
+coordinates, ordered congruences, and dual weights to check 19 grouped
+rotation parameters, an exact side length, and the non-enumerated finite
+box bound. Run `python3 -B tools/verify_g29_box.py` after the same dependency
+setup. The box construction is an ordinary mathematical argument, not a
+Lean theorem or a scan of its `2^300118176` points.
 
 ## Research context and provenance
 

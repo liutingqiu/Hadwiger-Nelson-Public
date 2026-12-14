@@ -109,7 +109,10 @@ def interval(z):
     return lo, hi
 
 
-def main():
+def verify(data_dir=ROOT):
+    if sys.flags.optimize:
+        raise SystemExit("Run without -O: the exact checks use assertions.")
+    data_dir = Path(data_dir)
     a, b, c, t, i = ({k: F(1)} for k in (1, 2, 4, 8, 16))
     def scale(x, n, d=1):
         return {m: k*F(n, d) for m, k in x.items()}
@@ -149,21 +152,23 @@ def main():
     note("EXACT_GEOMETRY=PASS vertices=29 pairs=406 unit_edges=",len(edges),
          "p_neighbors=",[i for i in range(29) if adjacent[0]>>i&1],
          "q_neighbors=",[i for i in range(29) if adjacent[1]>>i&1])
-    congs = []
+    congruence_labels = []
+    congruence_masks = []
     pattern = re.compile(r"^cong(\d+)\s+(\[.*?\])\s*=\s*(\[.*?\])$")
-    for line in (ROOT/"congruences.txt").read_text().splitlines():
+    for line in (data_dir/"congruences.txt").read_text().splitlines():
         match = pattern.fullmatch(line)
-        assert match and int(match[1]) == len(congs)
+        assert match and int(match[1]) == len(congruence_labels)
         left, right = ast.literal_eval(match[2]), ast.literal_eval(match[3])
         assert len(left) == len(right) and left and len(set(left)) == len(left) and len(set(right)) == len(right)
         assert all(type(i) is int and 0 <= i < 29 for i in left+right)
         for side in (left,right):
             assert all(not (adjacent[i]>>j & 1) for i,j in combinations(side,2))
         for a,b in combinations(range(len(left)),2):
-            assert dist[left[a],left[b]] == dist[right[a],right[b]], (len(congs),a,b)
-        congs.append((sum(1<<i for i in left),sum(1<<i for i in right)))
-    assert congs[:28] == [(1,1<<i) for i in range(1,29)]
-    note("EXACT_CONGRUENCES=PASS rows=",len(congs),"all supplied rows; not enumeration of all congruences")
+            assert dist[left[a],left[b]] == dist[right[a],right[b]], (len(congruence_labels),a,b)
+        congruence_labels.append((tuple(left), tuple(right)))
+        congruence_masks.append((sum(1<<i for i in left),sum(1<<i for i in right)))
+    assert congruence_masks[:28] == [(1,1<<i) for i in range(1,29)]
+    note("EXACT_CONGRUENCES=PASS rows=",len(congruence_labels),"all supplied rows; not enumeration of all congruences")
     # Breadth induction: each independent subset of first i vertices appears once;
     # append vertex i iff it has no neighbor in the subset. Includes the empty set.
     atoms = np.array([0], dtype=np.uint32)
@@ -173,19 +178,19 @@ def main():
     assert len(atoms) == 498168 and len(np.unique(atoms)) == len(atoms)
     note("COMPLETE_INDEPENDENT_ATOMS=",len(atoms),"includes_empty=",bool(atoms[0]==0))
     y = []
-    for line in (ROOT/"rational_dual.txt").read_text().splitlines():
+    for line in (data_dir/"rational_dual.txt").read_text().splitlines():
         if not line.strip() or line.startswith("#"):
             continue
         n,d = map(int,line.split())
         assert d > 0 and DEN % d == 0
         y.append(n*(DEN//d))
-    assert len(y) == len(congs)
+    assert len(y) == len(congruence_masks)
     bound = DEN + NUM + sum(abs(n) for n in y)
     assert bound < 2**63
     note("INT64_ABSOLUTE_BOUND=",bound,"less_than_2**63")
     slack = np.full(len(atoms), DEN, dtype=np.int64)
     slack -= ((atoms & 1) != 0).astype(np.int64)*NUM
-    for i, ((left,right), weight) in enumerate(zip(congs,y)):
+    for i, ((left,right), weight) in enumerate(zip(congruence_masks,y)):
         if weight:
             slack[(atoms & left) == left] += weight
             slack[(atoms & right) == right] -= weight
@@ -196,7 +201,33 @@ def main():
     note("ALL_DUAL_INEQUALITIES=PASS count=",len(atoms),"min_integer_slack=",int(slack.min()),
          "zero_slacks=",int(np.count_nonzero(slack==0)))
     note("DUAL_VALUE=",str(F(NUM,DEN)),"STRICTLY_GT_4.0007=PASS")
-    print(json.dumps({"result": "EXACT_FINITE_GEOMETRIC_FRACTIONAL_DUAL_CHECKED", "vertices": 29, "pairs": 406, "unit_edges": len(edges), "given_congruences": len(congs), "independent_atoms": len(atoms), "minimum_integer_slack": int(slack.min()), "dual_value": str(F(NUM,DEN))}, sort_keys=True))
+    summary = {
+        "result": "EXACT_FINITE_GEOMETRIC_FRACTIONAL_DUAL_CHECKED",
+        "vertices": 29,
+        "pairs": 406,
+        "unit_edges": len(edges),
+        "given_congruences": len(congruence_labels),
+        "independent_atoms": len(atoms),
+        "minimum_integer_slack": int(slack.min()),
+        "dual_value": str(F(NUM,DEN)),
+    }
+    return {
+        "summary": summary,
+        "points": tuple(v),
+        "adjacent": tuple(adjacent),
+        "edges": tuple(edges),
+        "distance_squared": dist,
+        "congruence_labels": tuple(congruence_labels),
+        "congruence_masks": tuple(congruence_masks),
+        "weights": tuple(y),
+        "atoms": atoms,
+        "slack": slack,
+    }
+
+
+def main(data_dir=ROOT):
+    report = verify(data_dir)
+    print(json.dumps(report["summary"], sort_keys=True))
 
 
 if __name__ == "__main__":
@@ -204,5 +235,4 @@ if __name__ == "__main__":
         raise SystemExit("Run without -O: the exact checks use assertions.")
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--data-dir", type=Path, default=ROOT)
-    ROOT = parser.parse_args().data_dir
-    main()
+    main(parser.parse_args().data_dir)

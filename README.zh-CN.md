@@ -55,6 +55,13 @@
 安装单列的 `requirements-g29.txt` 后运行 `python3 -B tools/verify_g29.py`；
 完整步骤、证据层级与归属见 [G29 说明](docs/G29_GEOMETRIC_FRACTIONAL.md)。
 
+同一公开 G29 输入还给出了一项非枚举的有效格盒整理：
+`|Y| = 2^300118176`，且
+`α(Y)/|Y| ≤ 1/4 − 537847/10^12`。新增的
+`tools/verify_g29_box.py` 只核对公开坐标、原始有序对应、权重、19 组参数、
+精确指数和有理上界；格盒点和边没有被实际枚举。完整的域次数、单射、
+全群换元和证据边界见 [有效格盒说明](docs/G29_EFFECTIVE_BOX.md)。
+
 端点和有限图的检查只需 Python 3.11 或以上版本，无需显卡或第三方 Python 库：
 
 ```bash

@@ -26,14 +26,18 @@
    *A unit-distance graph in the plane with independence ratio below 1/4*
    (2026), arXiv:2606.28157v1, §4.
    <https://arxiv.org/abs/2606.28157v1>.
-   G29 coordinates and the existing geometric fractional certificate.
+   G29 coordinates and the existing geometric fractional certificate used by
+   the verifier and the derived effective-box note. Section 4 already gives
+   existence of a finite unit-distance graph with independence ratio below
+   `1/4`; the box note does not claim that existence as new.
    Author attachment: <https://users.renyi.hu/~akos/ep1070/data/snail.zip>.
 6. Máté Matolcsi, Imre Z. Ruzsa, Dániel Varga and Pál Zsámboki.
    *The fractional chromatic number of the plane is at least 4* (2025),
-   arXiv:2311.10069v4, Definition 2.
+   arXiv:2311.10069v4, Definition 2 and Section 3, Theorems 1–2.
    <https://arxiv.org/abs/2311.10069v4>.
-   Source of the 27-point coordinate table used inside G29. The external
-   amplification theorems are outside the finite verifier's scope.
+   Source of the 27-point coordinate table used inside G29 and background for
+   the earlier Følner averaging and discrete-cube amplification. The external
+   amplification theorems are not checked by either script.
 
 These references identify the comparison and background used by this snapshot.
 They are not an exhaustive bibliography or a claim about the latest global

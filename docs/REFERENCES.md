@@ -38,6 +38,14 @@
    Source of the 27-point coordinate table used inside G29 and background for
    the earlier Følner averaging and discrete-cube amplification. The external
    amplification theorems are not checked by either script.
+7. Charles O’Neill, Max Kirkby, Astra and Fable. *Six colours suffice for
+   every unit-distance graph with at most 10,689 vertices or 245,510 edges*
+   (24 November 2026). [Paper, code and wave profile](https://github.com/charlieoneill11/maths-releases/tree/9761a9be99c27b26535599505bf21f64d4a6296e/hadwiger-nelson).
+   Theorem 3, the threshold test, Proposition 25 and Appendix B give the
+   complete-wave inputs, locked-star method and formalization scope.
+8. InfinitySpeed. [A finite Hadwiger–Nelson edge bound from repairing two bad edges](https://github.com/InfinitySpeed/mathematical-results/blob/41bbe4bfbb682a49623b8bc2572cd5f291360a7c/geometry/discrete-geometry/hadwiger-nelson/finite-six-colourability/TWO_CONFLICT_REPAIR.md).
+   The main repair yields 245,590. The optional Fourier check and the
+   accompanying `boost_edge.py` give 245,592 at `β = 8031/10^12`.
 
 These references identify the comparison and background used by this snapshot.
 They are not an exhaustive bibliography or a claim about the latest global

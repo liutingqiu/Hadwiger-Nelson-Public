@@ -45,6 +45,13 @@
 表明真实双色换色本身不保证存在连接这两色的边；另证明一个带明确同一开面追踪条件的端点距离引理。
 这两项都不构成全平面着色，也不改变平面色数界。
 
+2026-12-15 的[有限图六着色与星形检验](docs/FINITE_STAR.md)复现了外部的充分条件，
+即平面上至多有 245,592 条单位边的有限单位距离图可用六色着色。另对固定 `β*`、
+度数 24、`K=56` 的一组离散阈值，用整数正定性证书排除了该检验中所有允许权和
+各非零滞后对角线和均非负的 PSD Gram 矩阵。此处没有证明 245,593 边的保证，
+也没有改变平面色数界。离线命令仅核对端点算术和固定矩阵，完整重放另需
+三份固定版本的上游文件和 `python-flint==0.9.0`。
+
 ## 如何自己检查
 
 2026-12-12 增加了对 Dúcz–Varga 已有 G29 几何分数证书的独立精确验证器：
@@ -71,6 +78,7 @@ python3 -B tools/verify_finite.py
 python3 -B tools/verify_annulus.py
 python3 -B tools/verify_unit_arc_bands.py
 python3 -B tools/verify_local_recoloring.py
+python3 -B tools/verify_star.py
 python3 -B -m unittest discover -s tests -v
 python3 -B tools/check_public_files.py
 ```

@@ -9,7 +9,8 @@
     "2026-12-09",
     "2026-12-10",
     "2026-12-12",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-15"
   ],
   "description": "File-level hashes for the research artifacts in this repository.",
   "files": [
@@ -26,12 +27,12 @@
     {
       "path": "README.md",
       "note": "English public reader guide and reproduction commands.",
-      "sha256": "03f87528421f9e998aa520303371bb1e31c6404ff0cabc7e8f8d9d65460c5d27"
+      "sha256": "9bf1572a47156c05ee6f715ae954ab33534284d33ddefe90fa088de053aa7cd7"
     },
     {
       "path": "README.zh-CN.md",
       "note": "Chinese public reader guide and reproduction commands.",
-      "sha256": "b6a3de0537cfb3ba5b26e5cdcd102f449b0b90f01a61c143125f68646f616120"
+      "sha256": "b5562bbd91c01661a61ebab647c9d918829904801921194417457c1bd5588823"
     },
     {
       "path": "data/finite/annulus_714.json",
@@ -234,6 +235,11 @@
       "note": "Public annulus geometry, coloring, proof or verification artifact."
     },
     {
+      "path": "docs/FINITE_STAR.md",
+      "note": "Finite six-colorability replay, fixed star obstruction and evidence limits.",
+      "sha256": "742a9b71ef00e93cfcbe24e7880023f8d47ceb5d0e3a665fc5e4cc0c3d6d1c5c"
+    },
+    {
       "path": "docs/G29_EFFECTIVE_BOX.md",
       "note": "Public effective-box construction and evidence boundary.",
       "sha256": "ac51788ff01d4f12c8d6e82579516ff3e6b9704d8229f3816160bf032ced9834"
@@ -255,7 +261,7 @@
     },
     {
       "path": "docs/REFERENCES.md",
-      "sha256": "f96ec818dcce52b932666f5382729fe3471bd86bc1a12e788a33c2cdd4a4ee93",
+      "sha256": "f5f1555f99d88fedb40bc662cff6c22e7c2ea659e3887795f1d088d259cb101e",
       "note": "Bibliographic references for the public research artifacts."
     },
     {
@@ -266,7 +272,7 @@
     {
       "path": "docs/STATUS.md",
       "note": "Public verification scope and limitations.",
-      "sha256": "a13b4d4481b5a52caac95bafcb2261eab500cc378ff34df721df5d23291133b3"
+      "sha256": "8a3afcdb852ef1493997dad4f0ed594d074040a112085120a2ef9b2994df4c99"
     },
     {
       "path": "docs/UNIT_ARC_BANDS.md",
@@ -399,6 +405,11 @@
       "sha256": "8838368a618ffd833a1a2062287b6042755066c8ba27b0b18f3927049af14391"
     },
     {
+      "path": "tests/test_star.py",
+      "note": "Positive and negative controls for the fixed threshold matrix.",
+      "sha256": "53efa96d214011b6b51b87f3e24079e9a9ca051a09acedc7b8259863d162ecd6"
+    },
+    {
       "path": "tests/test_verifier.py",
       "sha256": "f101158450a5c385946a7f8e8a892e00168fcd702693c1d022a312db4ece7131",
       "note": "Public input or verification artifact."
@@ -462,6 +473,11 @@
       "path": "tools/verify_release.py",
       "sha256": "feb04bacf88c8340111d44c92c3ac05d541c4c1bbcd70d41718e2f49d49e1b24",
       "note": "Public artifact; generated source is checked by the accompanying verification command."
+    },
+    {
+      "path": "tools/verify_star.py",
+      "note": "Integer matrix check and optional pinned wave replay.",
+      "sha256": "10612765580f5dc9745aa41723768f3c8b721c32f2265c15666af4a694b4e603"
     },
     {
       "path": "tools/verify_unit_arc_bands.py",

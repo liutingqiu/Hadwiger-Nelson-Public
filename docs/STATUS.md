@@ -1,5 +1,13 @@
 # Verification status and limitations
 
+The [finite star note](FINITE_STAR.md) reproduces the external 245,592-edge
+six-colorability guarantee for finite plane unit-distance graphs. The full
+replay uses upstream geometry and ball arithmetic. The offline check uses
+exact integers and rationals for the endpoint and a positive definite
+57-by-57 matrix. It excludes the specified Gram test with nonnegative lag
+sums for one threshold vector at `β*`, degree 24 and `K=56`. It gives no
+decision at 245,593 edges and no new plane bound or Lean theorem.
+
 The [2026-12-12 G29 verifier](G29_GEOMETRIC_FRACTIONAL.md) independently checks
 the existing Dúcz–Varga geometric fractional dual: 29 distinct points, all 406
 pairs, 51 unit edges, 16,859 given valid congruences and all 498,168 atom

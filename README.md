@@ -31,6 +31,7 @@ over the standard real plane.
 | Classical examples | Moser spindle and Isbell coloring | Included Lean modules |
 | Published G29 geometric fractional dual | 29 vertices, 51 unit edges; bound `4000716307/1000000018 > 4.0007` | Independent exact finite verifier for the Dúcz–Varga certificate; NumPy required |
 | Effective finite box derived from G29 | `2^300118176` points; `α(Y)/|Y| ≤ 1/4 − 537847/10^12` | Exact public parameter checker plus ordinary averaging/field argument; box not enumerated |
+| [Finite six-colorability and a fixed star test](docs/FINITE_STAR.md) | At most 245,592 unit edges in the plane | Replay of an external guarantee and an exact obstruction for one degree-24 threshold vector |
 
 The finite graph is a verification example; we do not claim it is the smallest
 known five-chromatic graph. The interval theorem is an abstract Lean theorem
@@ -57,6 +58,7 @@ python3 -B tools/verify_finite.py
 python3 -B tools/verify_annulus.py
 python3 -B tools/verify_unit_arc_bands.py
 python3 -B tools/verify_local_recoloring.py
+python3 -B tools/verify_star.py
 python3 -B -m unittest discover -s tests -v
 python3 -B tools/check_public_files.py
 ```
@@ -103,6 +105,12 @@ box bound. Run `python3 -B tools/verify_g29_box.py` after the same dependency
 setup. The box construction is an ordinary mathematical argument, not a
 Lean theorem or a scan of its `2^300118176` points.
 
+The [finite star check](docs/FINITE_STAR.md) verifies the endpoint arithmetic
+and the fixed matrix offline. Recomputing the wave and thresholds requires
+three pinned upstream files and `python-flint==0.9.0`. The obstruction
+applies only to the specified weight and Gram test. The next edge count
+remains uncertified here.
+
 ## Research context and provenance
 
 Mundinger, Pokutta, Spiegel and Zimmer's *A Continuum of Six-Colorings of the
@@ -132,7 +140,7 @@ separate analytic route at the ordinary-mathematics stage.
 
 The repository contains selected material from research snapshots dated
 **2026-12-03**, **2026-12-04**, **2026-12-07**, **2026-12-08**, **2026-12-09**,
-**2026-12-10** and **2026-12-12**.
+**2026-12-10**, **2026-12-12**, **2026-12-13** and **2026-12-15**.
 Public file hashes are recorded in [the source manifest](provenance/source-manifest.json), and the
 machine-readable verification summary is in
 [provenance/verification.json](provenance/verification.json).

@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "verified_at": "2026-12-14",
+  "verified_at": "2026-12-15",
   "checks": [
     {
       "command": "python3 -B tools/verify_release.py",
@@ -38,15 +38,15 @@
     {
       "command": "python3 -B -m unittest discover -s tests -v",
       "status": "pass",
-      "tests": 10,
-      "verified_at": "2026-12-14"
+      "tests": 13,
+      "verified_at": "2026-12-15"
     },
     {
       "command": "python3 -B tools/check_public_files.py",
       "status": "pass",
       "scope": "Public files, including decompressed proof text",
-      "verified_at": "2026-12-14",
-      "files_checked": 94
+      "verified_at": "2026-12-15",
+      "files_checked": 97
     },
     {
       "command": "python3 -B tools/export_lean_continuum_chain.py --check",
@@ -147,6 +147,29 @@
       "vertex_count": "2^300118176",
       "alpha_ratio_upper": "1/4 - 537847/10^12 or stronger",
       "scope": "Exact public parameter calculation; effective box and edge set not enumerated; no new Lean theorem or ordinary-color conclusion."
+    },
+    {
+      "command": "python3 -B tools/verify_star.py",
+      "status": "pass",
+      "verified_at": "2026-12-15",
+      "degree": 24,
+      "K": 56,
+      "beta_star": "1978105944701431/245593000000000000000000",
+      "positive_leading_minors": 57,
+      "scope": "Exact endpoint arithmetic and positive definiteness for one supplied vector. The Gram test requires nonnegative sums on each nonzero lag."
+    },
+    {
+      "command": "\"$wave_dir/env/bin/python\" -I -B tools/verify_star.py --upstream \"$wave_dir\"",
+      "setup": "docs/FINITE_STAR.md",
+      "status": "pass",
+      "verified_at": "2026-12-15",
+      "dependencies": {
+        "python-flint": "0.9.0"
+      },
+      "edge_guarantee": 245592,
+      "beta": "8031/1000000000000",
+      "fixed_crossings": 56,
+      "scope": "Pinned external geometry, ball enclosures, all degree ranges and integer thresholds. The two-conflict argument is ordinary mathematics. No result at 245593 or new Lean theorem."
     }
   ],
   "formalization_scope": {
@@ -179,8 +202,8 @@
   "artifact_sha256": {
     ".github/workflows/verify.yml": "98bde7fb411b78dd001aaa36368754c84b0adc5db3f887799515678ba01e825b",
     ".gitignore": "771f400b9b28872042f1d2e5d2732b209d1e46e13ce8d113d4bb036d934621f3",
-    "README.md": "03f87528421f9e998aa520303371bb1e31c6404ff0cabc7e8f8d9d65460c5d27",
-    "README.zh-CN.md": "b6a3de0537cfb3ba5b26e5cdcd102f449b0b90f01a61c143125f68646f616120",
+    "README.md": "9bf1572a47156c05ee6f715ae954ab33534284d33ddefe90fa088de053aa7cd7",
+    "README.zh-CN.md": "b5562bbd91c01661a61ebab647c9d918829904801921194417457c1bd5588823",
     "data/finite/annulus_714.json": "2dc70645d5d486e1252b503edd7777ac5a2cca4fb7c34641322aa651fb13cbae",
     "data/finite/annulus_714_k3.cnf.gz": "517a49b553d0ea6b833f0e151324533aa08a222f21f23be12c6bbd9811d19acf",
     "data/finite/annulus_714_k3.lrat.gz": "f99598ad12342e1a4ed8d355e02e0d9291b729c937c60ad07e3b7d235e1db935",
@@ -221,13 +244,14 @@
     "data/track_b/checkpoints_v5/target2_lower_best_t2l_4p_d0.320_polygons.json": "ab6cac47352258074025f2b593b7a0bce253362fbbdd15d6aff0951c5f9a4b70",
     "data/track_b/checkpoints_v5/target2_upper_best_t2u_splitM22_d0.6615_polygons.json": "2fddf99dbfa2cca65543368d11abc374448ed2e3155e7088dae83887af32195b",
     "docs/ANNULUS_714.md": "6deaa0cb184d80e7d028ad515f66110da8a5efa31204f0478f6349130235437f",
+    "docs/FINITE_STAR.md": "742a9b71ef00e93cfcbe24e7880023f8d47ceb5d0e3a665fc5e4cc0c3d6d1c5c",
     "docs/G29_EFFECTIVE_BOX.md": "ac51788ff01d4f12c8d6e82579516ff3e6b9704d8229f3816160bf032ced9834",
     "docs/G29_GEOMETRIC_FRACTIONAL.md": "17e897451c59f553e0428756782ef7f02719dbcd26946dd834286e7ecd7359f8",
     "docs/LOCAL_RECOLORING_LIMITATION.md": "780e04a30054d7e9a90e48f5785042412820cc380bc6f40e45d5ae3a634df7e3",
     "docs/PHASE_FAMILY_69.md": "b09fb0c1e02f4a32ea327d6d9fdf653f130f1827cdc278b08a971bfbb92b3739",
-    "docs/REFERENCES.md": "f96ec818dcce52b932666f5382729fe3471bd86bc1a12e788a33c2cdd4a4ee93",
+    "docs/REFERENCES.md": "f5f1555f99d88fedb40bc662cff6c22e7c2ea659e3887795f1d088d259cb101e",
     "docs/RESEARCH_UPDATE_2026-12-06.md": "aaab829ab397c5f47df734cb4a747edcae2caf0958b85ba1a9a557962da2b16d",
-    "docs/STATUS.md": "a13b4d4481b5a52caac95bafcb2261eab500cc378ff34df721df5d23291133b3",
+    "docs/STATUS.md": "8a3afcdb852ef1493997dad4f0ed594d074040a112085120a2ef9b2994df4c99",
     "docs/UNIT_ARC_BANDS.md": "17db849a6157a71f69e234848de7c97ef83efda491f2fe22026b349dd76611c4",
     "lean/HadwigerNelson.lean": "ad580ac986d3f095c5216019530be02ca886f91110e2e1fc2228a01991544171",
     "lean/HadwigerNelson/Algebra.lean": "ed4f872fe2af881fabdd28e7d8178505d122218e21517026bcf87ef663444eda",
@@ -254,6 +278,7 @@
     "requirements-phase.txt": "47fd19021144e071cc43b6e265aafada0056abe89724ad95bd6e3a8e37995b94",
     "tests/test_annulus.py": "f1f2a99baff578abfba5f23d5fab6ef4099b93d41bf80bc280cbdc2b855ccac8",
     "tests/test_g29_box.py": "8838368a618ffd833a1a2062287b6042755066c8ba27b0b18f3927049af14391",
+    "tests/test_star.py": "53efa96d214011b6b51b87f3e24079e9a9ca051a09acedc7b8259863d162ecd6",
     "tests/test_verifier.py": "f101158450a5c385946a7f8e8a892e00168fcd702693c1d022a312db4ece7131",
     "tools/check_public_files.py": "1f01af57b7115244aca43904c55701bc883215527b6773dee761c0f4257f4046",
     "tools/cluster_certificate.py": "396ab1162c87f8ef4c5899b47f28afee2e41c7d422a76ef82127a1b6365b8272",
@@ -267,6 +292,7 @@
     "tools/verify_local_recoloring.py": "3d9859c253c802fe1e4032e01abe531abe66c6f62678ec70cebdaa8d4051d4b8",
     "tools/verify_phase_family.py": "38cfad26651315e3f97d7e08d022923f6cba2b91b9e95b39fa517e9b2c954eb4",
     "tools/verify_release.py": "feb04bacf88c8340111d44c92c3ac05d541c4c1bbcd70d41718e2f49d49e1b24",
+    "tools/verify_star.py": "10612765580f5dc9745aa41723768f3c8b721c32f2265c15666af4a694b4e603",
     "tools/verify_unit_arc_bands.py": "a75d657a74a99f3aa505cbabb8405e5661924e6805577c4017bd12b8370ce961"
   },
   "phase_family_scope": {
